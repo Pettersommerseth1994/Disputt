@@ -1054,5 +1054,13 @@ export const WHY_NO = {
   "ikke-latinsk-bulgarsk": {
     "why": "Bulgarsk skrives med det kyrilliske alfabetet, ikke det latinske. Vietnamesisk, tyrkisk og swahili bruker latinske bokstaver.",
     "source": "Wikipedia"
+  },
+  "pepsi-max-nordmann-snitt": {
+    "why": "Nordmenn drakk rundt 130 millioner liter Pepsi Max i 2017, ifølge Bryggeri- og drikkevareforeningen, omtrent 25 liter per innbygger. Tallet er regnet ut fra totalen og kan ha endret seg siden.",
+    "source": "Dagbladet"
+  },
+  "polser-nordmann-snitt": {
+    "why": "Tallene varierer fra rundt 80 til 120 pølser i året, så «ca. 100» er det nærmeste svaret. NorgesGruppen oppga i 2016 omtrent 7,2 kilo pølser per innbygger.",
+    "source": "ScienceNorway og Matoppskrift.no"
   }
 };

@@ -816,6 +816,9 @@ export const QUESTIONS = [
   { id: 'ikke-innland-montenegro', text: 'Hvilket av disse landene er ikke innlandsstat?', options: ['Slovakia', 'Montenegro', 'Serbia', 'Nord-Makedonia'], correct: 1 },
   { id: 'ikke-grense-sveits-slovenia', text: 'Hvilket land grenser ikke til Sveits?', options: ['Slovenia', 'Frankrike', 'Østerrike', 'Italia'], correct: 0 },
   { id: 'ikke-latinsk-bulgarsk', text: 'Hvilket av disse språkene bruker ikke latinske bokstaver?', options: ['Vietnamesisk', 'Bulgarsk', 'Tyrkisk', 'Swahili'], correct: 1 },
+  // ---- Om nordmenn (bare på norsk: det finnes ingen gode tall for dansker og svensker, så den danske og svenske banken har ikke disse)
+  { id: 'pepsi-max-nordmann-snitt', text: 'Hvor mye Pepsi Max drikker en nordmann i snitt per år?', options: ['Ca. 8 liter', 'Ca. 60 liter', 'Ca. 25 liter', 'Ca. 120 liter'], correct: 2 },
+  { id: 'polser-nordmann-snitt', text: 'Hvor mange pølser spiser en nordmann i snitt per år?', options: ['Ca. 25', 'Ca. 100', 'Ca. 50', 'Ca. 200'], correct: 1 },
 ];
 
 export const LETTERS = ['A', 'B', 'C', 'D'];
