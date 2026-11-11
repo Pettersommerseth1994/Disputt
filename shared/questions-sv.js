@@ -862,4 +862,17 @@ export const QUESTIONS_SV = [
   { id: 'ikke-innland-montenegro', text: 'Vilket av dessa länder är inte ett inlandsland?', options: ['Slovakien', 'Montenegro', 'Serbien', 'Nordmakedonien'], correct: 1 },
   { id: 'ikke-grense-sveits-slovenia', text: 'Vilket land gränsar inte till Schweiz?', options: ['Slovenien', 'Frankrike', 'Österrike', 'Italien'], correct: 0 },
   { id: 'ikke-latinsk-bulgarsk', text: 'Vilket av dessa språk använder inte latinska bokstäver?', options: ['Vietnamesiska', 'Bulgariska', 'Turkiska', 'Swahili'], correct: 1 },
+
+  // ---- Runde 3 (2026-11-11): lengder, øyer, første singler, filmer, regnestykker, fugler; 295 og 296 er bare på norsk
+  { id: 'lengde-nautisk-mil', text: 'Hur lång är en nautisk mil?', options: ['1 609 meter', '1 760 meter', '1 852 meter', '2 000 meter'], correct: 2 },
+  { id: 'storst-oy-ny-guinea', text: 'Vilken av dessa öar är störst till ytan?', options: ['Borneo', 'Madagaskar', 'Baffinön', 'Nya Guinea'], correct: 3 },
+  { id: 'forste-singel-queen', text: 'Vad hette Queens första singel?', options: ['Keep Yourself Alive', 'Seven Seas of Rhye', 'Killer Queen', 'Bohemian Rhapsody'], correct: 0 },
+  { id: 'ikke-scorsese-dicaprio-casino', text: 'Vilken av dessa Scorsese-filmer har DiCaprio inte medverkat i?', options: ['The Aviator', 'Casino', 'Shutter Island', 'Gangs of New York'], correct: 1 },
+  { id: 'minst-fugl-bikolibri', text: 'Vilken av dessa fåglar är minst?', options: ['Kungsfågel', 'Gärdsmyg', 'Blåmes', 'Bikolibri'], correct: 3 },
+  { id: 'regnestykke-6-2-1-2', text: 'Vad är 6/2(1+2)?', options: ['1', '3', '9', '18'], correct: 2 },
+  { id: 'regnestykke-9-3-tredjedel', text: 'Vad är 9 − 3 ÷ (1/3) + 1?', options: ['1', '3', '7', '19'], correct: 0 },
+  { id: 'forste-singel-madonna', text: 'Vad hette Madonnas första singel?', options: ['Everybody', 'Holiday', 'Lucky Star', 'Like a Virgin'], correct: 0 },
+  { id: 'ikke-streep-notting-hill', text: 'Vilken av dessa filmer har Meryl Streep inte medverkat i?', options: ['Mamma Mia!', 'Notting Hill', 'The Devil Wears Prada', "Sophie's Choice"], correct: 1 },
+  { id: 'storst-afrika-algerie', text: 'Vilket land är störst till ytan i Afrika?', options: ['DR Kongo', 'Sudan', 'Libyen', 'Algeriet'], correct: 3 },
+  { id: 'storst-fugl-struts', text: 'Vilken av dessa fåglar är störst?', options: ['Emu', 'Nandu', 'Struts', 'Kasuar'], correct: 2 },
 ];

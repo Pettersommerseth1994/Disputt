@@ -1062,5 +1062,57 @@ export const WHY_NO = {
   "polser-nordmann-snitt": {
     "why": "Tallene varierer fra rundt 80 til 120 pølser i året, så «ca. 100» er det nærmeste svaret. NorgesGruppen oppga i 2016 omtrent 7,2 kilo pølser per innbygger.",
     "source": "ScienceNorway og Matoppskrift.no"
+  },
+  "lengde-nautisk-mil": {
+    "why": "En nautisk mil er 1 852 meter, omtrent ett bueminutt langs en meridian. Den er lengre enn en engelsk landmil, som er 1 609 meter.",
+    "source": "Wikipedia"
+  },
+  "storst-oy-ny-guinea": {
+    "why": "Ny-Guinea er verdens nest største øy med rundt 786 000 km², bare slått av Grønland. Borneo har rundt 748 000, Madagaskar 587 000 og Baffinøya 507 000 km².",
+    "source": "Wikipedia"
+  },
+  "forste-singel-queen": {
+    "why": "Queens første singel var «Keep Yourself Alive», utgitt i juli 1973. «Seven Seas of Rhye» kom året etter, og «Bohemian Rhapsody» i 1975.",
+    "source": "Wikipedia"
+  },
+  "ikke-scorsese-dicaprio-casino": {
+    "why": "DiCaprio har spilt i Scorseses «Gangs of New York», «The Aviator» og «Shutter Island», men ikke i «Casino» fra 1995, med Robert De Niro og Sharon Stone.",
+    "source": "Wikipedia"
+  },
+  "slodd-jordklumper": {
+    "why": "En slodd var et redskap til å knuse klumper i pløyd jord. Ordet brukes også om en stor kjelke, blant annet til å kjøre stein, og om redskap til å preparere skiløyper.",
+    "source": "Bokmålsordboka"
+  },
+  "navar-bore-hull": {
+    "why": "En navar er et håndbor, ofte spiralformet og smidd, til å bore hull i tre. Ordet kommer av at slike bor opprinnelig ble brukt til å bore hull i hjulnav.",
+    "source": "Store norske leksikon"
+  },
+  "minst-fugl-bikolibri": {
+    "why": "Bikolibrien fra Cuba er verdens minste fugl, rundt seks centimeter lang og med en vekt på ca. to gram. Fuglekongen, Europas minste fugl, veier rundt fem gram.",
+    "source": "Wikipedia"
+  },
+  "regnestykke-6-2-1-2": {
+    "why": "Med vanlig regnerekkefølge, der deling og gange regnes fra venstre mot høyre, blir det 6 ÷ 2 × 3 = 9. Uttrykket er kjent som omdiskutert, og noen kalkulatorer gir 1.",
+    "source": "Wikipedia"
+  },
+  "regnestykke-9-3-tredjedel": {
+    "why": "Deling regnes før minus og pluss. Siden 3 ÷ (1/3) er 9, blir det 9 − 9 + 1 = 1.",
+    "source": "Wikipedia"
+  },
+  "forste-singel-madonna": {
+    "why": "Madonnas første singel var «Everybody», utgitt i oktober 1982. «Holiday» og «Lucky Star» kom i 1983, og «Like a Virgin» i 1984.",
+    "source": "Wikipedia"
+  },
+  "ikke-streep-notting-hill": {
+    "why": "Meryl Streep har spilt i «Mamma Mia!», «The Devil Wears Prada» og «Sophie’s Choice». «Notting Hill» fra 1999 hadde Julia Roberts og Hugh Grant i hovedrollene.",
+    "source": "Wikipedia"
+  },
+  "storst-afrika-algerie": {
+    "why": "Algerie har vært Afrikas største land i areal siden Sudan ble delt i 2011, med rundt 2,38 millioner km². DR Kongo er nummer to med omtrent 2,34 millioner km².",
+    "source": "Wikipedia"
+  },
+  "storst-fugl-struts": {
+    "why": "Strutsen er verdens største fugl. Den kan bli opptil 2,7 meter høy og veie godt over 100 kilo, mer enn emu, nandu og kasuar.",
+    "source": "Wikipedia"
   }
 };

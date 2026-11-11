@@ -819,6 +819,21 @@ export const QUESTIONS = [
   // ---- Om nordmenn (bare på norsk: det finnes ingen gode tall for dansker og svensker, så den danske og svenske banken har ikke disse)
   { id: 'pepsi-max-nordmann-snitt', text: 'Hvor mye Pepsi Max drikker en nordmann i snitt per år?', options: ['Ca. 8 liter', 'Ca. 60 liter', 'Ca. 25 liter', 'Ca. 120 liter'], correct: 2 },
   { id: 'polser-nordmann-snitt', text: 'Hvor mange pølser spiser en nordmann i snitt per år?', options: ['Ca. 25', 'Ca. 100', 'Ca. 50', 'Ca. 200'], correct: 1 },
+
+  // ---- Runde 3 (2026-11-11): lengder, øyer, første singler, filmer, regnestykker, fugler; 295 og 296 er bare på norsk
+  { id: 'lengde-nautisk-mil', text: 'Hvor lang er en nautisk mil?', options: ['1 609 meter', '1 760 meter', '1 852 meter', '2 000 meter'], correct: 2 },
+  { id: 'storst-oy-ny-guinea', text: 'Hvilken av disse øyene er størst i areal?', options: ['Borneo', 'Madagaskar', 'Baffinøya', 'Ny-Guinea'], correct: 3 },
+  { id: 'forste-singel-queen', text: 'Hva het Queens første singel?', options: ['Keep Yourself Alive', 'Seven Seas of Rhye', 'Killer Queen', 'Bohemian Rhapsody'], correct: 0 },
+  { id: 'ikke-scorsese-dicaprio-casino', text: 'Hvilken av disse Scorsese-filmene har DiCaprio ikke spilt i?', options: ['The Aviator', 'Casino', 'Shutter Island', 'Gangs of New York'], correct: 1 },
+  { id: 'slodd-jordklumper', text: 'Hva brukte man en slodd til før i tiden?', options: ['Knuse jordklumper', 'Rense kornet', 'Sage tømmer', 'Presse ost'], correct: 0 },
+  { id: 'navar-bore-hull', text: 'Hva brukte man en navar til før i tiden?', options: ['Hogge ved', 'Bore hull', 'Slå gress', 'Tette tønner'], correct: 1 },
+  { id: 'minst-fugl-bikolibri', text: 'Hvilken av disse fuglene er minst?', options: ['Fuglekonge', 'Gjerdesmett', 'Blåmeis', 'Bikolibri'], correct: 3 },
+  { id: 'regnestykke-6-2-1-2', text: 'Hva er 6/2(1+2)?', options: ['1', '3', '9', '18'], correct: 2 },
+  { id: 'regnestykke-9-3-tredjedel', text: 'Hva er 9 − 3 ÷ (1/3) + 1?', options: ['1', '3', '7', '19'], correct: 0 },
+  { id: 'forste-singel-madonna', text: 'Hva het Madonnas første singel?', options: ['Everybody', 'Holiday', 'Lucky Star', 'Like a Virgin'], correct: 0 },
+  { id: 'ikke-streep-notting-hill', text: 'Hvilken av disse filmene har Meryl Streep ikke spilt i?', options: ['Mamma Mia!', 'Notting Hill', 'The Devil Wears Prada', "Sophie's Choice"], correct: 1 },
+  { id: 'storst-afrika-algerie', text: 'Hvilket land er størst i areal i Afrika?', options: ['DR Kongo', 'Sudan', 'Libya', 'Algerie'], correct: 3 },
+  { id: 'storst-fugl-struts', text: 'Hvilken av disse fuglene er størst?', options: ['Emu', 'Nandu', 'Struts', 'Kasuar'], correct: 2 },
 ];
 
 export const LETTERS = ['A', 'B', 'C', 'D'];

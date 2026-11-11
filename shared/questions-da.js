@@ -840,4 +840,17 @@ export const QUESTIONS_DA = [
   { id: 'ikke-innland-montenegro', text: 'Hvilket af disse lande er ikke et indlandsland?', options: ['Slovakiet', 'Montenegro', 'Serbien', 'Nordmakedonien'], correct: 1 },
   { id: 'ikke-grense-sveits-slovenia', text: 'Hvilket land grænser ikke til Schweiz?', options: ['Slovenien', 'Frankrig', 'Østrig', 'Italien'], correct: 0 },
   { id: 'ikke-latinsk-bulgarsk', text: 'Hvilket af disse sprog bruger ikke latinske bogstaver?', options: ['Vietnamesisk', 'Bulgarsk', 'Tyrkisk', 'Swahili'], correct: 1 },
+
+  // ---- Runde 3 (2026-11-11): lengder, øyer, første singler, filmer, regnestykker, fugler; 295 og 296 er bare på norsk
+  { id: 'lengde-nautisk-mil', text: 'Hvor lang er en sømil?', options: ['1.609 meter', '1.760 meter', '1.852 meter', '2.000 meter'], correct: 2 },
+  { id: 'storst-oy-ny-guinea', text: 'Hvilken af disse øer er størst i areal?', options: ['Borneo', 'Madagaskar', 'Baffinøen', 'Ny Guinea'], correct: 3 },
+  { id: 'forste-singel-queen', text: 'Hvad hed Queens første single?', options: ['Keep Yourself Alive', 'Seven Seas of Rhye', 'Killer Queen', 'Bohemian Rhapsody'], correct: 0 },
+  { id: 'ikke-scorsese-dicaprio-casino', text: 'Hvilken af disse Scorsese-film har DiCaprio ikke spillet i?', options: ['The Aviator', 'Casino', 'Shutter Island', 'Gangs of New York'], correct: 1 },
+  { id: 'minst-fugl-bikolibri', text: 'Hvilken af disse fugle er mindst?', options: ['Fuglekonge', 'Gærdesmutte', 'Blåmejse', 'Bikolibri'], correct: 3 },
+  { id: 'regnestykke-6-2-1-2', text: 'Hvad er 6/2(1+2)?', options: ['1', '3', '9', '18'], correct: 2 },
+  { id: 'regnestykke-9-3-tredjedel', text: 'Hvad er 9 − 3 ÷ (1/3) + 1?', options: ['1', '3', '7', '19'], correct: 0 },
+  { id: 'forste-singel-madonna', text: 'Hvad hed Madonnas første single?', options: ['Everybody', 'Holiday', 'Lucky Star', 'Like a Virgin'], correct: 0 },
+  { id: 'ikke-streep-notting-hill', text: 'Hvilken af disse film har Meryl Streep ikke spillet i?', options: ['Mamma Mia!', 'Notting Hill', 'The Devil Wears Prada', "Sophie's Choice"], correct: 1 },
+  { id: 'storst-afrika-algerie', text: 'Hvilket land er størst i areal i Afrika?', options: ['DR Congo', 'Sudan', 'Libyen', 'Algeriet'], correct: 3 },
+  { id: 'storst-fugl-struts', text: 'Hvilken af disse fugle er størst?', options: ['Emu', 'Nandu', 'Struds', 'Kasuar'], correct: 2 },
 ];

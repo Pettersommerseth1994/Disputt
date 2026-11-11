@@ -1057,5 +1057,49 @@ export const WHY_DA = {
   "ikke-latinsk-bulgarsk": {
     "why": "Bulgarsk skrives med det kyrilliske alfabet, ikke det latinske. Vietnamesisk, tyrkisk og swahili bruger latinske bogstaver.",
     "source": "Wikipedia"
+  },
+  "lengde-nautisk-mil": {
+    "why": "En sømil er 1.852 meter, omtrent ét bueminut langs en meridian. Den er længere end en engelsk landmil, som er 1.609 meter.",
+    "source": "Wikipedia"
+  },
+  "storst-oy-ny-guinea": {
+    "why": "Ny Guinea er verdens næststørste ø med omkring 786.000 km², kun slået af Grønland. Borneo har omkring 748.000, Madagaskar 587.000 og Baffinøen 507.000 km².",
+    "source": "Wikipedia"
+  },
+  "forste-singel-queen": {
+    "why": "Queens første single var «Keep Yourself Alive», udgivet i juli 1973. «Seven Seas of Rhye» kom året efter, og «Bohemian Rhapsody» i 1975.",
+    "source": "Wikipedia"
+  },
+  "ikke-scorsese-dicaprio-casino": {
+    "why": "DiCaprio har spillet i Scorseses «Gangs of New York», «The Aviator» og «Shutter Island», men ikke i «Casino» fra 1995, med Robert De Niro og Sharon Stone.",
+    "source": "Wikipedia"
+  },
+  "minst-fugl-bikolibri": {
+    "why": "Bikolibrien fra Cuba er verdens mindste fugl, omkring seks centimeter lang og med en vægt på ca. to gram. Fuglekongen, Europas mindste fugl, vejer omkring fem gram.",
+    "source": "Wikipedia"
+  },
+  "regnestykke-6-2-1-2": {
+    "why": "Med den almindelige regnerækkefølge, hvor division og multiplikation regnes fra venstre mod højre, bliver det 6 ÷ 2 × 3 = 9. Udtrykket er kendt som omdiskuteret, og nogle lommeregnere giver 1.",
+    "source": "Wikipedia"
+  },
+  "regnestykke-9-3-tredjedel": {
+    "why": "Division regnes før minus og plus. Da 3 ÷ (1/3) er 9, bliver det 9 − 9 + 1 = 1.",
+    "source": "Wikipedia"
+  },
+  "forste-singel-madonna": {
+    "why": "Madonnas første single var «Everybody», udgivet i oktober 1982. «Holiday» og «Lucky Star» kom i 1983, og «Like a Virgin» i 1984.",
+    "source": "Wikipedia"
+  },
+  "ikke-streep-notting-hill": {
+    "why": "Meryl Streep har spillet i «Mamma Mia!», «The Devil Wears Prada» og «Sophie’s Choice». «Notting Hill» fra 1999 havde Julia Roberts og Hugh Grant i hovedrollerne.",
+    "source": "Wikipedia"
+  },
+  "storst-afrika-algerie": {
+    "why": "Algeriet har været Afrikas største land i areal, siden Sudan blev delt i 2011, med omkring 2,38 millioner km². DR Congo er nummer to med omtrent 2,34 millioner km².",
+    "source": "Wikipedia"
+  },
+  "storst-fugl-struts": {
+    "why": "Strudsen er verdens største fugl. Den kan blive op til 2,7 meter høj og veje godt over 100 kilo, mere end emu, nandu og kasuar.",
+    "source": "Wikipedia"
   }
 };
