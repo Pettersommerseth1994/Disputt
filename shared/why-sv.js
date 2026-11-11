@@ -1005,5 +1005,57 @@ export const WHY_SV = {
   "film-mest-penger": {
     "why": "«Avengers: Endgame» har tjänat omkring 2,9 miljarder dollar. Rekordet har växlat mellan «Endgame» och «Avatar» flera gånger efter återutgivningar, och «Endgame» tog tillbaka det i oktober 2026.",
     "source": "Deadline och Wikipedia"
+  },
+  "ikke-atlanterhavet-nashville": {
+    "why": "Tennessee ligger inne i landet utan kust, medan Georgia, North Carolina och Maryland alla har kustlinje mot Atlanten.",
+    "source": "Wikipedia"
+  },
+  "ikke-grense-tyskland-slovakia": {
+    "why": "Tyskland gränsar till nio länder: Danmark, Polen, Tjeckien, Österrike, Schweiz, Frankrike, Luxemburg, Belgien och Nederländerna. Slovakien är inte ett av dem.",
+    "source": "Wikipedia"
+  },
+  "grense-moldova-romania": {
+    "why": "Moldavien är ett litet inlandsland med bara två grannar: Rumänien i väster och Ukraina i norr, öster och söder. Bulgarien, Ungern och Serbien gränsar inte till Moldavien.",
+    "source": "Wikipedia"
+  },
+  "uten-rodt-flagg-uruguay": {
+    "why": "Uruguays flagga har vita och blå ränder och en gul sol, utan rött. Chile, Paraguay och Peru har alla rött i sina flaggor.",
+    "source": "Wikipedia"
+  },
+  "uten-tekst-flagg-honduras": {
+    "why": "Hondurasflaggan har tre ränder och fem blå stjärnor, men ingen text. Guatemala, Nicaragua och Dominikanska republiken har ett vapen med text i flaggan.",
+    "source": "Wikipedia"
+  },
+  "ikke-primtall-51": {
+    "why": "51 är 3 × 17 och därmed inte ett primtal. 53, 59 och 61 går bara att dela med 1 och sig själva.",
+    "source": "Wikipedia"
+  },
+  "ikke-pattedyr-sjohest": {
+    "why": "Sjöhästen är en fisk med benskelett och gälar, inte ett däggdjur. Fladdermöss, delfiner och näbbdjur är däggdjur, och näbbdjuret lägger ägg.",
+    "source": "Wikipedia"
+  },
+  "ikke-oystat-vietnam": {
+    "why": "Vietnam ligger på fastlandet i Sydostasien. Japan, Madagaskar och Sri Lanka är önationer.",
+    "source": "Wikipedia"
+  },
+  "uten-kors-flagg-osterrike": {
+    "why": "Österrikes flagga har tre vågräta ränder i rött, vitt och rött, utan kors. Grekland, Schweiz och Finland har alla kors i flaggan.",
+    "source": "Wikipedia"
+  },
+  "ikke-japansk-hyundai": {
+    "why": "Hyundai är ett sydkoreanskt bilmärke med huvudkontor i Seoul. Mazda, Subaru och Suzuki är japanska.",
+    "source": "Wikipedia"
+  },
+  "ikke-innland-montenegro": {
+    "why": "Montenegro har kust mot Adriatiska havet. Slovakien, Serbien och Nordmakedonien saknar kust.",
+    "source": "Wikipedia"
+  },
+  "ikke-grense-sveits-slovenia": {
+    "why": "Schweiz gränsar till Tyskland, Frankrike, Italien, Österrike och Liechtenstein. Slovenien ligger längre österut och gränsar inte till Schweiz.",
+    "source": "Wikipedia"
+  },
+  "ikke-latinsk-bulgarsk": {
+    "why": "Bulgariska skrivs med det kyrilliska alfabetet, inte det latinska. Vietnamesiska, turkiska och swahili använder latinska bokstäver.",
+    "source": "Wikipedia"
   }
 };

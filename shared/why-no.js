@@ -1002,5 +1002,57 @@ export const WHY_NO = {
   "film-mest-penger": {
     "why": "«Avengers: Endgame» har tjent om lag 2,9 milliarder dollar. Rekorden har skiftet mellom «Endgame» og «Avatar» flere ganger etter gjenutgivelser, og «Endgame» tok den tilbake i oktober 2026.",
     "source": "Deadline og Wikipedia"
+  },
+  "ikke-atlanterhavet-nashville": {
+    "why": "Tennessee ligger inne i landet uten kyst, mens Georgia, North Carolina og Maryland alle har kystlinje mot Atlanterhavet.",
+    "source": "Wikipedia"
+  },
+  "ikke-grense-tyskland-slovakia": {
+    "why": "Tyskland grenser til ni land: Danmark, Polen, Tsjekkia, Østerrike, Sveits, Frankrike, Luxembourg, Belgia og Nederland. Slovakia er ikke et av dem.",
+    "source": "Wikipedia"
+  },
+  "grense-moldova-romania": {
+    "why": "Moldova er et lite innlandsland med bare to naboer: Romania i vest og Ukraina i nord, øst og sør. Bulgaria, Ungarn og Serbia grenser ikke til Moldova.",
+    "source": "Wikipedia"
+  },
+  "uten-rodt-flagg-uruguay": {
+    "why": "Uruguays flagg har hvite og blå striper og en gul sol, uten rødt. Chile, Paraguay og Peru har alle rødt i flaggene sine.",
+    "source": "Wikipedia"
+  },
+  "uten-tekst-flagg-honduras": {
+    "why": "Hondurasflagget har tre striper og fem blå stjerner, men ingen tekst. Guatemala, Nicaragua og Den dominikanske republikk har våpenskjold med tekst i flagget.",
+    "source": "Wikipedia"
+  },
+  "ikke-primtall-51": {
+    "why": "51 er 3 × 17 og dermed ikke et primtall. 53, 59 og 61 kan bare deles med 1 og seg selv.",
+    "source": "Wikipedia"
+  },
+  "ikke-pattedyr-sjohest": {
+    "why": "Sjøhesten er en fisk med skjelett av bein og gjeller, ikke et pattedyr. Flaggermus, delfiner og nebbdyr er pattedyr, og nebbdyret legger egg.",
+    "source": "Wikipedia"
+  },
+  "ikke-oystat-vietnam": {
+    "why": "Vietnam ligger på fastlandet i Sørøst-Asia. Japan, Madagaskar og Sri Lanka er øystater.",
+    "source": "Wikipedia"
+  },
+  "uten-kors-flagg-osterrike": {
+    "why": "Østerrikes flagg har tre vannrette striper i rødt, hvitt og rødt, uten kors. Hellas, Sveits og Finland har alle kors i flagget.",
+    "source": "Wikipedia"
+  },
+  "ikke-japansk-hyundai": {
+    "why": "Hyundai er et sørkoreansk bilmerke med hovedkontor i Seoul. Mazda, Subaru og Suzuki er japanske.",
+    "source": "Wikipedia"
+  },
+  "ikke-innland-montenegro": {
+    "why": "Montenegro har kyst mot Adriaterhavet. Slovakia, Serbia og Nord-Makedonia har ingen kystlinje.",
+    "source": "Wikipedia"
+  },
+  "ikke-grense-sveits-slovenia": {
+    "why": "Sveits grenser til Tyskland, Frankrike, Italia, Østerrike og Liechtenstein. Slovenia ligger lenger øst og grenser ikke til Sveits.",
+    "source": "Wikipedia"
+  },
+  "ikke-latinsk-bulgarsk": {
+    "why": "Bulgarsk skrives med det kyrilliske alfabetet, ikke det latinske. Vietnamesisk, tyrkisk og swahili bruker latinske bokstaver.",
+    "source": "Wikipedia"
   }
 };

@@ -825,4 +825,19 @@ export const QUESTIONS_DA = [
   { id: 'smeltende-klokker-dali', text: 'Hvilken kunstner malede ure, der smelter?', options: ['Joan Miró', 'Pablo Picasso', 'René Magritte', 'Salvador Dalí'], correct: 3 },
   { id: 'ikke-nintendo-sonic', text: 'Hvilken af disse spilfigurer er ikke fra Nintendo?', options: ['Sonic', 'Kirby', 'Mario', 'Link'], correct: 0 },
   { id: 'svart-boks-oransje', text: 'Hvilken farve har flyets «sorte boks» egentlig?', options: ['Sort', 'Rød', 'Orange', 'Gul'], correct: 2 },
+
+  // ---- «Hvilken er ikke …», runde 2: universelle spørsmål som er like i alle tre språk (2026-11-11)
+  { id: 'ikke-atlanterhavet-nashville', text: 'Hvilken af disse ligger ikke i en delstat ved Atlanterhavet?', options: ['Atlanta', 'Charlotte', 'Nashville', 'Baltimore'], correct: 2 },
+  { id: 'ikke-grense-tyskland-slovakia', text: 'Hvilket land grænser ikke til Tyskland?', options: ['Slovakiet', 'Luxembourg', 'Schweiz', 'Tjekkiet'], correct: 0 },
+  { id: 'grense-moldova-romania', text: 'Hvilket af disse lande grænser til Moldova?', options: ['Bulgarien', 'Ungarn', 'Serbien', 'Rumænien'], correct: 3 },
+  { id: 'uten-rodt-flagg-uruguay', text: 'Hvilket af disse lande har ikke noget rødt i flaget?', options: ['Chile', 'Uruguay', 'Paraguay', 'Peru'], correct: 1 },
+  { id: 'uten-tekst-flagg-honduras', text: 'Hvilket af disse lande har ikke tekst i flaget?', options: ['Honduras', 'Guatemala', 'Nicaragua', 'Dominikanske Republik'], correct: 0 },
+  { id: 'ikke-primtall-51', text: 'Hvilket af disse tal er ikke et primtal?', options: ['53', '59', '61', '51'], correct: 3 },
+  { id: 'ikke-pattedyr-sjohest', text: 'Hvilket af disse dyr er ikke et pattedyr?', options: ['Flagermus', 'Søhest', 'Delfin', 'Næbdyr'], correct: 1 },
+  { id: 'ikke-oystat-vietnam', text: 'Hvilket af disse lande er ikke en østat?', options: ['Japan', 'Madagaskar', 'Sri Lanka', 'Vietnam'], correct: 3 },
+  { id: 'uten-kors-flagg-osterrike', text: 'Hvilket af disse lande har ikke et kors i flaget?', options: ['Østrig', 'Grækenland', 'Schweiz', 'Finland'], correct: 0 },
+  { id: 'ikke-japansk-hyundai', text: 'Hvilket af disse bilmærker er ikke japansk?', options: ['Mazda', 'Subaru', 'Hyundai', 'Suzuki'], correct: 2 },
+  { id: 'ikke-innland-montenegro', text: 'Hvilket af disse lande er ikke et indlandsland?', options: ['Slovakiet', 'Montenegro', 'Serbien', 'Nordmakedonien'], correct: 1 },
+  { id: 'ikke-grense-sveits-slovenia', text: 'Hvilket land grænser ikke til Schweiz?', options: ['Slovenien', 'Frankrig', 'Østrig', 'Italien'], correct: 0 },
+  { id: 'ikke-latinsk-bulgarsk', text: 'Hvilket af disse sprog bruger ikke latinske bogstaver?', options: ['Vietnamesisk', 'Bulgarsk', 'Tyrkisk', 'Swahili'], correct: 1 },
 ];
