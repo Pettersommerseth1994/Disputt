@@ -888,4 +888,13 @@ export const QUESTIONS_SV = [
   { id: 'bearnaise-estragon', text: 'Vilken ört ger béarnaisesåsen dess typiska smak?', options: ['Dragon', 'Dill', 'Persilja', 'Rosmarin'], correct: 0 },
   { id: 'vermicelli-sma-ormer', text: 'Vad betyder pastanamnet «vermicelli»?', options: ['Små fjädrar', 'Små snäckor', 'Små maskar', 'Små fjärilar'], correct: 2 },
   { id: 'seitan-hvetegluten', text: 'Vad är seitan gjord av?', options: ['Sojabönor', 'Kikärtor', 'Svamp', 'Vetegluten'], correct: 3 },
+
+  // ---- Runde 5 (2026-11-14): filmserier, Bond og japansk/italiensk mat
+  { id: 'antall-jaws-filmer', text: 'Hur många «Jaws»-filmer finns det?', options: ['2', '3', '4', '5'], correct: 2 },
+  { id: 'antall-twilight-filmer', text: 'Hur många «Twilight»-filmer finns det?', options: ['4', '5', '6', '7'], correct: 1 },
+  { id: 'antall-bond-skuespillere', text: 'Hur många har spelat James Bond i de officiella filmerna?', options: ['3', '4', '5', '6'], correct: 3 },
+  { id: 'dashi-tang-bonito', text: 'Vad är dashi, grundbuljongen i japansk mat, gjord av?', options: ['Tång och bonitoflingor', 'Ris och sesamolja', 'Soja och vitlök', 'Fisk och citrongräs'], correct: 0 },
+  { id: 'miso-soyabonner', text: 'Vad är miso gjord av?', options: ['Tång och salt', 'Vete och socker', 'Sesamfrön och olja', 'Fermenterade sojabönor'], correct: 3 },
+  { id: 'al-dente-til-tannen', text: 'Vad betyder «al dente» bokstavligt?', options: ['Till tanden', 'Till lunch', 'Med salt', 'Till fingret'], correct: 0 },
+  { id: 'panna-cotta-kokt-flote', text: 'Vad betyder «panna cotta» bokstavligt?', options: ['Kokt grädde', 'Bränd kräm', 'Kall mjölk', 'Söt ost'], correct: 0 },
 ];

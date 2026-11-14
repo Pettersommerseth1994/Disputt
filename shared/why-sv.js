@@ -1145,5 +1145,33 @@ export const WHY_SV = {
   "seitan-hvetegluten": {
     "why": "Seitan görs av vetegluten, proteinet som blir kvar när stärkelsen sköljs ut ur vetemjöl. Det används som köttersättning i vegetarisk mat.",
     "source": "Wikipedia"
+  },
+  "antall-jaws-filmer": {
+    "why": "Det har gjorts fyra «Jaws»-filmer, från «Jaws» 1975 till «Jaws: The Revenge» 1987. Bara den första regisserades av Steven Spielberg.",
+    "source": "Wikipedia"
+  },
+  "antall-twilight-filmer": {
+    "why": "Det har gjorts fem «Twilight»-filmer, från 2008 till 2012. Den sista boken, «Breaking Dawn», delades i två filmer.",
+    "source": "Wikipedia"
+  },
+  "antall-bond-skuespillere": {
+    "why": "Sex har spelat Bond i EON-filmerna: Sean Connery, George Lazenby, Roger Moore, Timothy Dalton, Pierce Brosnan och Daniel Craig. Per 2026 har ingen sjunde Bond setts i en film.",
+    "source": "Wikipedia"
+  },
+  "dashi-tang-bonito": {
+    "why": "Dashi är en japansk grundbuljong som oftast görs av kombu (tång) och katsuobushi, torkade flingor av bonitotonfisk. Den ger den djupa umami-smaken i bland annat misosoppa.",
+    "source": "Wikipedia"
+  },
+  "miso-soyabonner": {
+    "why": "Miso är en japansk pasta av sojabönor som jästs med salt och koji, en svamp som ofta odlas på ris eller korn. Den används bland annat i misosoppa.",
+    "source": "Wikipedia"
+  },
+  "al-dente-til-tannen": {
+    "why": "«Al dente» är italienska och betyder «till tanden». Pastan ska vara fast att bita i, inte mjuk.",
+    "source": "Wikipedia"
+  },
+  "panna-cotta-kokt-flote": {
+    "why": "«Panna cotta» är italienska och betyder «kokt grädde». Desserten görs av grädde, socker och gelatin och kommer från Piemonte i norra Italien.",
+    "source": "Wikipedia"
   }
 };

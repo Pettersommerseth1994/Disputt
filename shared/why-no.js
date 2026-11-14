@@ -1158,5 +1158,33 @@ export const WHY_NO = {
   "seitan-hvetegluten": {
     "why": "Seitan lages av hvetegluten, proteinet som blir igjen når stivelsen skylles ut av hvetemel. Det brukes som kjøtterstatning i vegetarmat.",
     "source": "Wikipedia"
+  },
+  "antall-jaws-filmer": {
+    "why": "Det er laget fire «Jaws»-filmer, fra «Jaws» i 1975 til «Jaws: The Revenge» i 1987. Bare den første ble regissert av Steven Spielberg.",
+    "source": "Wikipedia"
+  },
+  "antall-twilight-filmer": {
+    "why": "Det er laget fem «Twilight»-filmer, fra 2008 til 2012. Den siste boka, «Breaking Dawn», ble delt i to filmer.",
+    "source": "Wikipedia"
+  },
+  "antall-bond-skuespillere": {
+    "why": "Seks har spilt Bond i EON-filmene: Sean Connery, George Lazenby, Roger Moore, Timothy Dalton, Pierce Brosnan og Daniel Craig. Per 2026 har ingen sjuende Bond vært å se i en film.",
+    "source": "Wikipedia"
+  },
+  "dashi-tang-bonito": {
+    "why": "Dashi er en japansk grunnsuppe som oftest lages av kombu (tang) og katsuobushi, tørkede flak av bonitotunfisk. Den gir den dype umami-smaken i blant annet misosuppe.",
+    "source": "Wikipedia"
+  },
+  "miso-soyabonner": {
+    "why": "Miso er en japansk pasta av soyabønner som er gjæret med salt og koji, en sopp som ofte dyrkes på ris eller bygg. Den brukes blant annet i misosuppe.",
+    "source": "Wikipedia"
+  },
+  "al-dente-til-tannen": {
+    "why": "«Al dente» er italiensk og betyr «til tannen». Pastaen skal være fast å bite i, ikke myk.",
+    "source": "Wikipedia"
+  },
+  "panna-cotta-kokt-flote": {
+    "why": "«Panna cotta» er italiensk og betyr «kokt fløte». Desserten lages av fløte, sukker og gelatin og kommer fra Piemonte i Nord-Italia.",
+    "source": "Wikipedia"
   }
 };

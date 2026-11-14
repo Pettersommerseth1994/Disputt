@@ -866,4 +866,13 @@ export const QUESTIONS_DA = [
   { id: 'bearnaise-estragon', text: 'Hvilken urt giver bearnaisesauce dens typiske smag?', options: ['Estragon', 'Dill', 'Persille', 'Rosmarin'], correct: 0 },
   { id: 'vermicelli-sma-ormer', text: 'Hvad betyder pastanavnet «vermicelli»?', options: ['Små fjer', 'Små muslingeskaller', 'Små orme', 'Små sommerfugle'], correct: 2 },
   { id: 'seitan-hvetegluten', text: 'Hvad er seitan lavet af?', options: ['Sojabønner', 'Kikærter', 'Svampe', 'Hvedegluten'], correct: 3 },
+
+  // ---- Runde 5 (2026-11-14): filmserier, Bond og japansk/italiensk mat
+  { id: 'antall-jaws-filmer', text: 'Hvor mange «Jaws»-film er der?', options: ['2', '3', '4', '5'], correct: 2 },
+  { id: 'antall-twilight-filmer', text: 'Hvor mange «Twilight»-film er der?', options: ['4', '5', '6', '7'], correct: 1 },
+  { id: 'antall-bond-skuespillere', text: 'Hvor mange har spillet James Bond i de officielle film?', options: ['3', '4', '5', '6'], correct: 3 },
+  { id: 'dashi-tang-bonito', text: 'Hvad er dashi, grundsuppen i japansk mad, lavet af?', options: ['Tang og bonitoflager', 'Ris og sesamolie', 'Soja og hvidløg', 'Fisk og citrongræs'], correct: 0 },
+  { id: 'miso-soyabonner', text: 'Hvad er miso lavet af?', options: ['Tang og salt', 'Hvede og sukker', 'Sesamfrø og olie', 'Fermenterede sojabønner'], correct: 3 },
+  { id: 'al-dente-til-tannen', text: 'Hvad betyder «al dente» bogstaveligt?', options: ['Til tanden', 'Til frokost', 'Med salt', 'Til fingeren'], correct: 0 },
+  { id: 'panna-cotta-kokt-flote', text: 'Hvad betyder «panna cotta» bogstaveligt?', options: ['Kogt fløde', 'Brændt creme', 'Kold mælk', 'Sød ost'], correct: 0 },
 ];
