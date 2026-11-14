@@ -1186,5 +1186,45 @@ export const WHY_NO = {
   "panna-cotta-kokt-flote": {
     "why": "«Panna cotta» er italiensk og betyr «kokt fløte». Desserten lages av fløte, sukker og gelatin og kommer fra Piemonte i Nord-Italia.",
     "source": "Wikipedia"
+  },
+  "wombat-kubeformet-avforing": {
+    "why": "Wombaten er det eneste dyret som lager kubeformet avføring, rundt 80–100 terninger i døgnet. Tarmen har stive og bløte partier som former dem, og de brukes til å markere territorium.",
+    "source": "Wikipedia"
+  },
+  "antall-oyne-bie": {
+    "why": "En bie har fem øyne: to store fasettøyne og tre små punktøyne øverst på hodet. Punktøynene registrerer lysstyrke og hjelper biene å orientere seg.",
+    "source": "Wikipedia"
+  },
+  "blekksprut-bla-blod": {
+    "why": "Blekksprutens blod er blått fordi det frakter oksygen med hemocyanin, som inneholder kobber i stedet for jern. Det fungerer godt i kaldt vann med lite oksygen.",
+    "source": "Wikipedia"
+  },
+  "sjiraff-syv-nakkevirvler": {
+    "why": "En sjiraff har bare sju nakkevirvler, like mange som mennesker og de fleste andre pattedyr. Hver av dem kan bli opptil 25 centimeter lang.",
+    "source": "Wikipedia"
+  },
+  "piano-88-tangenter": {
+    "why": "Et standard piano har 88 tangenter: 52 hvite og 36 svarte. Det dekker syv oktaver og litt til, fra A0 til C8.",
+    "source": "Wikipedia"
+  },
+  "planet-kortest-dag-jupiter": {
+    "why": "Jupiter roterer raskest av alle planetene og bruker bare omtrent 9 timer og 56 minutter på ett døgn. Planeten snurrer så fort at den blir flattrykt ved polene.",
+    "source": "Wikipedia"
+  },
+  "flest-morsmalstalere-mandarin": {
+    "why": "Mandarin har flest morsmålstalere i verden, godt over 900 millioner. Spansk kommer på andreplass, foran engelsk og hindi.",
+    "source": "Wikipedia"
+  },
+  "flytende-ikke-metall-brom": {
+    "why": "Brom er det eneste ikke-metallet som er flytende ved romtemperatur. Væsken er rødbrun og lukter stikkende.",
+    "source": "Wikipedia"
+  },
+  "ingen-permanente-elver-saudi": {
+    "why": "Saudi-Arabia har ingen permanente elver eller innsjøer, bare tørre elveleier kalt wadier som fylles ved sjeldne regnskyll. Landet henter ferskvann fra grunnvann og avsalting.",
+    "source": "Wikipedia"
+  },
+  "bokstav-q-ingen-delstat": {
+    "why": "Bokstaven Q finnes ikke i navnet på noen av de 50 amerikanske delstatene. X finnes i Texas og New Mexico, Z i Arizona og J i New Jersey.",
+    "source": "Wikipedia"
   }
 };

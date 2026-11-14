@@ -1173,5 +1173,45 @@ export const WHY_SV = {
   "panna-cotta-kokt-flote": {
     "why": "«Panna cotta» är italienska och betyder «kokt grädde». Desserten görs av grädde, socker och gelatin och kommer från Piemonte i norra Italien.",
     "source": "Wikipedia"
+  },
+  "wombat-kubeformet-avforing": {
+    "why": "Wombaten är det enda djur som gör kubformad avföring, runt 80–100 kuber per dygn. Tarmen har stela och mjuka partier som formar dem, och de används för att markera revir.",
+    "source": "Wikipedia"
+  },
+  "antall-oyne-bie": {
+    "why": "Ett bi har fem ögon: två stora fasettögon och tre små punktögon högst upp på huvudet. Punktögonen registrerar ljusstyrka och hjälper bina att orientera sig.",
+    "source": "Wikipedia"
+  },
+  "blekksprut-bla-blod": {
+    "why": "Bläckfiskars blod är blått eftersom det transporterar syre med hemocyanin, som innehåller koppar i stället för järn. Det fungerar bra i kallt vatten med lite syre.",
+    "source": "Wikipedia"
+  },
+  "sjiraff-syv-nakkevirvler": {
+    "why": "En giraff har bara sju halskotor, lika många som människor och de flesta andra däggdjur. Var och en av dem kan bli upp till 25 centimeter lång.",
+    "source": "Wikipedia"
+  },
+  "piano-88-tangenter": {
+    "why": "Ett vanligt piano har 88 tangenter: 52 vita och 36 svarta. Det täcker sju oktaver och lite till, från A0 till C8.",
+    "source": "Wikipedia"
+  },
+  "planet-kortest-dag-jupiter": {
+    "why": "Jupiter roterar snabbast av alla planeterna och behöver bara ungefär 9 timmar och 56 minuter för ett dygn. Planeten snurrar så fort att den blir tillplattad vid polerna.",
+    "source": "Wikipedia"
+  },
+  "flest-morsmalstalere-mandarin": {
+    "why": "Mandarin har flest modersmålstalare i världen, långt över 900 miljoner. Spanska kommer på andra plats, före engelska och hindi.",
+    "source": "Wikipedia"
+  },
+  "flytende-ikke-metall-brom": {
+    "why": "Brom är den enda icke-metallen som är flytande vid rumstemperatur. Vätskan är rödbrun och luktar stickande.",
+    "source": "Wikipedia"
+  },
+  "ingen-permanente-elver-saudi": {
+    "why": "Saudiarabien har inga permanenta floder eller sjöar, bara torra flodbäddar kallade wadis som fylls vid sällsynta regnskurar. Landet får sötvatten från grundvatten och avsaltning.",
+    "source": "Wikipedia"
+  },
+  "bokstav-q-ingen-delstat": {
+    "why": "Bokstaven Q finns inte i namnet på någon av de 50 amerikanska delstaterna. X finns i Texas och New Mexico, Z i Arizona och J i New Jersey.",
+    "source": "Wikipedia"
   }
 };

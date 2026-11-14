@@ -856,6 +856,18 @@ export const QUESTIONS = [
   { id: 'miso-soyabonner', text: 'Hva er miso laget av?', options: ['Tang og salt', 'Hvete og sukker', 'Sesamfrø og olje', 'Fermenterte soyabønner'], correct: 3 },
   { id: 'al-dente-til-tannen', text: 'Hva betyr «al dente» bokstavelig?', options: ['Til tannen', 'Til lunsj', 'Med salt', 'Til fingeren'], correct: 0 },
   { id: 'panna-cotta-kokt-flote', text: 'Hva betyr «panna cotta» bokstavelig?', options: ['Kokt fløte', 'Brent krem', 'Kald melk', 'Søt ost'], correct: 0 },
+
+  // ---- Runde 6 (2026-11-14): tilfeldige universelle spørsmål (dyr, kropp, rom, kjemi, språk, geografi)
+  { id: 'wombat-kubeformet-avforing', text: 'Hvilket dyr lager kubeformet avføring?', options: ['Wombat', 'Koala', 'Kenguru', 'Tasmansk djevel'], correct: 0 },
+  { id: 'antall-oyne-bie', text: 'Hvor mange øyne har en bie?', options: ['2', '3', '5', '6'], correct: 2 },
+  { id: 'blekksprut-bla-blod', text: 'Hvilken farge har blodet til en blekksprut?', options: ['Grønn', 'Rød', 'Blå', 'Gul'], correct: 2 },
+  { id: 'sjiraff-syv-nakkevirvler', text: 'Hvor mange nakkevirvler har en sjiraff?', options: ['5', '7', '14', '21'], correct: 1 },
+  { id: 'piano-88-tangenter', text: 'Hvor mange tangenter har et standard piano?', options: ['72', '76', '84', '88'], correct: 3 },
+  { id: 'planet-kortest-dag-jupiter', text: 'Hvilken planet har kortest dag?', options: ['Jupiter', 'Merkur', 'Venus', 'Mars'], correct: 0 },
+  { id: 'flest-morsmalstalere-mandarin', text: 'Hvilket språk har flest morsmålstalere?', options: ['Spansk', 'Engelsk', 'Hindi', 'Mandarin'], correct: 3 },
+  { id: 'flytende-ikke-metall-brom', text: 'Hvilket ikke-metall er flytende ved romtemperatur?', options: ['Jod', 'Brom', 'Klor', 'Fosfor'], correct: 1 },
+  { id: 'ingen-permanente-elver-saudi', text: 'Hvilket av disse landene har ingen permanente elver?', options: ['Saudi-Arabia', 'Egypt', 'Iran', 'Jordan'], correct: 0 },
+  { id: 'bokstav-q-ingen-delstat', text: 'Hvilken bokstav er ikke i navnet på noen amerikansk delstat?', options: ['X', 'Z', 'Q', 'J'], correct: 2 },
 ];
 
 export const LETTERS = ['A', 'B', 'C', 'D'];

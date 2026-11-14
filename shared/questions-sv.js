@@ -897,4 +897,16 @@ export const QUESTIONS_SV = [
   { id: 'miso-soyabonner', text: 'Vad är miso gjord av?', options: ['Tång och salt', 'Vete och socker', 'Sesamfrön och olja', 'Fermenterade sojabönor'], correct: 3 },
   { id: 'al-dente-til-tannen', text: 'Vad betyder «al dente» bokstavligt?', options: ['Till tanden', 'Till lunch', 'Med salt', 'Till fingret'], correct: 0 },
   { id: 'panna-cotta-kokt-flote', text: 'Vad betyder «panna cotta» bokstavligt?', options: ['Kokt grädde', 'Bränd kräm', 'Kall mjölk', 'Söt ost'], correct: 0 },
+
+  // ---- Runde 6 (2026-11-14): tilfeldige universelle spørsmål (dyr, kropp, rom, kjemi, språk, geografi)
+  { id: 'wombat-kubeformet-avforing', text: 'Vilket djur gör kubformad avföring?', options: ['Wombat', 'Koala', 'Känguru', 'Tasmansk djävul'], correct: 0 },
+  { id: 'antall-oyne-bie', text: 'Hur många ögon har ett bi?', options: ['2', '3', '5', '6'], correct: 2 },
+  { id: 'blekksprut-bla-blod', text: 'Vilken färg har blodet hos en bläckfisk?', options: ['Grön', 'Röd', 'Blå', 'Gul'], correct: 2 },
+  { id: 'sjiraff-syv-nakkevirvler', text: 'Hur många halskotor har en giraff?', options: ['5', '7', '14', '21'], correct: 1 },
+  { id: 'piano-88-tangenter', text: 'Hur många tangenter har ett vanligt piano?', options: ['72', '76', '84', '88'], correct: 3 },
+  { id: 'planet-kortest-dag-jupiter', text: 'Vilken planet har kortast dygn?', options: ['Jupiter', 'Merkurius', 'Venus', 'Mars'], correct: 0 },
+  { id: 'flest-morsmalstalere-mandarin', text: 'Vilket språk har flest modersmålstalare?', options: ['Spanska', 'Engelska', 'Hindi', 'Mandarin'], correct: 3 },
+  { id: 'flytende-ikke-metall-brom', text: 'Vilken icke-metall är flytande vid rumstemperatur?', options: ['Jod', 'Brom', 'Klor', 'Fosfor'], correct: 1 },
+  { id: 'ingen-permanente-elver-saudi', text: 'Vilket av dessa länder saknar permanenta floder?', options: ['Saudiarabien', 'Egypten', 'Iran', 'Jordan'], correct: 0 },
+  { id: 'bokstav-q-ingen-delstat', text: 'Vilken bokstav finns inte i namnet på någon amerikansk delstat?', options: ['X', 'Z', 'Q', 'J'], correct: 2 },
 ];

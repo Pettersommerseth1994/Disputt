@@ -875,4 +875,16 @@ export const QUESTIONS_DA = [
   { id: 'miso-soyabonner', text: 'Hvad er miso lavet af?', options: ['Tang og salt', 'Hvede og sukker', 'Sesamfrø og olie', 'Fermenterede sojabønner'], correct: 3 },
   { id: 'al-dente-til-tannen', text: 'Hvad betyder «al dente» bogstaveligt?', options: ['Til tanden', 'Til frokost', 'Med salt', 'Til fingeren'], correct: 0 },
   { id: 'panna-cotta-kokt-flote', text: 'Hvad betyder «panna cotta» bogstaveligt?', options: ['Kogt fløde', 'Brændt creme', 'Kold mælk', 'Sød ost'], correct: 0 },
+
+  // ---- Runde 6 (2026-11-14): tilfeldige universelle spørsmål (dyr, kropp, rom, kjemi, språk, geografi)
+  { id: 'wombat-kubeformet-avforing', text: 'Hvilket dyr laver kubeformet afføring?', options: ['Wombat', 'Koala', 'Kænguru', 'Tasmansk djævel'], correct: 0 },
+  { id: 'antall-oyne-bie', text: 'Hvor mange øjne har en bi?', options: ['2', '3', '5', '6'], correct: 2 },
+  { id: 'blekksprut-bla-blod', text: 'Hvilken farve har blodet fra en blæksprutte?', options: ['Grøn', 'Rød', 'Blå', 'Gul'], correct: 2 },
+  { id: 'sjiraff-syv-nakkevirvler', text: 'Hvor mange halshvirvler har en giraf?', options: ['5', '7', '14', '21'], correct: 1 },
+  { id: 'piano-88-tangenter', text: 'Hvor mange tangenter har et standard klaver?', options: ['72', '76', '84', '88'], correct: 3 },
+  { id: 'planet-kortest-dag-jupiter', text: 'Hvilken planet har det korteste døgn?', options: ['Jupiter', 'Merkur', 'Venus', 'Mars'], correct: 0 },
+  { id: 'flest-morsmalstalere-mandarin', text: 'Hvilket sprog har flest modersmålstalere?', options: ['Spansk', 'Engelsk', 'Hindi', 'Mandarin'], correct: 3 },
+  { id: 'flytende-ikke-metall-brom', text: 'Hvilket ikke-metal er flydende ved stuetemperatur?', options: ['Jod', 'Brom', 'Klor', 'Fosfor'], correct: 1 },
+  { id: 'ingen-permanente-elver-saudi', text: 'Hvilket af disse lande har ingen permanente floder?', options: ['Saudi-Arabien', 'Egypten', 'Iran', 'Jordan'], correct: 0 },
+  { id: 'bokstav-q-ingen-delstat', text: 'Hvilket bogstav er ikke i navnet på nogen amerikansk delstat?', options: ['X', 'Z', 'Q', 'J'], correct: 2 },
 ];
