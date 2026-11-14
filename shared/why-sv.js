@@ -1101,5 +1101,49 @@ export const WHY_SV = {
   "storst-fugl-struts": {
     "why": "Strutsen är världens största fågel. Den kan bli upp till 2,7 meter hög och väga långt över 100 kilo, mer än emu, nandu och kasuar.",
     "source": "Wikipedia"
+  },
+  "antall-pirates-of-the-caribbean": {
+    "why": "Det har gjorts fem «Pirates of the Caribbean»-filmer, från «The Curse of the Black Pearl» 2003 till «Dead Men Tell No Tales» 2017. Per 2026 har en sjätte film inget känt premiärdatum.",
+    "source": "Wikipedia"
+  },
+  "ikke-hovedingrediens-ratatouille-potet": {
+    "why": "Ratatouille görs klassiskt av aubergine, squash (zucchini), tomat och paprika, ofta med lök och vitlök. Potatis hör inte hemma i den provensalska grönsaksrätten.",
+    "source": "Wikipedia"
+  },
+  "antall-harry-potter-filmer": {
+    "why": "Det har gjorts åtta Harry Potter-filmer, från 2001 till 2011, eftersom den sista boken delades i två filmer. Böckerna är sju.",
+    "source": "Wikipedia"
+  },
+  "antall-indiana-jones-filmer": {
+    "why": "Det har gjorts fem Indiana Jones-filmer, från «Raiders of the Lost Ark» 1981 till «Dial of Destiny» 2023. Den femte beskrevs som den sista, och per 2026 är ingen sjätte film aviserad.",
+    "source": "Wikipedia"
+  },
+  "antall-skywalker-sagaen": {
+    "why": "Skywalker-sagan har nio filmer, avsnitt I–IX, från «A New Hope» 1977 till «The Rise of Skywalker» 2019. Spin-off-filmer som «Rogue One» räknas inte med.",
+    "source": "Wikipedia"
+  },
+  "antall-tilbake-til-fremtiden": {
+    "why": "«Tillbaka till framtiden» har tre filmer, från 1985, 1989 och 1990, med Michael J. Fox och Christopher Lloyd i huvudrollerna.",
+    "source": "Wikipedia"
+  },
+  "baba-ganoush-aubergine": {
+    "why": "Baba ganoush är en dip av grillad aubergine, tahini, citron och vitlök från Levanten. Hummus görs däremot av kikärtor.",
+    "source": "Wikipedia"
+  },
+  "worcestersaus-ansjos": {
+    "why": "Worcestersås görs bland annat av ansjovis, tamarind, vinäger, melass, lök och vitlök. Ansjovisen ger såsen umami-smaken, även om vissa märken är utan fisk.",
+    "source": "Wikipedia"
+  },
+  "bearnaise-estragon": {
+    "why": "Béarnaisesås görs av smör och äggulor med en reduktion av vinäger, schalottenlök och dragon. Dragon är örten som ger den dess typiska smak.",
+    "source": "Wikipedia"
+  },
+  "vermicelli-sma-ormer": {
+    "why": "«Vermicelli» betyder «små maskar» på italienska, eftersom de tunna pastatrådarna liknar maskar. Penne betyder «fjäderpennor», conchiglie «snäckor» och farfalle «fjärilar».",
+    "source": "Merriam-Webster og Wikipedia"
+  },
+  "seitan-hvetegluten": {
+    "why": "Seitan görs av vetegluten, proteinet som blir kvar när stärkelsen sköljs ut ur vetemjöl. Det används som köttersättning i vegetarisk mat.",
+    "source": "Wikipedia"
   }
 };

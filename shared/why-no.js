@@ -1114,5 +1114,49 @@ export const WHY_NO = {
   "storst-fugl-struts": {
     "why": "Strutsen er verdens største fugl. Den kan bli opptil 2,7 meter høy og veie godt over 100 kilo, mer enn emu, nandu og kasuar.",
     "source": "Wikipedia"
+  },
+  "antall-pirates-of-the-caribbean": {
+    "why": "Det er laget fem «Pirates of the Caribbean»-filmer, fra «The Curse of the Black Pearl» i 2003 til «Dead Men Tell No Tales» i 2017. Per 2026 har en sjette film ingen kjent premieredato.",
+    "source": "Wikipedia"
+  },
+  "ikke-hovedingrediens-ratatouille-potet": {
+    "why": "Ratatouille lages klassisk av aubergine, squash (courgette), tomat og paprika, ofte med løk og hvitløk. Potet hører ikke med i den provençalske grønnsaksretten.",
+    "source": "Wikipedia"
+  },
+  "antall-harry-potter-filmer": {
+    "why": "Det er laget åtte Harry Potter-filmer, fra 2001 til 2011, siden den siste boka ble delt i to filmer. Bøkene er sju.",
+    "source": "Wikipedia"
+  },
+  "antall-indiana-jones-filmer": {
+    "why": "Det er laget fem Indiana Jones-filmer, fra «Raiders of the Lost Ark» i 1981 til «Dial of Destiny» i 2023. Den femte ble omtalt som den siste, og per 2026 er ingen sjette film annonsert.",
+    "source": "Wikipedia"
+  },
+  "antall-skywalker-sagaen": {
+    "why": "Skywalker-sagaen har ni filmer, episode I–IX, fra «A New Hope» i 1977 til «The Rise of Skywalker» i 2019. Spin-offfilmer som «Rogue One» regnes ikke med.",
+    "source": "Wikipedia"
+  },
+  "antall-tilbake-til-fremtiden": {
+    "why": "«Tilbake til fremtiden» har tre filmer, fra 1985, 1989 og 1990, med Michael J. Fox og Christopher Lloyd i hovedrollene.",
+    "source": "Wikipedia"
+  },
+  "baba-ganoush-aubergine": {
+    "why": "Baba ganoush er en dipp av grillet aubergine, tahini, sitron og hvitløk fra Levanten. Hummus lages derimot av kikerter.",
+    "source": "Wikipedia"
+  },
+  "worcestersaus-ansjos": {
+    "why": "Worcestersaus lages blant annet av ansjos, tamarind, eddik, melasse, løk og hvitløk. Ansjosen gir sausen umami-smaken, selv om noen merker er uten fisk.",
+    "source": "Wikipedia"
+  },
+  "bearnaise-estragon": {
+    "why": "Bearnaisesaus lages av smør og eggeplommer med en reduksjon av eddik, sjalottløk og estragon. Estragon er urten som gir den den typiske smaken.",
+    "source": "Wikipedia"
+  },
+  "vermicelli-sma-ormer": {
+    "why": "«Vermicelli» betyr «små ormer» på italiensk, fordi de tynne pastatrådene ligner på mark. Penne betyr «fjærpenner», conchiglie «skjell» og farfalle «sommerfugler».",
+    "source": "Merriam-Webster og Wikipedia"
+  },
+  "seitan-hvetegluten": {
+    "why": "Seitan lages av hvetegluten, proteinet som blir igjen når stivelsen skylles ut av hvetemel. Det brukes som kjøtterstatning i vegetarmat.",
+    "source": "Wikipedia"
   }
 };

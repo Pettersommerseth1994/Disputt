@@ -875,4 +875,17 @@ export const QUESTIONS_SV = [
   { id: 'ikke-streep-notting-hill', text: 'Vilken av dessa filmer har Meryl Streep inte medverkat i?', options: ['Mamma Mia!', 'Notting Hill', 'The Devil Wears Prada', "Sophie's Choice"], correct: 1 },
   { id: 'storst-afrika-algerie', text: 'Vilket land är störst till ytan i Afrika?', options: ['DR Kongo', 'Sudan', 'Libyen', 'Algeriet'], correct: 3 },
   { id: 'storst-fugl-struts', text: 'Vilken av dessa fåglar är störst?', options: ['Emu', 'Nandu', 'Struts', 'Kasuar'], correct: 2 },
+
+  // ---- Runde 4 (2026-11-14): filmserier og mat (ingredienser, navn)
+  { id: 'antall-pirates-of-the-caribbean', text: 'Hur många «Pirates of the Caribbean»-filmer finns det?', options: ['4', '5', '6', '7'], correct: 1 },
+  { id: 'ikke-hovedingrediens-ratatouille-potet', text: 'Vilken av dessa är inte en huvudingrediens i ratatouille?', options: ['Potatis', 'Aubergine', 'Squash', 'Paprika'], correct: 0 },
+  { id: 'antall-harry-potter-filmer', text: 'Hur många Harry Potter-filmer finns det?', options: ['7', '8', '9', '10'], correct: 1 },
+  { id: 'antall-indiana-jones-filmer', text: 'Hur många Indiana Jones-filmer finns det?', options: ['3', '4', '5', '6'], correct: 2 },
+  { id: 'antall-skywalker-sagaen', text: 'Hur många filmer ingår i Skywalker-sagan i Star Wars?', options: ['6', '8', '9', '12'], correct: 2 },
+  { id: 'antall-tilbake-til-fremtiden', text: 'Hur många «Tillbaka till framtiden»-filmer finns det?', options: ['2', '3', '4', '5'], correct: 1 },
+  { id: 'baba-ganoush-aubergine', text: 'Vad är huvudingrediensen i baba ganoush?', options: ['Kikärtor', 'Squash', 'Kronärtskocka', 'Aubergine'], correct: 3 },
+  { id: 'worcestersaus-ansjos', text: 'Vilken fisk ingår i Worcestersås?', options: ['Sardin', 'Makrill', 'Tonfisk', 'Ansjovis'], correct: 3 },
+  { id: 'bearnaise-estragon', text: 'Vilken ört ger béarnaisesåsen dess typiska smak?', options: ['Dragon', 'Dill', 'Persilja', 'Rosmarin'], correct: 0 },
+  { id: 'vermicelli-sma-ormer', text: 'Vad betyder pastanamnet «vermicelli»?', options: ['Små fjädrar', 'Små snäckor', 'Små maskar', 'Små fjärilar'], correct: 2 },
+  { id: 'seitan-hvetegluten', text: 'Vad är seitan gjord av?', options: ['Sojabönor', 'Kikärtor', 'Svamp', 'Vetegluten'], correct: 3 },
 ];

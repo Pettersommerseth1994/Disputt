@@ -1101,5 +1101,49 @@ export const WHY_DA = {
   "storst-fugl-struts": {
     "why": "Strudsen er verdens største fugl. Den kan blive op til 2,7 meter høj og veje godt over 100 kilo, mere end emu, nandu og kasuar.",
     "source": "Wikipedia"
+  },
+  "antall-pirates-of-the-caribbean": {
+    "why": "Der er lavet fem «Pirates of the Caribbean»-film, fra «The Curse of the Black Pearl» i 2003 til «Dead Men Tell No Tales» i 2017. Per 2026 har en sjette film ingen kendt premieredato.",
+    "source": "Wikipedia"
+  },
+  "ikke-hovedingrediens-ratatouille-potet": {
+    "why": "Ratatouille laves klassisk af aubergine, squash (courgette), tomat og peberfrugt, ofte med løg og hvidløg. Kartoffel hører ikke med i den provencalske grøntsagsret.",
+    "source": "Wikipedia"
+  },
+  "antall-harry-potter-filmer": {
+    "why": "Der er lavet otte Harry Potter-film, fra 2001 til 2011, fordi den sidste bog blev delt i to film. Bøgerne er syv.",
+    "source": "Wikipedia"
+  },
+  "antall-indiana-jones-filmer": {
+    "why": "Der er lavet fem Indiana Jones-film, fra «Raiders of the Lost Ark» i 1981 til «Dial of Destiny» i 2023. Den femte blev omtalt som den sidste, og per 2026 er ingen sjette film annonceret.",
+    "source": "Wikipedia"
+  },
+  "antall-skywalker-sagaen": {
+    "why": "Skywalker-sagaen har ni film, episode I–IX, fra «A New Hope» i 1977 til «The Rise of Skywalker» i 2019. Spin-off-film som «Rogue One» regnes ikke med.",
+    "source": "Wikipedia"
+  },
+  "antall-tilbake-til-fremtiden": {
+    "why": "«Tilbage til fremtiden» har tre film, fra 1985, 1989 og 1990, med Michael J. Fox og Christopher Lloyd i hovedrollerne.",
+    "source": "Wikipedia"
+  },
+  "baba-ganoush-aubergine": {
+    "why": "Baba ganoush er en dip af grillet aubergine, tahini, citron og hvidløg fra Levanten. Hummus laves derimod af kikærter.",
+    "source": "Wikipedia"
+  },
+  "worcestersaus-ansjos": {
+    "why": "Worcestershiresauce laves blandt andet af ansjoser, tamarind, eddike, melasse, løg og hvidløg. Ansjosen giver saucen umami-smagen, selv om nogle mærker er uden fisk.",
+    "source": "Wikipedia"
+  },
+  "bearnaise-estragon": {
+    "why": "Bearnaisesauce laves af smør og æggeblommer med en reduktion af eddike, skalotteløg og estragon. Estragon er urten, der giver den dens typiske smag.",
+    "source": "Wikipedia"
+  },
+  "vermicelli-sma-ormer": {
+    "why": "«Vermicelli» betyder «små orme» på italiensk, fordi de tynde pastatråde ligner orme. Penne betyder «fjerpenne», conchiglie «skaller» og farfalle «sommerfugle».",
+    "source": "Merriam-Webster og Wikipedia"
+  },
+  "seitan-hvetegluten": {
+    "why": "Seitan laves af hvedegluten, proteinet der bliver tilbage, når stivelsen skylles ud af hvedemel. Det bruges som køderstatning i vegetarmad.",
+    "source": "Wikipedia"
   }
 };

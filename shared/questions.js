@@ -834,6 +834,19 @@ export const QUESTIONS = [
   { id: 'ikke-streep-notting-hill', text: 'Hvilken av disse filmene har Meryl Streep ikke spilt i?', options: ['Mamma Mia!', 'Notting Hill', 'The Devil Wears Prada', "Sophie's Choice"], correct: 1 },
   { id: 'storst-afrika-algerie', text: 'Hvilket land er størst i areal i Afrika?', options: ['DR Kongo', 'Sudan', 'Libya', 'Algerie'], correct: 3 },
   { id: 'storst-fugl-struts', text: 'Hvilken av disse fuglene er størst?', options: ['Emu', 'Nandu', 'Struts', 'Kasuar'], correct: 2 },
+
+  // ---- Runde 4 (2026-11-14): filmserier og mat (ingredienser, navn)
+  { id: 'antall-pirates-of-the-caribbean', text: 'Hvor mange «Pirates of the Caribbean»-filmer er det?', options: ['4', '5', '6', '7'], correct: 1 },
+  { id: 'ikke-hovedingrediens-ratatouille-potet', text: 'Hvilken av disse er ikke en hovedingrediens i ratatouille?', options: ['Potet', 'Aubergine', 'Squash', 'Paprika'], correct: 0 },
+  { id: 'antall-harry-potter-filmer', text: 'Hvor mange Harry Potter-filmer er det?', options: ['7', '8', '9', '10'], correct: 1 },
+  { id: 'antall-indiana-jones-filmer', text: 'Hvor mange Indiana Jones-filmer er det?', options: ['3', '4', '5', '6'], correct: 2 },
+  { id: 'antall-skywalker-sagaen', text: 'Hvor mange filmer er det i Skywalker-sagaen i Star Wars?', options: ['6', '8', '9', '12'], correct: 2 },
+  { id: 'antall-tilbake-til-fremtiden', text: 'Hvor mange «Tilbake til fremtiden»-filmer er det?', options: ['2', '3', '4', '5'], correct: 1 },
+  { id: 'baba-ganoush-aubergine', text: 'Hva er hovedingrediensen i baba ganoush?', options: ['Kikerter', 'Squash', 'Artisjokk', 'Aubergine'], correct: 3 },
+  { id: 'worcestersaus-ansjos', text: 'Hvilken fisk er en ingrediens i Worcestersaus?', options: ['Sardin', 'Makrell', 'Tunfisk', 'Ansjos'], correct: 3 },
+  { id: 'bearnaise-estragon', text: 'Hvilken urt gir bearnaisesaus sin typiske smak?', options: ['Estragon', 'Dill', 'Persille', 'Rosmarin'], correct: 0 },
+  { id: 'vermicelli-sma-ormer', text: 'Hva betyr pastanavnet «vermicelli»?', options: ['Små fjær', 'Små skjell', 'Små ormer', 'Små sommerfugler'], correct: 2 },
+  { id: 'seitan-hvetegluten', text: 'Hva er seitan laget av?', options: ['Soyabønner', 'Kikerter', 'Sopp', 'Hvetegluten'], correct: 3 },
 ];
 
 export const LETTERS = ['A', 'B', 'C', 'D'];

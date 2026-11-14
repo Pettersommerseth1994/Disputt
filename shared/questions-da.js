@@ -853,4 +853,17 @@ export const QUESTIONS_DA = [
   { id: 'ikke-streep-notting-hill', text: 'Hvilken af disse film har Meryl Streep ikke spillet i?', options: ['Mamma Mia!', 'Notting Hill', 'The Devil Wears Prada', "Sophie's Choice"], correct: 1 },
   { id: 'storst-afrika-algerie', text: 'Hvilket land er størst i areal i Afrika?', options: ['DR Congo', 'Sudan', 'Libyen', 'Algeriet'], correct: 3 },
   { id: 'storst-fugl-struts', text: 'Hvilken af disse fugle er størst?', options: ['Emu', 'Nandu', 'Struds', 'Kasuar'], correct: 2 },
+
+  // ---- Runde 4 (2026-11-14): filmserier og mat (ingredienser, navn)
+  { id: 'antall-pirates-of-the-caribbean', text: 'Hvor mange «Pirates of the Caribbean»-film er der?', options: ['4', '5', '6', '7'], correct: 1 },
+  { id: 'ikke-hovedingrediens-ratatouille-potet', text: 'Hvilken af disse er ikke en hovedingrediens i ratatouille?', options: ['Kartoffel', 'Aubergine', 'Squash', 'Peberfrugt'], correct: 0 },
+  { id: 'antall-harry-potter-filmer', text: 'Hvor mange Harry Potter-film er der?', options: ['7', '8', '9', '10'], correct: 1 },
+  { id: 'antall-indiana-jones-filmer', text: 'Hvor mange Indiana Jones-film er der?', options: ['3', '4', '5', '6'], correct: 2 },
+  { id: 'antall-skywalker-sagaen', text: 'Hvor mange film er der i Skywalker-sagaen i Star Wars?', options: ['6', '8', '9', '12'], correct: 2 },
+  { id: 'antall-tilbake-til-fremtiden', text: 'Hvor mange «Tilbage til fremtiden»-film er der?', options: ['2', '3', '4', '5'], correct: 1 },
+  { id: 'baba-ganoush-aubergine', text: 'Hvad er hovedingrediensen i baba ganoush?', options: ['Kikærter', 'Squash', 'Artiskok', 'Aubergine'], correct: 3 },
+  { id: 'worcestersaus-ansjos', text: 'Hvilken fisk er en ingrediens i Worcestershiresauce?', options: ['Sardin', 'Makrel', 'Tun', 'Ansjos'], correct: 3 },
+  { id: 'bearnaise-estragon', text: 'Hvilken urt giver bearnaisesauce dens typiske smag?', options: ['Estragon', 'Dill', 'Persille', 'Rosmarin'], correct: 0 },
+  { id: 'vermicelli-sma-ormer', text: 'Hvad betyder pastanavnet «vermicelli»?', options: ['Små fjer', 'Små muslingeskaller', 'Små orme', 'Små sommerfugle'], correct: 2 },
+  { id: 'seitan-hvetegluten', text: 'Hvad er seitan lavet af?', options: ['Sojabønner', 'Kikærter', 'Svampe', 'Hvedegluten'], correct: 3 },
 ];
