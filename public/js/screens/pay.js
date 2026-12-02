@@ -80,7 +80,9 @@ function PlanCard({ plan, selected, locked = false, deal = null, black = false, 
     </span>
     ${deal
       ? html`<span class="plan__price plan__price--deal"><s class="plan__was">${formatPrice(plan.price)}</s><span>${kr(deal.now)}</span>${approx(deal.now / 100)}</span>`
-      : html`<span class="plan__price">${formatPrice(plan.price)}${approx(plan.price)}</span>`}
+      : plan.was
+        ? html`<span class="plan__price plan__price--deal"><span class="plan__was-row"><span class="plan__off">−50 %</span><s class="plan__was">${formatPrice(plan.was)}</s></span><span>${formatPrice(plan.price)}</span>${approx(plan.price)}</span>`
+        : html`<span class="plan__price">${formatPrice(plan.price)}${approx(plan.price)}</span>`}
     ${plan.badge && html`<span class="plan__badge">${t(plan.badge)}</span>`}
   </label>`;
 }

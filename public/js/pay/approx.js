@@ -24,7 +24,7 @@ export function approxPrice(nok, lang) {
   return { amount: upToNine(nok / rate.nokPer), code: rate.code };
 }
 
-/** The three packages for the landing page: { da: { 149: 109, … }, sv: { … } }. */
-export function approxTable(prices = [149, 199, 299]) {
+/** The three packages for the landing page: { da: { 75: 59, … }, sv: { … } }. */
+export function approxTable(prices = [75, 100, 150]) {
   return Object.fromEntries(Object.keys(RATES).map((lang) => [lang, Object.fromEntries(prices.map((p) => [p, approxPrice(p, lang).amount]))]));
 }

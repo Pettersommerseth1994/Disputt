@@ -658,6 +658,10 @@
 .input--small { min-height: 2.9rem; padding: 0.4rem 0.9rem; font-size: 1.1rem; letter-spacing: 0.04em; box-shadow: 3px 4px 0 var(--edge); }
 .plan__price--deal { display: flex; flex-direction: column; align-items: flex-end; gap: 0.2rem; }
 .plan__was { font-size: 0.85rem; font-weight: 700; opacity: 0.6; text-decoration-thickness: 2px; }
+/* the packages are sold at half price (plans.js, `was`): «−50 %» next to the old price, struck through */
+.plan__was-row { display: flex; align-items: center; gap: 0.45rem; }
+.plan__off { padding: 0.05rem 0.5rem 0.1rem; border-radius: var(--r-pill); font-family: var(--font-text); font-weight: 800; font-size: 0.75rem; line-height: 1.3; color: var(--ink); background: var(--tex-grain), var(--yellow); box-shadow: 0 2px 0 var(--yellow-deep); transform: rotate(-3deg); }
+.plan.is-selected .plan__off { background: var(--ink); color: var(--yellow); box-shadow: none; }
 
 /* Black month (a discount code that starts with BLACK, pay/campaign.js): the packages that get a lower price are dark with a yellow edge and the new price in yellow,
    and the line above them has a yellow sticker that says what the chosen package saves. */

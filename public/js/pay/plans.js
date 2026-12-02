@@ -8,24 +8,29 @@
 import { localeOf, t, tx } from '../i18n/lang.js';
 import { withCurrency } from './currency.js';
 
+// `was` is the price from 20 October 2026 until 2 December 2026; the packages are sold at half of it from then on (the page shows the old price struck through and "−50 %").
+// What is charged is the price in Shopify (the owner sets it there, in whole kroner: 75, 100, 150), so the two must be changed together.
 export const PLANS = [
   {
     id: 'evening',
     name: tx('En kveld'),
-    price: 149,
+    price: 75,
+    was: 149,
     length: tx('12 timer'),
     badge: tx('Mest populær'),
   },
   {
     id: 'weekend',
     name: tx('En helg'),
-    price: 199,
+    price: 100,
+    was: 199,
     length: tx('72 timer'),
   },
   {
     id: 'year',
     name: tx('For ett år'),
-    price: 299,
+    price: 150,
+    was: 299,
     length: tx('12 måneder'),
   },
 ];

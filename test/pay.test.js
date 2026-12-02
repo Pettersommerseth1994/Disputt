@@ -149,7 +149,7 @@ describe('the restore code', () => {
 
 describe('the packages', () => {
   it('are the three the host can buy, with the prices from the plan', () => {
-    assert.deepEqual(PLANS.map((p) => [p.id, p.name, p.price]), [['evening', 'En kveld', 149], ['weekend', 'En helg', 199], ['year', 'For ett år', 299]]);
+    assert.deepEqual(PLANS.map((p) => [p.id, p.name, p.price]), [['evening', 'En kveld', 75], ['weekend', 'En helg', 100], ['year', 'For ett år', 150]]);
     assert.equal(planById(DEFAULT_PLAN).id, 'evening');
     assert.equal(planById('nope'), null);
     assert.equal(planById('lifetime').name, 'Livstid', 'Livstid is not for sale, but a host who bought it is still told its name');
@@ -158,7 +158,8 @@ describe('the packages', () => {
 
   it('cost on the page what the payment server will accept (and nothing else)', () => {
     assert.deepEqual(PLANS.map((p) => p.id).sort(), Object.keys(mod.PLANS).filter((id) => id !== 'lifetime').sort(), 'the page offers what the Stripe edition has, Livstid excepted');
-    for (const p of PLANS) assert.equal(p.price * 100, mod.PLANS[p.id].amount, `${p.id}: the price on the page and in payments/worker.js must be the same`);
+    // (the Stripe edition is not used since Shopify, and keeps the prices from before the half-price sale: the page's `was`; what is charged now is the price in Shopify)
+    for (const p of PLANS) assert.equal(p.was * 100, mod.PLANS[p.id].amount, `${p.id}: the old price on the page and in payments/worker.js must be the same`);
     const noon = Date.UTC(2027, 0, 15, 12) / 1000;
     assert.equal(mod.PLANS.evening.ends(noon), noon + 12 * 3600);
     assert.match(PLANS.find((p) => p.id === 'evening').length, /^12 timer$/);

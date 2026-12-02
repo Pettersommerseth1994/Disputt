@@ -14,9 +14,9 @@ Innhold: [Kort fortalt](#kort-fortalt) · [1. Slik virker det](#1-slik-virker-de
 
 | Pakke | Pris | Varighet |
 | --- | --- | --- |
-| **En kveld** (mest populær) | 149 kr | 12 timer fra betalingen |
-| **En helg** | 199 kr | 72 timer fra betalingen |
-| **For ett år** | 299 kr | 12 måneder fra betalingen |
+| **En kveld** (mest populær) | 75 kr (før 149 kr) | 12 timer fra betalingen |
+| **En helg** | 100 kr (før 199 kr) | 72 timer fra betalingen |
+| **For ett år** | 150 kr (før 299 kr) | 12 måneder fra betalingen |
 
 *Livstid (299 kr) ble solgt til 20. oktober 2026. Produktet er arkivert i Shopify, men betalingsserveren og spillet kjenner det fortsatt, så en som har kjøpt den beholder den.*
 
@@ -131,9 +131,9 @@ Butikken er en egen butikk for Disputt, med egen månedspris. Planen *Basic* hol
 
 | Tittel | Pris | Beskrivelse (lim inn) |
 | --- | --- | --- |
-| **Disputt – En kveld (12 timer)** | 149 kr | Tilgang til alle runder i Disputt i 12 timer fra du betaler, til én spillekveld. Én betaling, ingenting fornyes. Bare verten betaler: de andre spiller gratis på sine egne telefoner. Du får en kode på e-post som gir deg tilgangen tilbake på en annen telefon. |
-| **Disputt – En helg (72 timer)** | 199 kr | Tilgang til alle runder i Disputt i 72 timer fra du betaler, til en helg eller en hyttetur. Én betaling, ingenting fornyes. Bare verten betaler: de andre spiller gratis på sine egne telefoner. Du får en kode på e-post som gir deg tilgangen tilbake på en annen telefon. |
-| **Disputt – For ett år (12 måneder)** | 299 kr | Tilgang til alle runder i Disputt i 12 måneder fra du betaler, til faste spillekvelder. Én betaling, og tilgangen fornyes ikke av seg selv. Bare verten betaler: de andre spiller gratis på sine egne telefoner. Du får en kode på e-post som gir deg tilgangen tilbake på en annen telefon. |
+| **Disputt – En kveld (12 timer)** | 75 kr | Tilgang til alle runder i Disputt i 12 timer fra du betaler, til én spillekveld. Én betaling, ingenting fornyes. Bare verten betaler: de andre spiller gratis på sine egne telefoner. Du får en kode på e-post som gir deg tilgangen tilbake på en annen telefon. |
+| **Disputt – En helg (72 timer)** | 100 kr | Tilgang til alle runder i Disputt i 72 timer fra du betaler, til en helg eller en hyttetur. Én betaling, ingenting fornyes. Bare verten betaler: de andre spiller gratis på sine egne telefoner. Du får en kode på e-post som gir deg tilgangen tilbake på en annen telefon. |
+| **Disputt – For ett år (12 måneder)** | 150 kr | Tilgang til alle runder i Disputt i 12 måneder fra du betaler, til faste spillekvelder. Én betaling, og tilgangen fornyes ikke av seg selv. Bare verten betaler: de andre spiller gratis på sine egne telefoner. Du får en kode på e-post som gir deg tilgangen tilbake på en annen telefon. |
 
 For hvert produkt:
 

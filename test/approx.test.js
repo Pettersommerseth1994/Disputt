@@ -14,7 +14,7 @@ test('upToNine: the next number that ends in 9, never lower than the number itse
 });
 
 test('the packages: what a Dane and a Swede read (rates of 2026-11-04)', () => {
-  assert.deepEqual(approxTable(), { da: { 149: 109, 199: 149, 299: 219 }, sv: { 149: 159, 199: 219, 299: 319 } });
+  assert.deepEqual(approxTable(), { da: { 75: 59, 100: 79, 150: 109 }, sv: { 75: 89, 100: 109, 150: 159 } });
 });
 
 test('what is shown is never less than the NOK price at the rate (for any price a host can pay)', () => {
