@@ -688,3 +688,9 @@
 /* The code of the game, in the poeng sheet and the host's options (screens/sheets.js) */
 .gamecode { padding: var(--s-3) var(--s-4); }
 .gamecode__code { font-size: 2.4rem; letter-spacing: 0.18em; line-height: 1; color: var(--yellow); }
+
+/* The strip with the leader above the packages (screens/pay.js, Standing): low, one row */
+.muren { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: var(--s-3); padding: 0.4rem var(--s-3); }
+.muren__lead { display: flex; flex-direction: column; gap: 0.25rem; min-width: 0; }
+.muren__big { margin: 0; font-size: 0.9rem; line-height: 1.15; }
+.muren__each { margin: 0; font-weight: 700; font-size: 0.95rem; color: var(--cream); }

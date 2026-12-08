@@ -2,6 +2,10 @@
 // Prices are NOK: «kr» in Norwegian, «NOK» (with a non-breaking space) here, see public/js/pay/currency.js.
 // The last part holds what the payment servers say (payments/worker*.js): the key is their sentence, letter for letter; the page translates it with tServer().
 export default {
+  // the leader strip above the packages (screens/pay.js, Standing)
+  '{names} mangler {points} for å vinne.': '{names} mangler {points} for at vinde.',
+  'Stillingen': 'Stillingen',
+  'Med {n} spillere er det ca. {price} per person.': 'Med {n} spillere er det ca. {price} pr. person.',
   'En kveld': 'En aften',
   'En helg': 'En weekend',
   'For ett år': 'For ét år',

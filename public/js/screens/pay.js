@@ -5,7 +5,8 @@
 import { html, useEffect, useRef, useState } from '../vendor/htm-preact.js';
 import { getLang, t, tx } from '../i18n/lang.js';
 import { setStore, toast, useStore } from '../store.js';
-import { Button, Sheet } from '../ui.js';
+import { Avatar, Button, Sheet } from '../ui.js';
+import { ranking } from '../util.js';
 import { joinNames } from '../impostors.js';
 import { cx } from '../util.js';
 import { formatCodeInput, isActive, normalizeCode } from '../pay/pass.js';
@@ -88,6 +89,25 @@ function PlanCard({ plan, selected, locked = false, deal = null, black = false, 
 }
 
 /**
+ * A low strip above the packages: who leads and how many points they still need, with a bar. The wall comes in the middle of a game (after the free rounds), and
+ * this is what the host sees there: the game is almost won. Nothing is shown before anybody has scored.
+ */
+function Standing({ view }) {
+  const rows = ranking(view.players);
+  const lead = rows[0];
+  if (!lead || lead.score < 1 || view.target <= lead.score) return null;
+  const leaders = rows.filter((p) => p.rank === 1);
+  const need = view.target - lead.score;
+  return html`<section class="card muren" aria-label=${t('Stillingen')}>
+    <${Avatar} id=${lead.avatar} size="xs" crown />
+    <div class="muren__lead">
+      <p class="muren__big display">${t('{names} mangler {points} for å vinne.', { names: joinNames(leaders.map((p) => p.name)), points: t('{n} poeng', { n: need }) })}</p>
+      <div class="bar" style=${`--p:${Math.min(1, lead.score / view.target)};--fill:var(--yellow-deep)`}><div class="bar__fill"></div></div>
+    </div>
+  </section>`;
+}
+
+/**
  * The packages and the way to pay. Opened when the host presses "Neste runde" after the free rounds (`gate`), and from
  * "Min tilgang" and "Logg inn" (then it is only a list of what there is to buy).
  */
@@ -130,11 +150,14 @@ export function Paywall({ view = null }) {
 
     ${have && html`<p class="chip chip--yellow paywall__have" role="status">${t('Du har tilgang: {plan} · {validity}', { plan: planName(s.pass.plan), validity: describeValidity(s.pass) })}</p>`}
 
+    ${gate && view?.players && html`<${Standing} view=${view} />`}
+
     ${pay.provider === 'shopify' && html`<${DiscountField} plan=${plan} />`}
 
     <div class="plans" role="radiogroup" aria-label=${t('Velg pakke')}>
       ${offered.map((p) => html`<${PlanCard} key=${p.id} plan=${p} selected=${plan === p.id} locked=${Boolean(s.payWaiting)} deal=${dealFor(s.discount, p.id)} black=${isBlackCode(s.discount?.code)} onSelect=${setPlan} />`)}
     </div>
+    ${view?.players?.length >= 2 && html`<p class="center muren__each">${t('Med {n} spillere er det ca. {price} per person.', { n: view.players.length, price: formatPrice(Math.round((dealFor(s.discount, plan)?.now ?? planById(plan).price * 100) / 100 / view.players.length)) })}</p>`}
     <p class="center paywall__customer"><span class="muted">${t('Er du allerede kunde?')}</span> <${Button} variant="text" onClick=${() => setStore({ sheet: 'login' })}>${t('Logg inn')}</${Button}></p>
 
     <p class="small muted center paywall__fine">
