@@ -2,6 +2,10 @@
 // Prices are NOK: «kr» in Norwegian, «NOK» (with a non-breaking space) here, see public/js/pay/currency.js.
 // The last part holds what the payment servers say (payments/worker*.js): the key is their sentence, letter for letter; the page translates it with tServer().
 export default {
+  // the wall at the start of a game on a phone that has used its free rounds (screens/pay.js)
+  'Velkommen tilbake': 'Velkommen tilbage',
+  'Gratisrundene er brukt': 'Gratisrunderne er brugt',
+  'Dere har brukt gratisrundene på denne telefonen. Verten betaler én gang, så kan alle spille videre.': 'I har brugt gratisrunderne på denne telefon. Værten betaler én gang, så kan alle spille videre.',
   // the leader strip above the packages (screens/pay.js, Standing)
   '{names} mangler {points} for å vinne.': '{names} mangler {points} for at vinde.',
   'Stillingen': 'Stillingen',
@@ -28,12 +32,12 @@ export default {
   'fire runder': 'fire runder',
   'fem runder': 'fem runder',
   '{n} runder': '{n} runder',
-  'Den første runden i hvert spill er gratis.': 'Den første runde i hvert spil er gratis.',
-  'De to første rundene i hvert spill er gratis.': 'De to første runder i hvert spil er gratis.',
-  'De tre første rundene i hvert spill er gratis.': 'De tre første runder i hvert spil er gratis.',
-  'De fire første rundene i hvert spill er gratis.': 'De fire første runder i hvert spil er gratis.',
-  'De fem første rundene i hvert spill er gratis.': 'De fem første runder i hvert spil er gratis.',
-  'De {n} første rundene i hvert spill er gratis.': 'De første {n} runder i hvert spil er gratis.',
+  'Den første runden er gratis.': 'Den første runde er gratis.',
+  'De to første rundene er gratis.': 'De to første runder er gratis.',
+  'De tre første rundene er gratis.': 'De tre første runder er gratis.',
+  'De fire første rundene er gratis.': 'De fire første runder er gratis.',
+  'De fem første rundene er gratis.': 'De fem første runder er gratis.',
+  'De {n} første rundene er gratis.': 'De første {n} runder er gratis.',
   'Koden er kopiert.': 'Koden er kopieret.',
   'Skriv ned koden: {code}': 'Skriv koden ned: {code}',
   'Vilkår': 'Vilkår',

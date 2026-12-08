@@ -49,7 +49,7 @@ Alle er engangsbetalinger. Ingenting fornyes av seg selv. Bare **verten** betale
 
 ### Det verten opplever
 
-1. De to første rundene i hvert spill er gratis.
+1. De tre første rundene er gratis. De telles på verten sin telefon over alle spill (`public/js/pay/free.js`) og nullstilles 72 timer etter den første gratisrunden. Er de brukt, kommer pakkene før første runde i et nytt spill.
 2. Etter runde 2 trykker verten **Neste runde** og får **pakkene**. De andre spillerne ser det de alltid ser mellom runder: «Venter på at verten starter neste runde».
 3. Verten velger pakke, **krysser av** for at de godtar vilkårene og at tilgangen leveres med en gang (da faller angreretten bort, som vilkårene forklarer), og trykker **Betal med kort**.
 4. Butikken åpner seg i en **ny fane**, rett i kassen med pakken valgt. Verten velger Vipps, Apple Pay eller kort og betaler. Spillet står i fanen bak og sier «Venter på betalingen …».

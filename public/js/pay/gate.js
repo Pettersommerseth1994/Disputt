@@ -5,11 +5,16 @@
 import { actions } from '../net.js';
 import { setStore, store } from '../store.js';
 import { needsPayment } from './pass.js';
+import { freeUsedUp, noteRoundStarted } from './free.js';
 import { whenReady } from './payments.js';
 
 /** What "Neste runde" does on the host's points screen: start the round, or show the packages first. */
 export async function requestNextRound(view) {
   await whenReady();
-  if (needsPayment({ payments: store.payments, round: view.round, pass: store.pass })) setStore({ paywall: true });
-  else actions.next();
+  const phone = { payments: store.payments, pass: store.pass };
+  if (needsPayment({ ...phone, round: view.round }) || freeUsedUp(phone)) setStore({ paywall: true });
+  else {
+    noteRoundStarted(phone); // (the free rounds are counted on this phone, over every game: pay/free.js)
+    actions.next();
+  }
 }

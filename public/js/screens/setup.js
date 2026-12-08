@@ -5,7 +5,7 @@
 // module does not have would not load.)
 
 import { html } from '../vendor/htm-preact.js';
-import { actions } from '../net.js';
+import { requestStart } from '../pay/start.js';
 import { t } from '../i18n/lang.js';
 import { setStore, useStore } from '../store.js';
 import { Button, HelpIcon, Logo } from '../ui.js';
@@ -62,7 +62,7 @@ export function PointsStep({ view }) {
     <p class="small muted center">${t('Verten kan bytte underveis, hvis det blir for kort eller for langt.')}</p>
     <div class="dock">
       ${car
-        ? html`<${Button} block variant="lime" onClick=${() => actions.start()} disabled=${!canStart}>${t('Start spillet')}</${Button}>`
+        ? html`<${Button} block variant="lime" onClick=${() => requestStart()} disabled=${!canStart}>${t('Start spillet')}</${Button}>`
         : html`<${Button} block onClick=${() => setStore({ step: 3 })}>${t('Neste')}</${Button}>`}
     </div>
   </main>`;

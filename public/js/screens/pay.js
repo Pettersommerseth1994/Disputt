@@ -11,6 +11,7 @@ import { joinNames } from '../impostors.js';
 import { cx } from '../util.js';
 import { formatCodeInput, isActive, normalizeCode } from '../pay/pass.js';
 import { requestNextRound } from '../pay/gate.js';
+import { freeUsedUp } from '../pay/free.js';
 import { forgetPass, restoreWithCode, startCheckout } from '../pay/payments.js';
 import { DEFAULT_PLAN, describeValidity, formatPrice, planById } from '../pay/plans.js';
 import { dealFor, kr } from '../pay/discount.js';
@@ -24,9 +25,9 @@ const close = () => setStore({ sheet: null });
 // (a number written out gets one text for each number, so that every language can put the words in its own order)
 const ROUNDS = [tx('ingen runder'), tx('én runde'), tx('to runder'), tx('tre runder'), tx('fire runder'), tx('fem runder')];
 const rounds = (n) => (ROUNDS[n] ? t(ROUNDS[n]) : t('{n} runder', { n }));
-const FREE = [null, tx('Den første runden i hvert spill er gratis.'), tx('De to første rundene i hvert spill er gratis.'), tx('De tre første rundene i hvert spill er gratis.'), tx('De fire første rundene i hvert spill er gratis.'), tx('De fem første rundene i hvert spill er gratis.')];
-/** "De to første rundene i hvert spill er gratis." */
-const freeLine = (n) => (FREE[n] ? t(FREE[n]) : t('De {n} første rundene i hvert spill er gratis.', { n }));
+const FREE = [null, tx('Den første runden er gratis.'), tx('De to første rundene er gratis.'), tx('De tre første rundene er gratis.'), tx('De fire første rundene er gratis.'), tx('De fem første rundene er gratis.')];
+/** "De to første rundene er gratis." */
+const freeLine = (n) => (FREE[n] ? t(FREE[n]) : t('De {n} første rundene er gratis.', { n }));
 
 // A text with a tag in the middle: the sentence is translated whole, with {} where the element goes.
 const around = (text, node) => {
@@ -126,7 +127,10 @@ export function Paywall({ view = null }) {
     return () => removeEventListener('pageshow', reset);
   }, []);
   const have = isActive(s.pass);
-  const gate = Boolean(view?.you?.isHost) && view.round >= pay.freeRounds && !have;
+  // the free rounds are counted on this phone over every game (pay/free.js): a host who has used them up meets the packages before the first round of a new game
+  const usedUp = Boolean(view?.you?.isHost) && freeUsedUp({ payments: pay, pass: s.pass });
+  const startWall = usedUp && view.round < pay.freeRounds;
+  const gate = Boolean(view?.you?.isHost) && (view.round >= pay.freeRounds || usedUp) && !have;
   const go = async (method) => {
     setBusy(method);
     setError('');
@@ -143,9 +147,9 @@ export function Paywall({ view = null }) {
   return html`<main class="screen paywall">
     <div class="paywall__top"><${Button} variant="text" onClick=${() => setStore({ paywall: false })}>${t('‹ Tilbake')}</${Button}></div>
     <header class="stack stack--tight">
-      <p class="eyebrow">${gate ? (view.round <= pay.freeRounds ? t('Dere har spilt {rounds} gratis', { rounds: rounds(view.round) }) : t('Dere har spilt {rounds}', { rounds: rounds(view.round) })) : t('For verter')}</p>
-      <h1 class="setup__title rise-in">${gate ? t('Fortsett quizen') : t('Pakker')}</h1>
-      <p class="lead muted">${gate ? t('Verten betaler én gang, så kan alle spille videre.') : t('Bare verten betaler. {free}', { free: freeLine(pay.freeRounds) })}</p>
+      <p class="eyebrow">${startWall ? t('Velkommen tilbake') : gate ? (view.round <= pay.freeRounds ? t('Dere har spilt {rounds} gratis', { rounds: rounds(view.round) }) : t('Dere har spilt {rounds}', { rounds: rounds(view.round) })) : t('For verter')}</p>
+      <h1 class="setup__title rise-in">${startWall ? t('Gratisrundene er brukt') : gate ? t('Fortsett quizen') : t('Pakker')}</h1>
+      <p class="lead muted">${startWall ? t('Dere har brukt gratisrundene på denne telefonen. Verten betaler én gang, så kan alle spille videre.') : gate ? t('Verten betaler én gang, så kan alle spille videre.') : t('Bare verten betaler. {free}', { free: freeLine(pay.freeRounds) })}</p>
     </header>
 
     ${have && html`<p class="chip chip--yellow paywall__have" role="status">${t('Du har tilgang: {plan} · {validity}', { plan: planName(s.pass.plan), validity: describeValidity(s.pass) })}</p>`}

@@ -2,6 +2,10 @@
 // Prices are NOK: «kr» in Norwegian, «NOK» (with a non-breaking space) here, see public/js/pay/currency.js.
 // The last part holds what the payment servers say (payments/worker*.js): the key is their sentence, letter for letter; the page translates it with tServer().
 export default {
+  // the wall at the start of a game on a phone that has used its free rounds (screens/pay.js)
+  'Velkommen tilbake': 'Välkommen tillbaka',
+  'Gratisrundene er brukt': 'Gratisrundorna är använda',
+  'Dere har brukt gratisrundene på denne telefonen. Verten betaler én gang, så kan alle spille videre.': 'Ni har använt gratisrundorna på den här telefonen. Värden betalar en gång, så kan alla spela vidare.',
   // the leader strip above the packages (screens/pay.js, Standing)
   '{names} mangler {points} for å vinne.': '{names} behöver {points} för att vinna.',
   'Stillingen': 'Ställningen',
@@ -28,12 +32,12 @@ export default {
   'fire runder': 'fyra rundor',
   'fem runder': 'fem rundor',
   '{n} runder': '{n} rundor',
-  'Den første runden i hvert spill er gratis.': 'Den första rundan i varje spel är gratis.',
-  'De to første rundene i hvert spill er gratis.': 'De två första rundorna i varje spel är gratis.',
-  'De tre første rundene i hvert spill er gratis.': 'De tre första rundorna i varje spel är gratis.',
-  'De fire første rundene i hvert spill er gratis.': 'De fyra första rundorna i varje spel är gratis.',
-  'De fem første rundene i hvert spill er gratis.': 'De fem första rundorna i varje spel är gratis.',
-  'De {n} første rundene i hvert spill er gratis.': 'De {n} första rundorna i varje spel är gratis.',
+  'Den første runden er gratis.': 'Den första rundan är gratis.',
+  'De to første rundene er gratis.': 'De två första rundorna är gratis.',
+  'De tre første rundene er gratis.': 'De tre första rundorna är gratis.',
+  'De fire første rundene er gratis.': 'De fyra första rundorna är gratis.',
+  'De fem første rundene er gratis.': 'De fem första rundorna är gratis.',
+  'De {n} første rundene er gratis.': 'De {n} första rundorna är gratis.',
   'Koden er kopiert.': 'Koden är kopierad.',
   'Skriv ned koden: {code}': 'Skriv ner koden: {code}',
   'Vilkår': 'Villkor',

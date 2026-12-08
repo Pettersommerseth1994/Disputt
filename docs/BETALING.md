@@ -55,7 +55,7 @@ Alle er engangsbetalinger. Ingenting fornyes av seg selv. Bare **verten** betale
 
 ### Det verten opplever
 
-1. De to første rundene i hvert spill er gratis.
+1. De tre første rundene er gratis. De telles på verten sin telefon over alle spill (`public/js/pay/free.js`) og nullstilles 72 timer etter den første gratisrunden. Er de brukt, kommer pakkene før første runde i et nytt spill.
 2. Etter runde 2 trykker verten **Neste runde** og får **pakkene**. De andre spillerne ser det de alltid ser mellom runder: «Venter på at verten starter neste runde».
 3. Verten velger pakke og trykker **Betal med Vipps** eller **Betal med Apple Pay**. Gjestene får beskjed om at verten betaler og venter.
 4. Verten betaler på **Stripes betalingsside** og sendes tilbake til spillet, i samme fane.

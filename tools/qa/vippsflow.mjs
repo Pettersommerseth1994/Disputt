@@ -172,11 +172,11 @@ export async function payAfterFreeRoundsVipps(t, { host, others, stack, holdMs =
   // (Vipps takes no price of nothing), which gets the code in the cart link; a good code changes the prices, and Vipps is paid the price with it.
   admin.addDiscount('VENN20', { customerGets: { value: { __typename: 'DiscountPercentage', percentage: 0.2 }, items: { __typename: 'AllDiscountItems' } } });
   admin.addDiscount('GRATIS', { customerGets: { value: { __typename: 'DiscountPercentage', percentage: 1 }, items: { __typename: 'AllDiscountItems' } } });
-  assert.equal(await host.page.$$eval('.plan__was', (els) => els.length), 0, 'no code, no struck-out prices');
+  assert.equal(await host.page.$$eval('.plan__was', (els) => els.length), 3, 'no code: the three packages show the old price struck out (the half-price sale, plans.js `was`), and nothing more');
   await host.page.type('#discount-code', 'finnesikke'); // (the field is open from the start, in a dashed box above the packages)
   await clickButton(host, 'Bruk');
   await waitText(host, /Fant ikke den rabattkoden/);
-  assert.equal(await host.page.$$eval('.plan__was', (els) => els.length), 0, 'a code that is no good changes no price');
+  assert.equal(await host.page.$$eval('.plan__was', (els) => els.length), 3, 'a code that is no good changes no price (the three sale prices are all that is struck out)');
   await host.page.$eval('#discount-code', (el) => {
     el.focus();
     el.select(); // (what stands there is replaced by what is typed)
@@ -196,12 +196,12 @@ export async function payAfterFreeRoundsVipps(t, { host, others, stack, holdMs =
   await waitText(host, /Betal med kort/);
   await clickButton(host, 'Fjern');
   await waitText(host, /Har du en rabattkode\?/);
-  assert.equal(await host.page.$$eval('.plan__was', (els) => els.length), 0, 'taken away: the ordinary prices');
+  assert.equal(await host.page.$$eval('.plan__was', (els) => els.length), 3, 'taken away: the ordinary (sale) prices');
   await host.page.type('#discount-code', 'venn20');
   await host.page.keyboard.press('Enter');
   await waitText(host, /20 % rabatt/);
   const deals = await host.page.$$eval('.plan', (els) => els.map((el) => el.querySelector('.plan__price').innerText.replace(/\s+/g, ' ').trim()));
-  assert.deepEqual(deals, ['149 kr 119,20 kr', '199 kr 159,20 kr', '299 kr 239,20 kr'], 'every package shows the old price struck out and the new one');
+  assert.deepEqual(deals, ['75 kr 119,20 kr', '100 kr 159,20 kr', '150 kr 239,20 kr'], 'every package shows the old price struck out and the new one (the price of the page itself is struck out: the pretend shop still lists 149, 199 and 299)');
   await shot(host, '38-discount-20');
   log('a discount code: a bad one is told so, one for nothing is kept to the shop\'s checkout (which gets the code), and a good one changes the prices');
 

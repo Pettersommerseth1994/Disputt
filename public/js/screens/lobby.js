@@ -3,6 +3,7 @@
 
 import { html, useEffect, useRef, useState } from '../vendor/htm-preact.js';
 import { actions } from '../net.js';
+import { requestStart } from '../pay/start.js';
 import { t } from '../i18n/lang.js';
 import { setStore, useStore } from '../store.js';
 import { Avatar, Button, CloseIcon, GearIcon, HelpIcon, Logo, QR, ShareLink, joinUrl } from '../ui.js';
@@ -120,7 +121,7 @@ function HostLobby({ view }) {
             : html`<span class="muted">${need === 1 ? t('Vent på {n} spiller til · minst {min}', { n: need, min: view.limits.min }) : t('Vent på {n} spillere til · minst {min}', { n: need, min: view.limits.min })}</span>`}
         </p>
       </div>
-      <${Button} block variant="lime" onClick=${() => actions.start()} disabled=${!canStart}>${t('Start Disputt')}</${Button}>
+      <${Button} block variant="lime" onClick=${() => requestStart()} disabled=${!canStart}>${t('Start Disputt')}</${Button}>
     </div>
   </main>`;
 }
