@@ -1,4 +1,4 @@
-// Who chooses the questions: the host's step «Hvem velger spørsmålene?» (two cards: the game draws them from every category, or everybody picks three), the screen where
+// Who chooses the questions: the host's step «Spørsmålene skal være:» (two cards: the game draws them from every category, or everybody picks three), the screen where
 // a player picks their three, and the line in the lobby that says what was picked. (A file of its own with a style sheet of its own, css/categories.css, that it loads itself:
 // pages are cached for ten minutes, and a module that imports something an older cached copy of another module does not have would not load.)
 
@@ -14,8 +14,8 @@ import { categoryName } from '../../shared/categories.mjs';
 import { SetupHeader, Steps } from './setup.js';
 
 export const CHOICES = [
-  { id: 'pick', title: tx('Dere velger kategorier'), text: tx('Alle velger tre av ti kategorier, og Disputt trekker spørsmålene derfra.'), hint: tx('Alle velger tre. Flere som velger samme, gir flere spørsmål derfra'), blob: 'blob-5', art: 'star', tone: 'each' },
-  { id: 'random', title: tx('Tilfeldig'), text: tx('Spørsmål fra alle ti kategoriene.'), hint: tx('Disputt trekker blant over 300 spørsmål'), blob: 'blob-1', art: 'sparkle', tone: 'one' },
+  { id: 'pick', title: tx('Kategorier vi velger'), text: tx('Hver av oss velger tre av ti kategorier. Spørsmålene kommer derfra.'), hint: tx('Mest valgte kategori gir flest spørsmål'), blob: 'blob-5', art: 'checks', tone: 'each' },
+  { id: 'random', title: tx('Helt tilfeldige'), text: tx('Disputt trekker blant over 300 spørsmål om alt mulig.'), hint: tx('Alle ti kategoriene, blandet'), blob: 'blob-1', art: 'dice', tone: 'one' },
 ];
 
 /** The host's step after «how long»: random or picked categories. A tap sends the choice to the game; «Neste» goes on to the invitation. */
@@ -23,12 +23,12 @@ export function CategoryModeStep({ view }) {
   const ready = useStylesheet(asset('css/mode-cards.css'));
   const cat = useStylesheet(asset('css/categories.css'));
   if (!ready || !cat) return null;
-  const chosen = view.categories?.mode ?? 'random';
+  const chosen = view.categories?.mode ?? 'pick';
   return html`<main class="screen setup mc-root">
     <${SetupHeader} />
     <${Steps} current=${5} total=${6} onBack=${() => setStore({ step: 2 })} />
-    <h1 class="setup__title rise-in">${t('Hvem velger spørsmålene?')}</h1>
-    <div class="mc-stack" role="radiogroup" aria-label=${t('Hvem velger spørsmålene?')}>
+    <h1 class="setup__title rise-in">${t('Spørsmålene skal være:')}</h1>
+    <div class="mc-stack" role="radiogroup" aria-label=${t('Spørsmålene skal være:')}>
       ${CHOICES.map(
         (c) => html`<button type="button" role="radio" class=${cx('mc-card', `mc-card--${c.tone}`, chosen === c.id && 'is-chosen', chosen !== c.id && 'is-other')} key=${c.id} aria-checked=${chosen === c.id} onClick=${() => actions.categoryMode(c.id)}>
           <span class=${cx('mc-pic', `mc-pic--${c.tone}`)} aria-hidden="true">

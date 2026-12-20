@@ -40,15 +40,16 @@ describe('the categories', () => {
 });
 
 describe('who chooses the questions', () => {
-  it('is random until the host says otherwise, and only the host can say it, in the lobby', () => {
+  it('the players pick until the host says otherwise (the car draws), and only the host can say it, in the lobby', () => {
     const { room, host, players } = lobby(3);
-    assert.equal(room.categoryMode, CATEGORY_MODE.RANDOM);
-    throwsCode(() => room.setCategoryMode(players[1].id, 'pick'), 'not_host');
+    assert.equal(room.categoryMode, CATEGORY_MODE.PICK);
+    assert.equal(lobby(1, { mode: 'car' }).room.categoryMode, CATEGORY_MODE.RANDOM);
+    throwsCode(() => room.setCategoryMode(players[1].id, 'random'), 'not_host');
     throwsCode(() => room.setCategoryMode(host.id, 'whatever'), 'bad_value');
-    room.setCategoryMode(host.id, 'pick');
-    assert.equal(room.viewFor(host.id).categories.mode, 'pick');
+    room.setCategoryMode(host.id, 'random');
+    assert.equal(room.viewFor(host.id).categories.mode, 'random');
     room.start(host.id);
-    throwsCode(() => room.setCategoryMode(host.id, 'random'), 'bad_phase');
+    throwsCode(() => room.setCategoryMode(host.id, 'pick'), 'bad_phase');
   });
 
   it('is not offered in the car', () => {
@@ -59,6 +60,7 @@ describe('who chooses the questions', () => {
 
   it('a player picks three different categories, no more and no fewer', () => {
     const { room, host, players } = lobby(3);
+    room.setCategoryMode(host.id, 'random');
     throwsCode(() => room.setPicks(players[1].id, ['sport', 'film', 'tv']), 'bad_phase'); // (the questions are drawn)
     room.setCategoryMode(host.id, 'pick');
     throwsCode(() => room.setPicks(players[1].id, ['sport', 'film']), 'bad_value');

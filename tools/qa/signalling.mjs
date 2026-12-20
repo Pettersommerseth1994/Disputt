@@ -92,7 +92,8 @@ try {
   await waitText(host, /Steg 4 av 6/);
   await setTarget(host.page, 1); // one point, so that a game is over after a single round
   await clickButton(host, 'Neste');
-  await clickButton(host, 'Neste'); // (who chooses the questions: random, as it is)
+  await clickButton(host, 'Helt tilfeldige'); // (who chooses the questions: picking is chosen from the start; this plays with drawn ones)
+  await clickButton(host, 'Neste');
   await host.page.waitForSelector('.lobby__code', { timeout: 20000 });
   const code = await host.page.$eval('.lobby__code', (el) => el.textContent.trim());
   await waitText(host, /Spillere\s+1\/10/);

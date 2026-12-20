@@ -97,7 +97,8 @@ try {
   await waitText(host, /Steg 4 av 6/);
   await setTarget(host.page, 99); // no end in sight: the rounds go on until all three kinds have come up
   await clickButton(host, 'Neste');
-  await waitText(host, /Steg 5 av 6/); // (who chooses the questions: random, as it is)
+  await waitText(host, /Steg 5 av 6/); // (who chooses the questions: picking is chosen from the start; these tests play with drawn ones)
+  await clickButton(host, 'Helt tilfeldige');
   await clickButton(host, 'Neste');
   await waitText(host, /Steg 6 av 6/);
   const code = await host.page.$eval('.lobby__code', (el) => el.textContent.trim());

@@ -104,7 +104,7 @@ export class Room {
 
     this.deck = [];
     this.lastQuestionIndex = -1;
-    this.categoryMode = CATEGORY_MODE.RANDOM; // (a game saved before the host could choose is random)
+    this.categoryMode = this.mode === MODE.CAR ? CATEGORY_MODE.RANDOM : CATEGORY_MODE.PICK; // (the host's step starts on «pick»; the car always draws; a game saved before the host could choose is random, see fromJSON)
     this.asked = new Set(); // the questions asked since the deck last ran out: a deck drawn again after somebody picked categories leaves them out
     this.createdAt = this.lastActivity = now();
   }

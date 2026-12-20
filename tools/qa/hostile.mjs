@@ -50,7 +50,8 @@ try {
   await clickButton(host, 'Neste');
   await waitText(host, /Steg 4 av 6/);
   await clickButton(host, 'Neste');
-  await clickButton(host, 'Neste'); // (who chooses the questions: random, as it is)
+  await clickButton(host, 'Helt tilfeldige'); // (who chooses the questions: picking is chosen from the start; this plays with drawn ones)
+  await clickButton(host, 'Neste');
   await host.waitForSelector('.lobby__code', { timeout: 20000 });
   const code = await host.$eval('.lobby__code', (el) => el.textContent.trim());
   await waitText(host, /Spillere\s+1\/10/);

@@ -1,6 +1,6 @@
 // UI end-to-end for a game where the players pick the categories (screens/categories.js), with three phones, and for the card «Skjermen må ikke låse seg» that an iPhone shows
 // in the lobby (screens/autolock.js). Checks that
-//   - the host chooses «Dere velger» in the step after «how long», then picks three categories too (only three can be on at once)
+//   - the host keeps «Kategorier vi velger» (chosen from the start) in the step after «how long», then picks three categories too (only three can be on at once)
 //   - a guest who joins is asked for three categories before the lobby; the host's lobby says who has not picked yet and what the host picked
 //   - every question that comes up belongs to a category somebody picked
 //   - somebody who comes in after the start picks three too, before the wait for the next round
@@ -95,8 +95,7 @@ try {
   await setTarget(host.page, 50);
   await clickButton(host, 'Neste');
   await waitText(host, /Steg 5 av 6/);
-  await clickButton(host, 'Dere velger');
-  await host.page.waitForFunction(() => document.querySelector('.mc-card.is-chosen .mc-title')?.textContent.trim() === 'Dere velger kategorier', { timeout: 5000 });
+  await host.page.waitForFunction(() => document.querySelector('.mc-card.is-chosen .mc-title')?.textContent.trim() === 'Kategorier vi velger', { timeout: 5000 }); // (chosen from the start)
   await shot(host, 'step-categories');
   await clickButton(host, 'Neste');
   // the host picks too, before the invitation
