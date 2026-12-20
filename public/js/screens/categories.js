@@ -14,8 +14,8 @@ import { categoryName } from '../../shared/categories.mjs';
 import { SetupHeader, Steps } from './setup.js';
 
 export const CHOICES = [
-  { id: 'random', title: tx('Tilfeldig'), text: tx('Spillet trekker spørsmål fra alle kategoriene.'), hint: tx('Slik det alltid har vært'), blob: 'blob-1', art: 'sparkle', tone: 'one' },
-  { id: 'pick', title: tx('Dere velger'), text: tx('Alle velger tre kategorier. Spørsmålene kommer derfra.'), hint: tx('Flere som velger samme, gir flere spørsmål derfra'), blob: 'blob-5', art: 'star', tone: 'each' },
+  { id: 'pick', title: tx('Dere velger kategorier'), text: tx('Alle velger tre av ti kategorier, og Disputt trekker spørsmålene derfra.'), hint: tx('Alle velger tre. Flere som velger samme, gir flere spørsmål derfra'), blob: 'blob-5', art: 'star', tone: 'each' },
+  { id: 'random', title: tx('Tilfeldig'), text: tx('Spørsmål fra alle ti kategoriene.'), hint: tx('Disputt trekker blant over 300 spørsmål'), blob: 'blob-1', art: 'sparkle', tone: 'one' },
 ];
 
 /** The host's step after «how long»: random or picked categories. A tap sends the choice to the game; «Neste» goes on to the invitation. */

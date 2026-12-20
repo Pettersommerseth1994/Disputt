@@ -96,7 +96,7 @@ try {
   await clickButton(host, 'Neste');
   await waitText(host, /Steg 5 av 6/);
   await clickButton(host, 'Dere velger');
-  await host.page.waitForFunction(() => document.querySelector('.mc-card.is-chosen .mc-title')?.textContent.trim() === 'Dere velger', { timeout: 5000 });
+  await host.page.waitForFunction(() => document.querySelector('.mc-card.is-chosen .mc-title')?.textContent.trim() === 'Dere velger kategorier', { timeout: 5000 });
   await shot(host, 'step-categories');
   await clickButton(host, 'Neste');
   // the host picks too, before the invitation

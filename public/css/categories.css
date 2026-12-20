@@ -5,7 +5,7 @@
 .cat-art { position: absolute; inset: 0; margin: auto; width: auto; max-width: 62%; height: 62%; transform: rotate(-6deg); } /* (centred with the margin: the animation of the chosen card replaces the transform) */
 .mc-card--each .cat-art { transform: rotate(7deg); }
 .is-chosen .cat-art { animation: pulse 0.9s ease-in-out infinite; }
-.cat-hint { margin-top: 4px; font-weight: 700; font-size: 0.82rem; line-height: 1.2; opacity: 0.92; text-wrap: balance; }
+.cat-hint { margin-top: 4px; font-weight: 700; font-size: 0.76rem; line-height: 1.2; opacity: 0.92; text-wrap: balance; }
 
 /* the ten categories: two columns of big buttons with a box that gets a tick */
 .cat-root { gap: var(--s-4); }
