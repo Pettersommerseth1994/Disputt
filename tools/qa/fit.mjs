@@ -34,7 +34,7 @@ const MUST_FIT = [
 // (the shop's packages have the box for the code above them and a tall bar below: on the very shortest phones the third card is a little under the bar, and the page scrolls)
 const NICE_TO_FIT = ['pay-gate-shop', 'pay-gate-shop-deal', 'question-host', 'question-asker-selected', 'question-asker-selected-held', 'question-asker-longest', 'question-asker-widest-option', 'summary-right-guest', 'summary-wrong-guest', 'lobby-guest-3',
   // the host's second step: the number, what it comes to, and Neste
-  'setup-points',
+  'setup-points', 'setup-categories', 'category-picker', 'lobby-pick-guest',
   // bilturmodus: the way to play, the list of players, how it works, and the phone going round
   'mode-step', 'ready-step', 'ready-step-done', 'car-players-3', 'car-points', 'car-roles-start', 'car-roles-start-held', 'car-roles-next', 'car-roles-done', 'car-question', 'car-question-selected', 'car-summary', 'car-summary-none-right'];
 

@@ -13,8 +13,8 @@ import { cx } from '../util.js';
 import { LengthCards } from './lengthcards.js';
 import { CAR_SEGMENTS } from './steps-count.js';
 
-const SEGMENTS = 5; // the bar at the top of every step (four in the car: steps-count.js)
-const LAST = 3; // what `store.step` counts, after the way to play has been chosen: 1 who you are, 2 how long, 3 the invitation
+const SEGMENTS = 6; // the bar at the top of every step (four in the car: steps-count.js)
+const LAST = 4; // what `store.step` counts, after the way to play has been chosen: 1 who you are, 2 how long, 3 who chooses the questions, 4 the invitation (in the car: 1 and 2, and the game starts at 2)
 
 // Not used any more (how long to play is two cards now: screens/lengthcards.js). Kept for a few days so that a lobby.js from a cached page, which imports them, still loads.
 export const MINUTES_PER_POINT = 6;

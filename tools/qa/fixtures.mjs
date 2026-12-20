@@ -56,7 +56,7 @@ function makeCarRoom({ players = 3, impostor = 1, mate = 4, outcome = 1, target 
 }
 
 /** Which step of the host's set-up a screen is on (the rest are null: the game's own choice, which is the last step). */
-export const STEP_OF = { 'setup-points': 2, 'car-points': 2, 'car-players-1': 1, 'car-players-3': 1, 'car-players-2': 1, 'car-players-5': 1 };
+export const STEP_OF = { 'setup-points': 2, 'setup-categories': 3, 'car-points': 2, 'car-players-1': 1, 'car-players-3': 1, 'car-players-2': 1, 'car-players-5': 1 };
 
 const tick = (room, ms) => {
   room.clock = (() => {
@@ -85,6 +85,17 @@ export function buildFixtures({ stress = false } = {}) {
     const { room, ids } = room0({ players: 1 });
     out['lobby-host-1'] = room.viewFor(ids[0]); // the invitation, with nobody there yet
     out['setup-points'] = room.viewFor(ids[0]); // the host's second step (shown with `step: 2`)
+    out['setup-categories'] = room.viewFor(ids[0]); // ... and the third: who chooses the questions (`step: 3`)
+  }
+  {
+    // a game where the players pick the categories: the screen to pick them on, and the lobby when they have
+    const { room, ids } = room0({ players: 3 });
+    room.setCategoryMode(ids[0], 'pick');
+    out['category-picker'] = room.viewFor(ids[1]);
+    room.setPicks(ids[1], ['sport', 'allmenn', 'kunst']);
+    room.setPicks(ids[0], ['vit', 'film', 'mat']);
+    out['lobby-pick-guest'] = room.viewFor(ids[1]);
+    out['lobby-pick-host'] = room.viewFor(ids[0]);
   }
   {
     const { room, ids } = room0({ players: 2 });

@@ -28,6 +28,7 @@ import { buyAndComeBackVipps, payAfterFreeRoundsVipps, payAfterFreeRoundsVippsAp
 import { quiet } from './quiet.mjs';
 import { passReady } from './ready.mjs';
 import { checkLengthCards, setTarget } from './length.mjs';
+import { checkCategoryModeStep } from './categories.mjs';
 
 const args = process.argv.slice(2);
 const flags = args.filter((a) => a.startsWith('--'));
@@ -184,8 +185,8 @@ try {
   if (PAY || PAY_SHOP) await checkHome({ waitText, bodyText }, host);
   await shot(host, '01-home');
   await clickButton(host, 'Opprett spill');
-  // the host sets the game up in five steps: how to play, are you ready, who you are, how long to play, and last the invitation
-  await waitText(host, /Steg 1 av 5/);
+  // the host sets the game up in six steps: how to play, are you ready, who you are, how long to play, who chooses the questions, and last the invitation
+  await waitText(host, /Steg 1 av 6/);
   await shot(host, '01a-setup-1-mode');
   assert.match(await bodyText(host), /Hvordan vil dere spille\?/);
   const modeCards = await host.page.$$eval('.mc-card', (els) => els.map((el) => el.innerText.replace(/\s+/g, ' ').trim()));
@@ -199,41 +200,45 @@ try {
   await clickButton(host, 'På hver sin telefon'); // (a phone each: this script is the cabin; car.mjs is the car)
   assert.equal(await host.page.$eval('.dock .btn', (b) => b.disabled), false, 'Neste is there once a way is chosen');
   await clickButton(host, 'Neste');
-  await waitText(host, /Steg 2 av 5/);
+  await waitText(host, /Steg 2 av 6/);
   assert.match(await bodyText(host), /Er du klar\?/);
   // «Er du klar?» makes no game yet: "back" goes to the choice (which is kept), and on again
   await clickButton(host, 'Tilbake');
-  await waitText(host, /Steg 1 av 5/);
+  await waitText(host, /Steg 1 av 6/);
   assert.match(await bodyText(host), /Hvordan vil dere spille\?/);
   assert.equal(await host.page.$eval('.dock .btn', (b) => b.disabled), false, 'the way that was chosen is still chosen');
   await clickButton(host, 'Neste');
-  await waitText(host, /Steg 2 av 5/);
+  await waitText(host, /Steg 2 av 6/);
   await passReady(host.page, { shot: () => shot(host, '01a2-setup-2-ready') });
-  await waitText(host, /Steg 3 av 5/);
+  await waitText(host, /Steg 3 av 6/);
   // alone in the game, "back" from the profile gives it up and goes back to «Er du klar?»
   await clickButton(host, 'Tilbake');
-  await waitText(host, /Steg 2 av 5/);
+  await waitText(host, /Steg 2 av 6/);
   assert.match(await bodyText(host), /Er du klar\?/);
   await passReady(host.page);
-  await waitText(host, /Steg 3 av 5/);
+  await waitText(host, /Steg 3 av 6/);
   await shot(host, '01b-setup-2-profile');
   assert.match(await bodyText(host), /Hvem er du\?/);
   assert.equal(await host.page.$eval('.dock .btn', (b) => b.disabled), true, 'Neste waits for a name and an avatar');
   await register(host, NAMES[0], 0, 'Neste');
-  await waitText(host, /Steg 4 av 5/);
+  await waitText(host, /Steg 4 av 6/);
   assert.match(await bodyText(host), /Hvor lenge skal dere spille\?/);
   // "back" keeps the profile, and going on again is possible
   await clickButton(host, 'Tilbake');
-  await waitText(host, /Steg 3 av 5/);
+  await waitText(host, /Steg 3 av 6/);
   assert.equal(await host.page.$eval('#name', (i) => i.value), NAMES[0], 'the profile is still there after going back');
   await clickButton(host, 'Neste');
-  await waitText(host, /Steg 4 av 5/);
+  await waitText(host, /Steg 4 av 6/);
   await shot(host, '01c-setup-3-points');
   // how long: two cards, first to 8 is chosen; then a short game for the test, sent the way a tap on a card does
   await checkLengthCards(host.page, () => bodyText(host), (name) => clickButton(host, name));
   await setTarget(host.page, TARGET);
   await clickButton(host, 'Neste');
-  await waitText(host, /Steg 5 av 5/);
+  // who chooses the questions: random is chosen from the start, a tap on the other card sends the choice, and back again (screens/categories.js)
+  await waitText(host, /Steg 5 av 6/);
+  await checkCategoryModeStep(host.page, () => bodyText(host), (name) => clickButton(host, name));
+  await clickButton(host, 'Neste');
+  await waitText(host, /Steg 6 av 6/);
   await waitText(host, /Spillere\s+1\/10/);
   // a phone that refuses to keep the screen awake must tell its owner to turn auto-lock off by hand
   await waitText(host, /sett skjermlåsen/i, 5000);

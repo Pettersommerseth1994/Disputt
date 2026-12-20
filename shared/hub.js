@@ -247,6 +247,12 @@ export class Hub {
       case 'target':
         room.setTarget(pid, msg.value);
         break;
+      case 'categoryMode':
+        room.setCategoryMode(pid, msg.value);
+        break;
+      case 'picks':
+        room.setPicks(pid, msg.value);
+        break;
       case 'start':
         room.start(pid);
         break;

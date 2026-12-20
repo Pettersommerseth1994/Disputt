@@ -1,0 +1,45 @@
+/* Who chooses the questions (screens/categories.js): the two cards of the host's step (made of the cards of mode-cards.css) and the ten categories to pick three of.
+   Everything here starts with .cat-. */
+
+/* the cards: a picture patch with one big drawing in it */
+.cat-art { position: absolute; inset: 0; margin: auto; width: auto; max-width: 62%; height: 62%; transform: rotate(-6deg); } /* (centred with the margin: the animation of the chosen card replaces the transform) */
+.mc-card--each .cat-art { transform: rotate(7deg); }
+.is-chosen .cat-art { animation: pulse 0.9s ease-in-out infinite; }
+.cat-hint { margin-top: 4px; font-weight: 700; font-size: 0.82rem; line-height: 1.2; opacity: 0.92; text-wrap: balance; }
+
+/* the ten categories: two columns of big buttons with a box that gets a tick */
+.cat-root { gap: var(--s-4); }
+.cat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-2); }
+.cat-chip {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 3.4rem;
+  padding: 0.5rem 0.55rem;
+  font: inherit;
+  font-size: min(1rem, 3.7vw); /* («Allmennkunnskap» is the longest word: it must fit on a line on the narrowest phones) */
+  font-weight: 800;
+  line-height: 1.15;
+  text-align: left;
+  color: var(--ink);
+  border: 0;
+  border-radius: 22px 18px 24px 19px / 19px 23px 18px 24px;
+  background: var(--tex-grain), var(--cream);
+  box-shadow: 0 3px 0 var(--edge);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform var(--dur-2) var(--ease-bounce), background-color var(--dur-2), opacity var(--dur-2), box-shadow var(--dur-1);
+}
+.cat-chip:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+.cat-chip.is-on { background: var(--tex-grain), var(--tex-light), var(--yellow); transform: translateY(2px) rotate(-0.4deg); box-shadow: 0 1px 0 var(--yellow-deep), 0 1px 0 1px var(--edge); }
+.cat-chip.is-off { opacity: 0.55; }
+.cat-chip__box { flex: none; width: 1.25rem; height: 1.25rem; border-radius: 50%; background: var(--cream); box-shadow: inset 0 0 0 3px rgb(var(--ink-rgb) / 0.3); }
+.cat-chip.is-on .cat-chip__box {
+  box-shadow: 0 2px 0 var(--edge);
+  background: var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fae025' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.6 4.6L19 7'/%3E%3C/svg%3E") center / 80% no-repeat;
+}
+.cat-chip__name { min-width: 0; overflow-wrap: break-word; }
+.cat-count { font-weight: 800; }
+.cat-note { max-width: 24rem; margin-inline: auto; }
+@media (max-height: 760px) { .cat-text { display: none; } .cat-chip { min-height: 3rem; } }
+@media (prefers-reduced-motion: reduce) { .cat-art { animation: none !important; } }

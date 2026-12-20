@@ -53,7 +53,8 @@ export const store = {
   toast: null, // transient error/info
   sheet: null, // 'scores' | 'rules' | 'host' | 'qr' | 'settings' | 'home' | 'fasit' | 'roles' | 'login' | 'thanks' | 'access' | null
   editing: false, // lobby: changing name/avatar
-  step: null, // the host's set-up, after the way to play has been chosen: 1 profile (the players, in the car), 2 points, 3 invitation (null: see hostStep in screens/setup.js)
+  picking: false, // lobby: changing the three categories (screens/categories.js; only in a game where the players pick them)
+  step: null, // the host's set-up, after the way to play has been chosen: 1 profile (the players, in the car), 2 points, 3 who chooses the questions, 4 invitation (null: see hostStep in screens/setup.js)
   payments: null, // what the page knows about payments (pay/payments.js): { enabled, apiUrl, publicKey, methods, freeRounds }
   pass: null, // the verified access pass on this phone (pay/pass.js), or null
   passCode: null, // the restore code that goes with it

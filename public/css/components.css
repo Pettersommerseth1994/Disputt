@@ -684,6 +684,10 @@
 .awake__text { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; }
 .awake__text .small { white-space: pre-line; } /* (the text breaks where it says: always two lines, so that the button fits on one) */
 .awake .btn { flex: none; white-space: nowrap; }
+.autolock { display: flex; flex-direction: column; gap: var(--s-3); padding: var(--s-3) var(--s-4); }
+.autolock__head { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); }
+.autolock__head .btn { flex: none; white-space: nowrap; }
+.autolock__steps { margin: 0; padding-left: 1.3rem; display: flex; flex-direction: column; gap: 0.3rem; }
 @media (max-width: 360px) { .awake { gap: var(--s-2); padding-inline: var(--s-3); } .awake strong { font-size: 0.95rem; } .awake__text .small { font-size: 0.8rem; } .awake .btn { padding-inline: 0.75rem; font-size: 0.95rem; min-height: 2.4rem; } }
 /* The code of the game, in the poeng sheet and the host's options (screens/sheets.js) */
 .gamecode { padding: var(--s-3) var(--s-4); }

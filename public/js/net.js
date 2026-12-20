@@ -218,7 +218,8 @@ async function createP2PRoom(mode) {
         ? t('Kunne ikke starte spillet. Prøv igjen.') // (a game on one phone asks the network for nothing but the page's own files)
         : err?.kind === 'busy'
           ? t('Fant ingen ledig spillkode akkurat nå. Prøv igjen.')
-          : t('Får ikke kontakt med tjenesten som kobler telefonene sammen. Sjekk nettet og prøv igjen.'),
+          : t('Får ikke kontakt med tjenesten som kobler telefonene sammen. Prøv igjen. Hjelper det ikke: skru av Wi‑Fi og bruk mobildata (5G), eller bytt nettleser.'),
+      mode === 'car' || err?.kind === 'busy' ? 3500 : 10000, // (the longer text with the tip needs time to be read)
     );
   }
 }
@@ -403,6 +404,8 @@ export const actions = {
   seen: (id) => send({ t: 'seen', id }), // the car: a player has seen their role
   begin: () => send({ t: 'begin' }), // the car: everybody has, on to the question
   target: (value) => send({ t: 'target', value }),
+  categoryMode: (value) => send({ t: 'categoryMode', value }), // 'random' or 'pick': who chooses the questions (the host, before the start)
+  picks: (value) => send({ t: 'picks', value }), // the three categories a player picks
   start: () => send({ t: 'start' }),
   select: (index) => send({ t: 'select', index }),
   lock: (index) => send({ t: 'lock', index }),

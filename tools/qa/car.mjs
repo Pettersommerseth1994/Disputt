@@ -212,7 +212,7 @@ async function setUp() {
   await waitText(/Diskuter,?\s+manipuler\s+og\s+vinn/);
   await clickButton('Opprett spill');
   // 1. how to play
-  await waitText(/Steg 1 av 5/);
+  await waitText(/Steg 1 av 6/);
   assert.match(await bodyText(), /Hvordan vil dere spille\?/);
   assert.equal((await buttons()).find((b) => b.text === 'Neste').disabled, true, 'Neste waits for a way to play');
   await clickButton('På én telefon');

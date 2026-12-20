@@ -9,6 +9,8 @@ import { setStore, useStore } from '../store.js';
 import { Avatar, Button, CloseIcon, GearIcon, HelpIcon, Logo, QR, ShareLink, joinUrl } from '../ui.js';
 import { isP2P } from '../settings.js';
 import { cx } from '../util.js';
+import { AutolockGuide } from './autolock.js';
+import { CategoryNote } from './categories.js';
 import { AwakeTip } from './awake.js';
 import { lengthOf } from './lengths.js';
 import { SetupHeader, Steps } from './setup.js';
@@ -71,7 +73,7 @@ function HostLobby({ view }) {
 
   return html`<main class="screen lobby">
     <${SetupHeader} />
-    <${Steps} current=${5} onBack=${() => setStore({ step: 2 })} />
+    <${Steps} current=${6} onBack=${() => setStore({ step: 3 })} />
 
     <div class="stack">
       <header class="stack stack--tight">
@@ -104,6 +106,8 @@ function HostLobby({ view }) {
           <${Button} variant="text" onClick=${() => setStore({ editing: true })}>${t('Endre navn eller avatar')}</${Button}>
         </div>`}
         ${view.players.length === 2 && html`<${TwoPlayersNote} />`}
+        <${CategoryNote} view=${view} />
+        <${AutolockGuide} />
         <${AwakeTip} />
       </section>
 
@@ -155,6 +159,8 @@ function GuestLobby({ view }) {
       <section class="stack">
         <h2 class="center">${t('Spillere')} <span class="muted">${view.players.length}</span></h2>
         <${Players} view=${view} />
+        <${CategoryNote} view=${view} />
+        <${AutolockGuide} />
         <${AwakeTip} />
       </section>
     </div>

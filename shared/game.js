@@ -14,6 +14,7 @@
 
 import { isAvatarId } from './avatars.mjs';
 import { bankFor, normalizeLanguage } from './banks.js';
+import { CATEGORIES, categoryOf } from './categories.mjs';
 import { LETTERS } from './questions.js';
 import { nameKey } from './names.js';
 import { cleanName, defaultRandom, makeId, makeToken, shuffle } from './util.js';
@@ -39,6 +40,10 @@ export const LIMITS = Object.freeze({
   targetMin: 1,
   targetMax: 99,
 });
+
+/** Who chooses the questions: «random» (the game draws them from the whole bank) or «pick» (everybody picks `PICKS` categories, and the questions come from those, more of the ones many picked). */
+export const CATEGORY_MODE = Object.freeze({ RANDOM: 'random', PICK: 'pick' });
+export const PICKS = 3; // how many categories each player picks
 
 /** The two ways to play: a phone each ("cabin", hytteturmodus) or one phone for everybody ("car", bilturmodus). */
 export const MODE = Object.freeze({ CABIN: 'cabin', CAR: 'car' });
@@ -99,6 +104,8 @@ export class Room {
 
     this.deck = [];
     this.lastQuestionIndex = -1;
+    this.categoryMode = CATEGORY_MODE.RANDOM; // (a game saved before the host could choose is random)
+    this.asked = new Set(); // the questions asked since the deck last ran out: a deck drawn again after somebody picked categories leaves them out
     this.createdAt = this.lastActivity = now();
   }
 
@@ -130,6 +137,8 @@ export class Room {
       history: this.history,
       deck: this.deck,
       lastQuestionIndex: this.lastQuestionIndex,
+      categoryMode: this.categoryMode,
+      asked: [...this.asked],
       questionCount: this.questions.length,
       hostAwaySince: this.hostAwaySince,
       players: [...this.players.values()].map((p) => ({
@@ -141,6 +150,7 @@ export class Room {
         joinedAt: p.joinedAt,
         lastSeen: p.lastSeen,
         ...(p.local ? { local: true } : {}),
+        ...(p.picks?.length ? { picks: p.picks } : {}),
       })),
       current: this.current,
     };
@@ -173,6 +183,8 @@ export class Room {
     const sameBank = copy.questionCount === room.questions.length;
     room.deck = sameBank ? copy.deck ?? [] : [];
     room.lastQuestionIndex = sameBank ? copy.lastQuestionIndex ?? -1 : -1;
+    room.categoryMode = copy.categoryMode === CATEGORY_MODE.PICK ? CATEGORY_MODE.PICK : CATEGORY_MODE.RANDOM;
+    room.asked = new Set(sameBank && Array.isArray(copy.asked) ? copy.asked : []);
     const now = room.clock();
     // (the players on the host's own phone are always here: it is only the host's phone that has to come back)
     for (const p of copy.players) room.players.set(p.id, { ...p, connected: Boolean(p.local), lastSeen: now });
@@ -423,6 +435,42 @@ export class Room {
     this.touch();
   }
 
+  /** The host decides, before the game starts, who chooses the questions (not in the car: everybody is on one phone there, and the questions are drawn). */
+  setCategoryMode(playerId, value) {
+    this.needHost(playerId);
+    this.needPhase(PHASE.LOBBY);
+    if (this.mode === MODE.CAR) throw new GameError('bad_mode', 'Det finnes bare i hytteturmodus.');
+    if (value !== CATEGORY_MODE.PICK && value !== CATEGORY_MODE.RANDOM) throw new GameError('bad_value', 'Ukjent valg.');
+    if (value !== this.categoryMode) this.deck = []; // (drawn again with the new rule)
+    this.categoryMode = value;
+    this.touch();
+  }
+
+  /**
+   * A player's categories: exactly `PICKS`, all different. Changed in the lobby; once the game has started only somebody who has not picked yet
+   * (a newcomer) may, and the questions that come from then on follow the new picks.
+   */
+  setPicks(playerId, picks) {
+    const p = this.player(playerId);
+    if (this.categoryMode !== CATEGORY_MODE.PICK) throw new GameError('bad_phase', 'Det kan ikke gjøres akkurat nå.');
+    if (!isReady(p)) throw new GameError('not_ready', 'Velg navn og avatar først.');
+    if (this.phase !== PHASE.LOBBY && p.picks?.length) this.needPhase(PHASE.LOBBY);
+    const list = [...new Set(Array.isArray(picks) ? picks : [])];
+    if (list.length !== PICKS || !list.every((c) => CATEGORIES.includes(c))) throw new GameError('bad_value', `Velg ${PICKS} kategorier.`);
+    p.picks = list;
+    this.deck = []; // (the questions are drawn again: the ones already asked are left out)
+    this.touch();
+  }
+
+  /** How many picked each category (a category the bank has no question in does not count). Null when the questions are drawn from the whole bank. */
+  categoryWeights() {
+    if (this.categoryMode !== CATEGORY_MODE.PICK) return null;
+    const inBank = new Set(this.questions.map(categoryOf));
+    const weights = new Map();
+    for (const p of this.readyPlayers()) for (const c of p.picks ?? []) if (inBank.has(c)) weights.set(c, (weights.get(c) ?? 0) + 1);
+    return weights.size > 0 ? weights : null; // (nobody has picked: as if it were random)
+  }
+
   // ---------------------------------------------------------------- game flow
 
   start(playerId) {
@@ -626,7 +674,7 @@ export class Room {
 
   nextQuestion() {
     if (this.deck.length === 0) {
-      this.deck = shuffle(this.questions.map((_, i) => i), this.rand);
+      this.deck = this.drawDeck();
       const last = this.deck.length - 1;
       // `pop()` takes from the end: never serve the same question twice in a row across a reshuffle.
       if (last > 0 && this.deck[last] === this.lastQuestionIndex) {
@@ -634,7 +682,42 @@ export class Room {
       }
     }
     this.lastQuestionIndex = this.deck.pop();
+    this.asked.add(this.lastQuestionIndex);
     return this.questions[this.lastQuestionIndex];
+  }
+
+  /** A uniform number in (0, 1) from the room's randomness (which only has `int`). */
+  unit() {
+    return (this.rand.int(2 ** 30) + 0.5) / 2 ** 30;
+  }
+
+  /**
+   * The order the questions come in (the last one is asked first). From the whole bank, shuffled; or, when the players have picked categories, only
+   * from those, and in proportion to how many picked each: a category three players picked comes up three times as often as one only one picked
+   * (a weighted draw without replacement: every question weighs «picks / questions left in its category», so the category is what is drawn).
+   * What has been asked since the deck last ran out is left out until the chosen categories are used up.
+   */
+  drawDeck() {
+    const weights = this.categoryWeights();
+    if (!weights) {
+      this.asked.clear();
+      return shuffle(this.questions.map((_, i) => i), this.rand);
+    }
+    const pool = this.questions.map((_, i) => i).filter((i) => weights.has(categoryOf(this.questions[i])));
+    let fresh = pool.filter((i) => !this.asked.has(i));
+    if (fresh.length === 0) {
+      this.asked.clear();
+      fresh = pool;
+    }
+    const left = new Map();
+    for (const i of fresh) left.set(categoryOf(this.questions[i]), (left.get(categoryOf(this.questions[i])) ?? 0) + 1);
+    return fresh
+      .map((i) => {
+        const c = categoryOf(this.questions[i]);
+        return { i, key: this.unit() ** (left.get(c) / weights.get(c)) };
+      })
+      .sort((a, b) => a.key - b.key)
+      .map((x) => x.i);
   }
 
   applyScoring() {
@@ -780,6 +863,7 @@ export class Room {
         score: p.score,
         connected: car || p.connected, // (in the car everybody is on the host's phone, which is here when anybody looks)
         isHost: p.id === this.hostId,
+        ...(this.categoryMode === CATEGORY_MODE.PICK ? { picked: Boolean(p.picks?.length) } : {}),
       })),
       pending: [...this.players.values()].filter((p) => !isReady(p) && p.connected).length,
       you: {
@@ -788,7 +872,10 @@ export class Room {
         ready: isReady(me),
         name: me?.name ?? '',
         avatar: me?.avatar ?? null,
+        picks: me?.picks ?? [],
       },
+      // who chooses the questions, and the categories to choose from (the car has none: its questions are drawn)
+      ...(car ? {} : { categories: { mode: this.categoryMode, list: CATEGORIES, picks: PICKS } }),
     };
 
     if (inRound) {

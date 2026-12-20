@@ -13,6 +13,7 @@ import { useRememberGame } from './lastgame.js';
 import { Mantra } from './mantra/mantra.js';
 import { ModeStep } from './screens/mode.js';
 import { ReadyStep } from './screens/ready.js';
+import { CategoryModeStep, CategoryPicker } from './screens/categories.js';
 import { Profile } from './screens/profile.js';
 import { PointsStep, hostStep } from './screens/setup.js';
 import { Countdown, Discussion, Question, RevealAsker, RoleReveal, Summary, WaitReveal } from './screens/round.js';
@@ -33,6 +34,9 @@ function gameScreen(view, s) {
   // Somebody who comes into a game that has started: a profile first (with the points to come in with), then a wait until the next round
   // (`inRound` is false for a newcomer in the round that is on; a server that does not say, is not told it is false)
   if (view.phase !== 'lobby' && !view.you.ready) return html`<${Profile} view=${view} late />`;
+  // Somebody who has not picked their categories yet (a game where the players pick them): a newcomer to a game that has started, before the wait
+  const picks = view.categories?.mode === 'pick' && view.you.ready && !view.you.picks?.length;
+  if (picks && view.phase !== 'lobby' && view.phase !== 'finished') return html`<${CategoryPicker} view=${view} />`;
   if (['role', 'question', 'locked', 'reveal'].includes(view.phase) && view.you.inRound === false) return html`<${LateWait} view=${view} />`;
   switch (view.phase) {
     case 'lobby':
@@ -41,9 +45,11 @@ function gameScreen(view, s) {
         const step = hostStep(view, s.step);
         if (step === 1) return html`<${Profile} view=${view} wizard />`;
         if (step === 2) return html`<${PointsStep} view=${view} />`;
-        return html`<${Lobby} view=${view} />`;
+        if (step === 3) return html`<${CategoryModeStep} view=${view} />`;
+        return picks || (s.picking && view.categories?.mode === 'pick') ? html`<${CategoryPicker} view=${view} />` : html`<${Lobby} view=${view} />`;
       }
-      return s.editing || !view.you.ready ? html`<${Profile} view=${view} editing=${s.editing} />` : html`<${Lobby} view=${view} />`;
+      if (s.editing || !view.you.ready) return html`<${Profile} view=${view} editing=${s.editing} />`;
+      return picks || (s.picking && view.categories?.mode === 'pick') ? html`<${CategoryPicker} view=${view} />` : html`<${Lobby} view=${view} />`;
     case 'role':
       return html`<${RoleReveal} view=${view} />`;
     case 'question':
@@ -80,9 +86,9 @@ export function App() {
   useRememberGame(s.session, view); // (a guest's seat is remembered, so that closing the page is not the end of it: screens/rejoin.js)
 
   // every new screen starts at the top
-  useEffect(() => window.scrollTo(0, 0), [view?.phase, view?.turn?.number, view?.round, view?.you?.ready, s.editing, s.step, s.modeStep, s.readyStep]);
+  useEffect(() => window.scrollTo(0, 0), [view?.phase, view?.turn?.number, view?.round, view?.you?.ready, s.editing, s.picking, s.step, s.modeStep, s.readyStep]);
   // ... and what the mantra's bubble goes away for: a new screen under it (the same things, and the packages)
-  const screenKey = [view?.phase, view?.turn?.number, view?.round, view?.you?.ready, s.editing, s.step, s.modeStep, s.readyStep, s.paywall].join('|');
+  const screenKey = [view?.phase, view?.turn?.number, view?.round, view?.you?.ready, s.editing, s.picking, s.step, s.modeStep, s.readyStep, s.paywall].join('|');
 
   // a guest who is on the way in (a game being joined, or their own game being found again): no game on screen yet, and not the host making one
   const connecting = isP2P && !s.replaced && !view && !s.seats && !s.creating && (Boolean(s.session) || Boolean(s.joining) || s.route.page === 'join');

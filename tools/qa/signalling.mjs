@@ -89,9 +89,10 @@ try {
   await clickButton(host, 'Neste');
   await passReady(host.page); // the second
   await register(host, 0, 'Neste'); // the third
-  await waitText(host, /Steg 4 av 5/);
+  await waitText(host, /Steg 4 av 6/);
   await setTarget(host.page, 1); // one point, so that a game is over after a single round
   await clickButton(host, 'Neste');
+  await clickButton(host, 'Neste'); // (who chooses the questions: random, as it is)
   await host.page.waitForSelector('.lobby__code', { timeout: 20000 });
   const code = await host.page.$eval('.lobby__code', (el) => el.textContent.trim());
   await waitText(host, /Spillere\s+1\/10/);

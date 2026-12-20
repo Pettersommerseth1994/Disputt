@@ -94,10 +94,12 @@ try {
   await clickButton(host, 'Neste');
   await passReady(host.page);
   await register(host, 'Petter', 'Neste');
-  await waitText(host, /Steg 4 av 5/);
+  await waitText(host, /Steg 4 av 6/);
   await setTarget(host.page, 99); // no end in sight: the rounds go on until all three kinds have come up
   await clickButton(host, 'Neste');
-  await waitText(host, /Steg 5 av 5/);
+  await waitText(host, /Steg 5 av 6/); // (who chooses the questions: random, as it is)
+  await clickButton(host, 'Neste');
+  await waitText(host, /Steg 6 av 6/);
   const code = await host.page.$eval('.lobby__code', (el) => el.textContent.trim());
   assert.match(await bodyText(host), /Vent på 1 spiller til · minst 2/, 'one friend is enough');
   assert.equal((await host.page.$$eval('button', (els) => els.find((b) => b.innerText.includes('Start Disputt')).disabled)), true, 'not before the friend is there');
