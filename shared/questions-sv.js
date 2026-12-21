@@ -910,4 +910,9 @@ export const QUESTIONS_SV = [
   { id: 'ingen-permanente-elver-saudi', text: 'Vilket av dessa länder saknar permanenta floder?', options: ['Saudiarabien', 'Egypten', 'Iran', 'Jordan'], correct: 0 },
   { id: 'bokstav-q-ingen-delstat', text: 'Vilken bokstav finns inte i namnet på någon amerikansk delstat?', options: ['X', 'Z', 'Q', 'J'], correct: 2 },
   { id: 'land-som-begynner-pa-i', text: 'Hur många FN-länder har ett svenskt namn som börjar på I?', options: ['6', '7', '8', '9'], correct: 2 },
+  { id: 'ikke-tysk-merke-philips', text: 'Vilket av dessa märken kommer inte från Tyskland?', options: ['Bosch', 'Miele', 'Braun', 'Philips'], correct: 3 },
+  { id: 'italiensk-merke-zanussi', text: 'Vilket av dessa märken är italienskt?', options: ['Seat', 'Zanussi', 'Lindt', 'Lacoste'], correct: 1 },
+  { id: 'lengst-rode', text: 'Vilket av dessa gamla längdmått är längst?', options: ['Famn', 'Stång', 'Aln', 'Fot'], correct: 1 },
+  { id: 'ikke-svensk-nokia', text: 'Vilket av dessa märken är inte svenskt?', options: ['Nokia', 'Hasselblad', 'Husqvarna', 'Saab'], correct: 0 },
+  { id: 'dansk-merke-ecco', text: 'Vilket av dessa märken är danskt?', options: ['Marimekko', 'Fjällräven', 'Ecco', 'Helly Hansen'], correct: 2 },
 ];

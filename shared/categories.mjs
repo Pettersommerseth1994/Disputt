@@ -23,7 +23,7 @@ export const CATEGORY_NAMES = {
 const BY_CATEGORY = {
   allmenn: [
     'bil-flest-land', 'bil-flest-merke', 'bil-mest-solgt', 'dannebrog', 'facebook', 'flest-morsmalstalere-mandarin', 'folketinget', 'gardermoen',
-    'hm-grundades', 'hoyest-politikere', 'ikea-grundades', 'ikke-japansk-hyundai', 'ikke-latinsk-bulgarsk', 'ikke-nintendo-sonic', 'iphone',
+    'hm-grundades', 'hoyest-politikere', 'ikea-grundades', 'ikke-japansk-hyundai', 'ikke-tysk-merke-philips', 'italiensk-merke-zanussi', 'lengst-rode', 'ikke-svensk-nokia', 'dansk-merke-ecco', 'ikke-latinsk-bulgarsk', 'ikke-nintendo-sonic', 'iphone',
     'lengde-nautisk-mil', 'maersk', 'metroen', 'mobilepay', 'navar-bore-hull', 'nmt', 'obama-hoyde', 'okonomi-europa', 'okonomi-norden',
     'okonomi-usa', 'putin-hoyde', 'rigsvaben', 'riksdagen', 'riksvapen', 'slodd-jordklumper', 'sms', 'spotify', 'stortinget', 'stroustrup',
     'svart-boks-oransje', 'swish-lansering', 'tivoli', 'trump-hoyde', 'vipps', 'wozniak',

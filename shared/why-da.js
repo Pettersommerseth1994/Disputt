@@ -1217,5 +1217,25 @@ export const WHY_DA = {
   "land-som-begynner-pa-i": {
     "why": "Island, Indien, Indonesien, Irak, Iran, Irland, Israel og Italien: otte af FN's 193 medlemslande har danske navne, der begynder på I.",
     "source": "Wikipedia"
+  },
+  "ikke-tysk-merke-philips": {
+    "why": "Philips blev grundlagt i Eindhoven i Holland i 1891. Bosch, Miele og Braun er alle tyske mærker.",
+    "source": "Wikipedia"
+  },
+  "italiensk-merke-zanussi": {
+    "why": "Zanussi blev grundlagt i Pordenone i Italien i 1916 og ejes i dag af svenske Electrolux. Seat er spansk, Lindt schweizisk og Lacoste fransk.",
+    "source": "Wikipedia"
+  },
+  "lengst-rode": {
+    "why": "En rode er 5 alen eller 10 fod, cirka 3,14 meter. En favn er 3 alen (ca. 1,88 m), en alen er 2 fod (ca. 63 cm), og en fod er ca. 31 cm.",
+    "source": "Wikipedia"
+  },
+  "ikke-svensk-nokia": {
+    "why": "Nokia er finsk og har hovedkontor i Esbo. Hasselblad, Husqvarna og Saab er alle svenske.",
+    "source": "Wikipedia"
+  },
+  "dansk-merke-ecco": {
+    "why": "Ecco blev grundlagt i Bredebro i Danmark i 1963. Marimekko er finsk, Fjällräven svensk og Helly Hansen norsk.",
+    "source": "Wikipedia"
   }
 };

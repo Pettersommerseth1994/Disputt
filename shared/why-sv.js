@@ -1217,5 +1217,25 @@ export const WHY_SV = {
   "land-som-begynner-pa-i": {
     "why": "Island, Indien, Indonesien, Irak, Iran, Irland, Israel och Italien: åtta av FN:s 193 medlemsländer har svenska namn som börjar på I.",
     "source": "Wikipedia"
+  },
+  "ikke-tysk-merke-philips": {
+    "why": "Philips grundades i Eindhoven i Nederländerna 1891. Bosch, Miele och Braun är alla tyska märken.",
+    "source": "Wikipedia"
+  },
+  "italiensk-merke-zanussi": {
+    "why": "Zanussi grundades i Pordenone i Italien 1916 och ägs i dag av svenska Electrolux. Seat är spanskt, Lindt schweiziskt och Lacoste franskt.",
+    "source": "Wikipedia"
+  },
+  "lengst-rode": {
+    "why": "En stång var 10 fot eller mer, nästan 3 meter eller längre. En famn är 3 alnar (ca 1,78 m), en aln är 2 fot (ca 59 cm) och en fot är ca 30 cm.",
+    "source": "Wikipedia"
+  },
+  "ikke-svensk-nokia": {
+    "why": "Nokia är finländskt och har huvudkontor i Esbo. Hasselblad, Husqvarna och Saab är alla svenska.",
+    "source": "Wikipedia"
+  },
+  "dansk-merke-ecco": {
+    "why": "Ecco grundades i Bredebro i Danmark 1963. Marimekko är finländskt, Fjällräven svenskt och Helly Hansen norskt.",
+    "source": "Wikipedia"
   }
 };

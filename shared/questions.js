@@ -869,6 +869,11 @@ export const QUESTIONS = [
   { id: 'ingen-permanente-elver-saudi', text: 'Hvilket av disse landene har ingen permanente elver?', options: ['Saudi-Arabia', 'Egypt', 'Iran', 'Jordan'], correct: 0 },
   { id: 'bokstav-q-ingen-delstat', text: 'Hvilken bokstav er ikke i navnet på noen amerikansk delstat?', options: ['X', 'Z', 'Q', 'J'], correct: 2 },
   { id: 'land-som-begynner-pa-i', text: 'Hvor mange FN-land har et norsk navn som begynner på I?', options: ['6', '7', '8', '9'], correct: 2 },
+  { id: 'ikke-tysk-merke-philips', text: 'Hvilket av disse merkene er ikke fra Tyskland?', options: ['Bosch', 'Miele', 'Braun', 'Philips'], correct: 3 },
+  { id: 'italiensk-merke-zanussi', text: 'Hvilket av disse merkene er italiensk?', options: ['Seat', 'Zanussi', 'Lindt', 'Lacoste'], correct: 1 },
+  { id: 'lengst-rode', text: 'Hvilken av disse gamle lengdeenhetene er lengst?', options: ['Favn', 'Rode', 'Alen', 'Fot'], correct: 1 },
+  { id: 'ikke-svensk-nokia', text: 'Hvilket av disse merkene er ikke svensk?', options: ['Nokia', 'Hasselblad', 'Husqvarna', 'Saab'], correct: 0 },
+  { id: 'dansk-merke-ecco', text: 'Hvilket av disse merkene er dansk?', options: ['Marimekko', 'Fjällräven', 'Ecco', 'Helly Hansen'], correct: 2 },
 ];
 
 export const LETTERS = ['A', 'B', 'C', 'D'];
