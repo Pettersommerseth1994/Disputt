@@ -34,10 +34,10 @@ const BY_CATEGORY = {
     'flest-pyramider-sudan', 'flest-tidssoner-frankrike', 'grense-moldova-romania', 'hoyest-kilimanjaro-elbrus', 'ikke-asia-burundi',
     'ikke-atlanterhavet-nashville', 'ikke-euro-polen', 'ikke-fn-vatikanet', 'ikke-grense-sveits-slovenia', 'ikke-grense-tyskland-slovakia',
     'ikke-hovedstad-istanbul', 'ikke-innland-montenegro', 'ikke-nato-sveits', 'ikke-oystat-vietnam', 'ikke-selvstendig-gronland',
-    'ingen-permanente-elver-saudi', 'kilimanjaro', 'kystlinje', 'lengst-nord-reykjavik', 'lengst-sor-wellington', 'libanon', 'limfjorden',
+    'ingen-permanente-elver-saudi', 'kilimanjaro', 'land-som-begynner-pa-i', 'kystlinje', 'lengst-nord-reykjavik', 'lengst-sor-wellington', 'libanon', 'limfjorden',
     'mest-kakao-elfenbenskysten', 'minst-maldivene', 'minst-nauru', 'minst-sanmarino', 'minst-vatikan', 'mosambik', 'nepal', 'nigeria', 'orken',
     'petra', 'rabat', 'sognefjorden', 'sorligste-hovedstad', 'storst-afrika-algerie', 'storst-argentina', 'storst-frankrike', 'storst-mexico',
-    'storst-oy-ny-guinea', 'sveits', 'tidssoner', 'timbuktu', 'turister', 'ukraina-hav', 'uten-kors-flagg-osterrike', 'uten-rodt-flagg-brasil',
+    'storst-oy-ny-guinea', 'sveits', 'tidssoner', 'timbuktu', 'turister', 'ukraina-hav', 'uten-kors-flagg-latvia', 'uten-rodt-flagg-brasil',
     'uten-rodt-flagg-uruguay', 'uten-tekst-flagg-honduras',
   ],
   hist: [

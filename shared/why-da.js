@@ -1038,8 +1038,8 @@ export const WHY_DA = {
     "why": "Vietnam ligger på fastlandet i Sydøstasien. Japan, Madagaskar og Sri Lanka er østater.",
     "source": "Wikipedia"
   },
-  "uten-kors-flagg-osterrike": {
-    "why": "Østrigs flag har tre vandrette striber i rødt, hvidt og rødt, uden kors. Grækenland, Schweiz og Finland har alle et kors i flaget.",
+  "uten-kors-flagg-latvia": {
+    "why": "Letlands flag er mørkerødt med et smalt hvidt bånd, uden kors. Georgien har et stort rødt kors med fire små, Malta har George-korset i hjørnet, og Tonga har et rødt kors i det hvide felt.",
     "source": "Wikipedia"
   },
   "ikke-japansk-hyundai": {
@@ -1212,6 +1212,10 @@ export const WHY_DA = {
   },
   "bokstav-q-ingen-delstat": {
     "why": "Bogstavet Q findes ikke i navnet på nogen af de 50 amerikanske delstater. X findes i Texas og New Mexico, Z i Arizona og J i New Jersey.",
+    "source": "Wikipedia"
+  },
+  "land-som-begynner-pa-i": {
+    "why": "Island, Indien, Indonesien, Irak, Iran, Irland, Israel og Italien: otte af FN's 193 medlemslande har danske navne, der begynder på I.",
     "source": "Wikipedia"
   }
 };

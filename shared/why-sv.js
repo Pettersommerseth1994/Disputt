@@ -1038,8 +1038,8 @@ export const WHY_SV = {
     "why": "Vietnam ligger på fastlandet i Sydostasien. Japan, Madagaskar och Sri Lanka är önationer.",
     "source": "Wikipedia"
   },
-  "uten-kors-flagg-osterrike": {
-    "why": "Österrikes flagga har tre vågräta ränder i rött, vitt och rött, utan kors. Grekland, Schweiz och Finland har alla kors i flaggan.",
+  "uten-kors-flagg-latvia": {
+    "why": "Lettlands flagga är mörkröd med ett smalt vitt band, utan kors. Georgien har ett stort rött kors med fyra små, Malta har George-korset i hörnet, och Tonga har ett rött kors i det vita fältet.",
     "source": "Wikipedia"
   },
   "ikke-japansk-hyundai": {
@@ -1212,6 +1212,10 @@ export const WHY_SV = {
   },
   "bokstav-q-ingen-delstat": {
     "why": "Bokstaven Q finns inte i namnet på någon av de 50 amerikanska delstaterna. X finns i Texas och New Mexico, Z i Arizona och J i New Jersey.",
+    "source": "Wikipedia"
+  },
+  "land-som-begynner-pa-i": {
+    "why": "Island, Indien, Indonesien, Irak, Iran, Irland, Israel och Italien: åtta av FN:s 193 medlemsländer har svenska namn som börjar på I.",
     "source": "Wikipedia"
   }
 };

@@ -857,7 +857,7 @@ export const QUESTIONS_SV = [
   { id: 'ikke-primtall-51', text: 'Vilket av dessa tal är inte ett primtal?', options: ['53', '59', '61', '51'], correct: 3 },
   { id: 'ikke-pattedyr-sjohest', text: 'Vilket av dessa djur är inte ett däggdjur?', options: ['Fladdermus', 'Sjöhäst', 'Delfin', 'Näbbdjur'], correct: 1 },
   { id: 'ikke-oystat-vietnam', text: 'Vilket av dessa länder är inte en önation?', options: ['Japan', 'Madagaskar', 'Sri Lanka', 'Vietnam'], correct: 3 },
-  { id: 'uten-kors-flagg-osterrike', text: 'Vilket av dessa länder har inget kors i flaggan?', options: ['Österrike', 'Grekland', 'Schweiz', 'Finland'], correct: 0 },
+  { id: 'uten-kors-flagg-latvia', text: 'Vilket av dessa länder har inget kors i flaggan?', options: ['Georgien', 'Malta', 'Lettland', 'Tonga'], correct: 2 },
   { id: 'ikke-japansk-hyundai', text: 'Vilket av dessa bilmärken är inte japanskt?', options: ['Mazda', 'Subaru', 'Hyundai', 'Suzuki'], correct: 2 },
   { id: 'ikke-innland-montenegro', text: 'Vilket av dessa länder är inte ett inlandsland?', options: ['Slovakien', 'Montenegro', 'Serbien', 'Nordmakedonien'], correct: 1 },
   { id: 'ikke-grense-sveits-slovenia', text: 'Vilket land gränsar inte till Schweiz?', options: ['Slovenien', 'Frankrike', 'Österrike', 'Italien'], correct: 0 },
@@ -909,4 +909,5 @@ export const QUESTIONS_SV = [
   { id: 'flytende-ikke-metall-brom', text: 'Vilken icke-metall är flytande vid rumstemperatur?', options: ['Jod', 'Brom', 'Klor', 'Fosfor'], correct: 1 },
   { id: 'ingen-permanente-elver-saudi', text: 'Vilket av dessa länder saknar permanenta floder?', options: ['Saudiarabien', 'Egypten', 'Iran', 'Jordan'], correct: 0 },
   { id: 'bokstav-q-ingen-delstat', text: 'Vilken bokstav finns inte i namnet på någon amerikansk delstat?', options: ['X', 'Z', 'Q', 'J'], correct: 2 },
+  { id: 'land-som-begynner-pa-i', text: 'Hur många FN-länder har ett svenskt namn som börjar på I?', options: ['6', '7', '8', '9'], correct: 2 },
 ];
