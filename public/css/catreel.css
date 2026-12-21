@@ -1,0 +1,44 @@
+/* The category of the round (screens/catreel.js): a cream card on the role screen where the ten categories roll past and stop on the right one, and a one-line version for
+   the car. Everything here starts with .reel or .catline. */
+
+.reel {
+  --row: 3.9rem;
+  align-self: center;
+  justify-self: center;
+  width: min(19rem, 100%);
+  margin: var(--s-2) auto 0;
+  padding: 0.35rem 0.9rem 0.45rem;
+  border-radius: 26px 22px 28px 23px / 22px 27px 23px 28px;
+  color: var(--ink);
+  text-align: center;
+  background: var(--tex-grain), var(--cream);
+  box-shadow: var(--shadow-2);
+  transform: rotate(-1.2deg);
+}
+.reel--wait { min-height: 5.2rem; visibility: hidden; }
+.reel__lab { display: block; font-weight: 800; font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; opacity: 0.65; }
+.reel__win { position: relative; height: var(--row); overflow: hidden; }
+/* the rows above and below fade out into the card */
+.reel__win::before, .reel__win::after { content: ""; position: absolute; left: 0; right: 0; height: 0.8rem; z-index: 2; pointer-events: none; }
+.reel__win::before { top: 0; background: linear-gradient(var(--cream), transparent); }
+.reel__win::after { bottom: 0; background: linear-gradient(transparent, var(--cream)); }
+.reel:not(.is-landed) .reel__win::before, .reel:not(.is-landed) .reel__win::after { opacity: 1; }
+.is-landed .reel__win::before, .is-landed .reel__win::after { opacity: 0; transition: opacity 0.3s; }
+.reel__strip { display: flex; flex-direction: column; will-change: transform; }
+.reel__strip.is-rolling { animation: reel-roll 2.3s cubic-bezier(0.14, 0.78, 0.18, 1) both; }
+@keyframes reel-roll { from { transform: translateY(0); } to { transform: translateY(calc(var(--row) * var(--stop) * -1)); } }
+.reel__row { flex: none; height: var(--row); display: flex; align-items: center; justify-content: center; gap: 0.55rem; }
+.reel__pic { flex: none; width: 3.5rem; height: 3.5rem; }
+.reel__name { font-size: 1.35rem; line-height: 1.05; white-space: nowrap; }
+.is-landed .reel__win { animation: reel-land 0.5s var(--ease-bounce); }
+@keyframes reel-land { 0% { transform: scale(1); } 40% { transform: scale(1.08); } 100% { transform: scale(1); } }
+
+/* the phone's screen is short: the label goes first, the card gets a little smaller, and while the role card is open (it needs the room) the category steps aside */
+@media (max-height: 640px) { .reel__lab { display: none; } .reel { --row: 3.3rem; margin-top: 0; } .reel__pic { width: 2.9rem; height: 2.9rem; } .reel__name { font-size: 1.2rem; } }
+@media (max-height: 600px) { .reel { --row: 2.5rem; padding: 0.15rem 0.8rem 0.2rem; margin-top: 0.1rem; } .reel__pic { width: 2.2rem; height: 2.2rem; } .reel__name { font-size: 1.1rem; } }
+@media (max-height: 740px) { .reel--held { display: none; } }
+
+.catline { display: inline-flex; align-items: center; gap: 0.35rem; vertical-align: middle; }
+.catline__pic { width: 1.5rem; height: 1.5rem; }
+
+@media (prefers-reduced-motion: reduce) { .reel__strip.is-rolling, .is-landed .reel__win { animation: none; } }

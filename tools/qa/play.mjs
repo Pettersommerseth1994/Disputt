@@ -374,7 +374,8 @@ try {
     // role reveal: nothing about the role is on anybody's screen until a finger holds the button, and every phone looks the same
     await Promise.all(all.map((p) => waitText(p, /din rolle/i, 10000 * SLOW)));
     const roleSeenAt = Date.now();
-    const idleScreens = await Promise.all(all.map((p) => p.page.$eval('main', (el) => `${el.className}|${el.innerText.replace(/\s+/g, ' ')}`)));
+    // (the category card is the same for everybody but may be rolling on one phone while another has landed: it is left out of the comparison)
+    const idleScreens = await Promise.all(all.map((p) => p.page.$eval('main', (el) => { const c = el.cloneNode(true); c.querySelectorAll('.reel').forEach((r) => r.remove()); return `${el.className}|${c.innerText.replace(/\s+/g, ' ')}`; })));
     idleScreens.forEach((text, i) => assert.doesNotMatch(text, ROLE_WORD, `round ${round}: ${all[i].name}'s screen says nothing about the role before the button is held`));
     assert.equal(new Set(idleScreens).size, 1, `round ${round}: every phone shows the same role screen until its button is held`);
     for (const p of all) assert.equal(await p.page.$('.rolecard'), null, 'no role card before the button is held');

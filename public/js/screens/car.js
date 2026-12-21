@@ -15,6 +15,7 @@ import { Avatar, Button, CloseIcon, Sheet } from '../ui.js';
 import { rich } from '../i18n/rich.js';
 import { cx } from '../util.js';
 import { CarTurn } from './carturn.js';
+import { CategoryLine } from './catreel.js';
 import { Finished } from './finale.js';
 import { Connecting } from './home.js';
 import { Countdown, Question, RevealAsker, Summary } from './round.js';
@@ -255,7 +256,7 @@ export function CarRoles({ view }) {
   return html`<main class="screen rolelist">
     <${SetupHeader} />
     <div class="rolelist__head">
-      <p class="eyebrow">${t('Runde {round}', { round: view.round })}</p>
+      <p class="eyebrow">${t('Runde {round}', { round: view.round })}${view.turn?.category ? ' · ' : ''}<${CategoryLine} category=${view.turn?.category} /></p>
       <h1 class="setup__title rise-in">${done ? t('Alle har sett rollen sin') : t('Send telefonen rundt')}</h1>
       <p class="lead muted">${done ? t('Gi telefonen tilbake til verten, som leser spørsmålet høyt for alle.') : t('Alle ser rollen sin, én og én.')}</p>
     </div>

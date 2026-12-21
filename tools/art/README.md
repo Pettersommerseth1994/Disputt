@@ -30,6 +30,7 @@ node tools/art/preview.mjs --one=lime,sol   # big single views;  --art  illustra
 | `lib/svg.mjs` | `Canvas` (id-prefixed defs) + the paper filter |
 | `characters/*.mjs` | one module per avatar (ids match `shared/avatars.mjs`) |
 | `art/eyes.mjs`, `art/decor.mjs` | role/reveal eyes and decorative bits |
+| `art/categories.mjs` | the ten quiz categories (`kat-allmenn` … `kat-mat`): a bulb, globe, scroll, flask, ball, notes, clapperboard, TV, palette, pizza, each with a small eye |
 | `textures.mjs` | seamless PNG tiles (JS rasteriser + sharp, 16-colour palettes) |
 | `soften.mjs` | post-step (app-owned): alpha-reduced copies of two tiles for CSS layers – keep it |
 

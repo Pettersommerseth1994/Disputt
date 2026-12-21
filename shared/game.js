@@ -893,7 +893,7 @@ export class Room {
       }
       // (how many impostors there are is no secret: it follows from how many are playing. A round of two that has none says one,
       // or the phones would tell the two of them that nobody is.)
-      view.turn = { number: cur.number, askerId: cur.askerId, impostors: Math.max(1, cur.impostorIds.length) };
+      view.turn = { number: cur.number, askerId: cur.askerId, impostors: Math.max(1, cur.impostorIds.length), category: categoryOf(q) }; // (the category is no secret: it is shown before the role)
 
       if (this.phase === PHASE.ROLE && !car) view.roleEndsAt = cur.roleEndsAt;
       if (car && playerId === this.hostId) {

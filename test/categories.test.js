@@ -39,6 +39,23 @@ describe('the categories', () => {
   }
 });
 
+describe('the category of the round', () => {
+  it('every phone is told it before the role, and it is the question\'s own; the car too; there is a picture for each', async () => {
+    for (const opts of [{}, { mode: 'car' }]) {
+      const { room, host } = lobby(opts.mode ? 1 : 4, opts);
+      if (opts.mode) { room.addLocalPlayer(host.id, { name: 'A', avatar: AVATAR_IDS[2] }); room.addLocalPlayer(host.id, { name: 'B', avatar: AVATAR_IDS[3] }); }
+      if (!opts.mode) room.setCategoryMode(host.id, 'random');
+      room.start(host.id);
+      assert.equal(room.phase, PHASE.ROLE);
+      const want = categoryOf(room.current.question);
+      assert.ok(CATEGORIES.includes(want));
+      for (const id of room.players.keys()) assert.equal(room.viewFor(id).turn.category, want);
+    }
+    const { existsSync } = await import('node:fs');
+    for (const c of CATEGORIES) assert.ok(existsSync(new URL(`../public/assets/art/kat-${c}.svg`, import.meta.url)), `public/assets/art/kat-${c}.svg`);
+  });
+});
+
 describe('who chooses the questions', () => {
   it('the players pick until the host says otherwise (the car draws), and only the host can say it, in the lobby', () => {
     const { room, host, players } = lobby(3);

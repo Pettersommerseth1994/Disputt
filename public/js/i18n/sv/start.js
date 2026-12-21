@@ -66,6 +66,7 @@ export default {
   'Helt tilfeldige': 'Helt slumpmässiga',
   'Disputt trekker blant over 300 spørsmål om alt mulig.': 'Disputt drar bland över 300 frågor om allt möjligt.',
   'Alle ti kategoriene, blandet': 'Alla tio kategorierna, blandat',
+  'Kategori': 'Kategori',
   'Dere velger kategoriene': 'Ni väljer kategorierna',
   'Endre mine kategorier': 'Ändra mina kategorier',
   'Venter på kategoriene til {names}': 'Väntar på kategorierna från {names}',

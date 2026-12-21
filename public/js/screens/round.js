@@ -14,6 +14,7 @@ import { rich } from '../i18n/rich.js';
 import { cx, letter, playerById, useRemaining, vibrate } from '../util.js';
 import { CarStrip } from './carstrip.js';
 import { Roll, TimeField, useEqualHold, useEqualStyles } from './equal.js';
+import { CategoryReel } from './catreel.js';
 
 /** The reminder of your role above the game screens. In bilturmodus the phone is everybody's, so it asks "Glemt rollen din?" instead (carstrip.js). */
 const Strip = ({ view }) => (view.mode === 'car' ? html`<${CarStrip} />` : html`<${RoleStrip} you=${view.you} impostors=${impostorCount(view)} />`);
@@ -94,6 +95,7 @@ export function RoleReveal({ view }) {
   return html`<main class="screen role">
     <p class="eyebrow role__eyebrow">${t('Din rolle')}</p>
     <${TimeField} hold=${hold} early=${early} />
+    <${CategoryReel} key=${view.round} category=${view.turn.category} round=${view.round} held=${held} />
     <div class="role__mid">
       <div class="slot" role="status">
         ${held

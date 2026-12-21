@@ -33,6 +33,7 @@ function makeRoom({ players = 5, impostor = 1, asker = 3, mate = 4, target = 8, 
     ids.push(p.id);
   }
   room.setTarget(ids[0], target);
+  room.setCategoryMode(ids[0], 'random'); // (the host's step starts on «pick»; the screens of a round are the ones of a drawn game, and the screens that pick say so)
   return { room, ids };
 }
 
