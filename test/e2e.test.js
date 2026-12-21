@@ -11,7 +11,7 @@ let app;
 let port;
 
 before(async () => {
-  app = createApp({ port: 0, host: '127.0.0.1', silent: true, tickMs: 20, hubOptions: { timings: { roleMs: 120, countdownMs: 120 } } });
+  app = createApp({ port: 0, host: '127.0.0.1', silent: true, tickMs: 20, hubOptions: { timings: { roleMs: 120, revealMs: 0, countdownMs: 120 } } });
   port = await app.listen();
 });
 after(() => app.close());

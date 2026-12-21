@@ -67,6 +67,8 @@ export default {
   'Disputt trekker blant over 300 spørsmål om alt mulig.': 'Disputt trækker blandt over 300 spørgsmål om alt muligt.',
   'Alle ti kategoriene, blandet': 'Alle ti kategorier, blandet',
   'Kategori': 'Kategori',
+  'Kategorien er …': 'Kategorien er …',
+  'Så får du rollen din': 'Så får du din rolle',
   'Dere velger kategoriene': 'I vælger kategorierne',
   'Endre mine kategorier': 'Ændr mine kategorier',
   'Venter på kategoriene til {names}': 'Venter på kategorierne fra {names}',

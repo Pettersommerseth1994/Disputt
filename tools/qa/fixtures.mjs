@@ -308,6 +308,10 @@ export function buildFixtures({ stress = false } = {}) {
     out['car-finished'] = room.viewFor(ids[0]);
   }
 
+  // The role phase starts with the category reveal (timings.revealMs): the role screens are shown after it, 'role-reveal' is the reveal itself
+  out['role-reveal'] = structuredClone(out['role-loyal']);
+  for (const key of ['role-impostor', 'role-loyal', 'role-impostor-duo', 'role-loyal-duo']) out[key].roleEndsAt -= out[key].timings.revealMs;
+
   // A guard: every fixture counts on the first question being the tourists question (right answer "Frankrike"), which only
   // holds while the scripted randomness is used up by exactly the picks the engine makes. The "right" round must be right.
   if (out['role-impostor'].you.secret.text !== 'Frankrike' || out['summary-right-host'].summary.correct !== true || out['summary-wrong-host'].summary.correct !== false) {

@@ -12,11 +12,11 @@ import { CATEGORIES, categoryName } from '../../shared/categories.mjs';
 
 const ROLL_MS = 2300;
 const PRELOAD_MS = 1200; // (the ten pictures are some 200 KB: a phone that is slow to get them shows the card without the roll)
-const picture = (category) => asset(`assets/art/kat-${category}.svg`);
+export const picture = (category) => asset(`assets/art/kat-${category}.svg`);
 const reduced = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /** The order the categories roll past in: the others, twice over, and the right one last (a different start each round). */
-function strip(category, round = 0) {
+export function strip(category, round = 0) {
   const others = CATEGORIES.filter((c) => c !== category);
   const k = ((round % others.length) + others.length) % others.length;
   const turn = [...others.slice(k), ...others.slice(0, k)];
@@ -24,7 +24,7 @@ function strip(category, round = 0) {
 }
 
 /** Loads the ten pictures; `ok` is true when they are all there (or false after a moment, when the roll is left out). */
-function usePictures() {
+export function usePictures() {
   const [ok, setOk] = useState(null);
   useEffect(() => {
     let live = true;

@@ -177,7 +177,6 @@
    appears has the same size for both roles. */
 .role { text-align: center; }
 .role__eyebrow { padding-top: var(--s-5); }
-@media (max-height: 600px) { .role__eyebrow { padding-top: var(--s-3); } } /* (the category card above the role takes the room) */
 /* the card's place takes whatever height is left and centres the card in it, so a card that is a little taller (a long answer)
    never pushes the button away from under the finger that is holding it */
 .role__mid { flex: 1 1 0; min-height: 0; display: grid; place-items: center; }

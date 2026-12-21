@@ -1,0 +1,44 @@
+/* The category reveal before the role screen (screens/catreveal.js). Everything here starts with .reveal. */
+
+.reveal { text-align: center; }
+.reveal__eyebrow { padding-top: var(--s-5); }
+.reveal__stage { flex: 1 1 0; min-height: 0; display: grid; align-content: center; justify-items: center; gap: var(--s-4); --pic: clamp(6.5rem, 36vh, min(15rem, 62vw)); }
+
+/* the cream blob with the picture in it */
+.reveal__blob {
+  position: relative;
+  width: calc(var(--pic) + 2.2rem);
+  padding: 1.1rem;
+  border-radius: 42% 58% 46% 54% / 54% 44% 56% 46%;
+  background: var(--tex-grain), var(--cream);
+  box-shadow: var(--shadow-3, var(--shadow-2));
+  transform: rotate(-3deg);
+}
+.reveal__win { position: relative; width: var(--pic); height: var(--pic); overflow: hidden; border-radius: 38%; }
+.reveal__strip { display: flex; flex-direction: column; will-change: transform; }
+.reveal__strip.is-rolling { animation: reveal-roll 2.2s cubic-bezier(0.12, 0.8, 0.16, 1) both; }
+@keyframes reveal-roll {
+  from { transform: translateY(0); filter: blur(3px); }
+  55% { filter: blur(1.5px); }
+  to { transform: translateY(calc(var(--pic) * var(--stop) * -1)); filter: blur(0); }
+}
+.reveal__pic { flex: none; width: var(--pic); height: var(--pic); }
+
+/* the landing: the blob pops, the name drops in and a few sparks fly out */
+.is-landed .reveal__blob { animation: reveal-pop 0.55s var(--ease-bounce); }
+@keyframes reveal-pop { 0% { transform: rotate(-3deg) scale(1); } 35% { transform: rotate(-3deg) scale(1.1); } 100% { transform: rotate(-3deg) scale(1); } }
+.reveal__name { margin: 0; min-height: 1.1em; font-size: clamp(2.2rem, 12vw, 3.2rem); line-height: 1.05; text-wrap: balance; opacity: 0; transform: translateY(0.6rem) scale(0.85); }
+.is-landed .reveal__name { opacity: 1; transform: none; transition: opacity 0.25s, transform 0.5s var(--ease-bounce); }
+.reveal__spark { position: absolute; left: 50%; top: 50%; color: var(--yellow); font-size: 1.5rem; line-height: 1; opacity: 0; pointer-events: none; text-shadow: 0 2px 0 rgb(var(--shadow-rgb) / 0.3); }
+.is-landed .reveal__spark { animation: reveal-spark 0.9s var(--ease-out) both; }
+@keyframes reveal-spark {
+  0% { opacity: 0; transform: translate(-50%, -50%) rotate(var(--a)) translateY(0) scale(0.3); }
+  25% { opacity: 1; }
+  100% { opacity: 0; transform: translate(-50%, -50%) rotate(var(--a)) translateY(calc(var(--pic) * -0.78)) scale(1.1); }
+}
+
+.reveal__foot { display: grid; gap: var(--s-3); }
+.reveal__next { margin: 0; padding-bottom: calc(var(--page-bottom) + var(--s-4)); font-size: var(--fs-small); color: var(--fg-muted); }
+
+@media (max-height: 600px) { .reveal__eyebrow { padding-top: var(--s-3); } .reveal__stage { gap: var(--s-2); } }
+@media (prefers-reduced-motion: reduce) { .reveal__strip.is-rolling, .is-landed .reveal__blob, .is-landed .reveal__spark { animation: none; } .is-landed .reveal__spark { display: none; } }

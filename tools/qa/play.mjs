@@ -419,7 +419,7 @@ try {
     if (round === 1) {
       // the role screen lasts as long as the engine says: 8 s on the real site, the test timings (FAST) elsewhere
       const shown = Date.now() - roleSeenAt;
-      const expected = LIVE ? 8000 : FAST.roleMs;
+      const expected = LIVE ? 8000 : FAST.roleMs - FAST.revealMs;
       assert.ok(Math.abs(shown - expected) < 1500, `the role screen lasts about ${expected / 1000} s (it lasted ${(shown / 1000).toFixed(1)} s)`);
       log(`the role screen lasted ${(shown / 1000).toFixed(1)} s`);
     }

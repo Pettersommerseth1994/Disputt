@@ -21,7 +21,7 @@ const viewports = (process.argv.slice(2).length ? process.argv.slice(2) : ['390x
 const MUST_FIT = [
   // the start screen: the logo, the two lines under it, and the way into the game
   'home',
-  'role-impostor', 'role-impostor-held', 'role-impostor-longest-held', 'role-loyal', 'role-loyal-held', 'countdown-asker', 'countdown-other', 'countdown-other-longest', 'reveal-asker', 'reveal-host-asker', 'reveal-wait', 'discussion-impostor', 'discussion-impostor-held', 'discussion-loyal', 'discussion-loyal-held', 'discussion-host',
+  'role-reveal', 'role-impostor', 'role-impostor-held', 'role-impostor-longest-held', 'role-loyal', 'role-loyal-held', 'countdown-asker', 'countdown-other', 'countdown-other-longest', 'reveal-asker', 'reveal-host-asker', 'reveal-wait', 'discussion-impostor', 'discussion-impostor-held', 'discussion-loyal', 'discussion-loyal-held', 'discussion-host',
   // two impostors (six players): the role card has a third part and the open strip a second line
   'role-impostor-duo-held', 'role-loyal-duo-held', 'discussion-impostor-duo-held', 'discussion-loyal-duo-held', 'reveal-duo-asker', 'reveal-duo-wait',
   // the reveal with the role strip held open (the strip is three lines tall for an impostor in a round with two)
