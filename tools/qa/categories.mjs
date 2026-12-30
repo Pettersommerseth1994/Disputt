@@ -7,8 +7,8 @@ export async function checkCategoryModeStep(page, bodyText, clickButton) {
   assert.match(await bodyText(), /Spørsmålene skal være:/);
   const cards = await page.$$eval('.mc-card', (els) => els.map((el) => el.innerText.replace(/\s+/g, ' ').trim()));
   assert.equal(cards.length, 2, 'two cards');
-  assert.match(cards[0], /Kategorier vi velger.*Hver av oss velger tre av ti kategorier\./);
-  assert.match(cards[1], /Helt tilfeldige.*over 300 spørsmål/);
+  assert.match(cards[0], /Kategorier vi velger.*Alle velger tre hver\./);
+  assert.match(cards[1], /Helt tilfeldige.*Disputt velger for dere\./);
   assert.equal(await chosen(), 'Kategorier vi velger', 'picking is chosen from the start, and is the first card');
   await clickButton('Helt tilfeldige');
   await page.waitForFunction(() => document.querySelector('.mc-card.is-chosen .mc-title')?.textContent.trim() === 'Helt tilfeldige', { timeout: 5000 });

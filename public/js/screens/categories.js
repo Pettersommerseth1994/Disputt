@@ -14,8 +14,8 @@ import { categoryName } from '../../shared/categories.mjs';
 import { SetupHeader, Steps } from './setup.js';
 
 export const CHOICES = [
-  { id: 'pick', title: tx('Kategorier vi velger'), text: tx('Hver av oss velger tre av ti kategorier. Spørsmålene kommer derfra.'), hint: tx('Mest valgte kategori gir flest spørsmål'), blob: 'blob-5', art: 'checks', tone: 'each' },
-  { id: 'random', title: tx('Helt tilfeldige'), text: tx('Disputt trekker blant over 300 spørsmål om alt mulig.'), hint: tx('Alle ti kategoriene, blandet'), blob: 'blob-1', art: 'dice', tone: 'one' },
+  { id: 'pick', title: tx('Kategorier vi velger'), text: tx('Alle velger tre hver.'), hint: tx('De mest valgte gir flest spørsmål.'), blob: 'blob-5', art: 'checks', tone: 'each' },
+  { id: 'random', title: tx('Helt tilfeldige'), text: tx('Disputt velger for dere.'), hint: tx('Vilkårlig fra alle ti kategoriene.'), blob: 'blob-1', art: 'dice', tone: 'one' },
 ];
 
 /** The host's step after «how long»: random or picked categories. A tap sends the choice to the game; «Neste» goes on to the invitation. */
@@ -37,7 +37,7 @@ export function CategoryModeStep({ view }) {
           </span>
           <span class="mc-body">
             <span class="mc-title display">${t(c.title)}</span>
-            <span class="mc-text cat-text">${t(c.text)}</span>
+            <span class="cat-text">${t(c.text)}</span>
             <span class="cat-hint">${t(c.hint)}</span>
           </span>
           <span class="mc-check mc-corner" aria-hidden="true"></span>
