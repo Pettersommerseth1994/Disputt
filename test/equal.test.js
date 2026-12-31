@@ -56,10 +56,13 @@ test('a style sheet that cannot be fetched does not leave a screen blank, and th
   assert.match(read('public/js/main.js'), /preloadStylesheets\(\[asset\('css\/mode-cards\.css'\), asset\('css\/length-cards\.css'\), asset\('css\/ready\.css'\), asset\('css\/equal\.css'\)\]\)/);
 });
 
-test('«Betal med Vipps» is offered in Norwegian, Danish and Swedish, and the Danish texts say MobilePay', () => {
+test('«Betal med Vipps» is offered in Norwegian, Danish and Swedish, and the Danish texts say Vipps (the new name of MobilePay from 12 January 2027)', () => {
   assert.match(read('public/js/pay/vippslang.js'), /\['no', 'da', 'sv'\]\.includes\(lang\)/);
   const da = read('public/js/i18n/da/pay.js');
-  assert.match(da, /'Betal med Vipps': 'Betal med MobilePay'/);
-  assert.match(da, /'Fullfør betalingen i Vipps-appen\.': 'Gennemfør betalingen i MobilePay-appen\.'/);
+  assert.match(da, /'Betal med Vipps': 'Betal med Vipps'/);
+  assert.match(da, /'Fullfør betalingen i Vipps-appen\.': 'Gennemfør betalingen i Vipps-appen\.'/);
+  for (const p of ['public/js/i18n/da/pay.js', 'public/js/i18n/da/pages.js', 'public/da/vilkar.html', 'public/da/personvern.html', 'public/vilkar.html', 'public/personvern.html']) {
+    assert.doesNotMatch(read(p), /(?<!Vipps )MobilePay/, `${p}: the old name stands only in the company's «Vipps MobilePay»`);
+  }
   assert.match(read('public/js/i18n/sv/pay.js'), /'Betal med Vipps': 'Betala med Vipps'/, 'Swedes have the Vipps app');
 });
