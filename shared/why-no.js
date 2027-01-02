@@ -371,10 +371,6 @@ export const WHY_NO = {
     "why": "Sauen går drektig i omtrent fem måneder. Grisen går i omtrent 112–120 dager, hunden i rundt 62 dager og kaninen i bare 28–33 dager.",
     "source": "Store norske leksikon og Wikipedia"
   },
-  "veier-mest-neshorn": {
-    "why": "Hvite neshorn-tyrer veier gjerne 2 000–2 300 kg. En flodhest-hann veier i snitt rundt 1 480 kg, en giraffhann rundt 1 190 kg og en isbjørnhann 300–800 kg.",
-    "source": "Wikipedia"
-  },
   "veier-mest-landdyr": {
     "why": "Afrikansk elefant er det største levende landdyret. Hannene veier vanligvis 5,2–6,9 tonn, mens et hvitt neshorn, nest tyngst, veier rundt 2–2,3 tonn.",
     "source": "Wikipedia"
@@ -1249,6 +1245,14 @@ export const WHY_NO = {
   },
   "dansk-merke-ecco": {
     "why": "Ecco ble grunnlagt i Bredebro i Danmark i 1963. Marimekko er finsk, Fjällräven svensk og Helly Hansen norsk.",
+    "source": "Wikipedia"
+  },
+  "c-vitamin-rod-paprika": {
+    "why": "Ifølge Matvaretabellen har rå rød paprika 126 mg C-vitamin per 100 gram. Rosenkål har 113 mg og appelsin 54 mg.",
+    "source": "Matvaretabellen"
+  },
+  "eldst-artist-bruno-mars": {
+    "why": "Bruno Mars ble født i 1985 og Taylor Swift i 1989. Ed Sheeran ble født i 1991 og Harry Styles i 1994.",
     "source": "Wikipedia"
   }
 };

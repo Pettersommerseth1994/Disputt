@@ -58,7 +58,7 @@ const BY_CATEGORY = {
     'ikke-insekt-edderkopp', 'ikke-pattedyr-sjohest', 'ikke-primtall-51', 'kromosomer', 'legger-egg-nebbdyr', 'lever-lengst-hai',
     'lever-lengst-musling', 'lever-lengst-pattedyr', 'maaner', 'minst-fugl-bikolibri', 'pilgrimsfalk', 'planet-ikke-gud-jorden',
     'planet-kortest-dag-jupiter', 'planeter', 'regnestykke-6-2-1-2', 'regnestykke-9-3-tredjedel', 'sebra-hud-svart', 'sjiraff-syv-nakkevirvler',
-    'storst-fugl-struts', 'storste-organ-huden', 'symbol-au-gull', 'veier-mest-danske', 'veier-mest-hai', 'veier-mest-landdyr', 'veier-mest-neshorn',
+    'storst-fugl-struts', 'storste-organ-huden', 'symbol-au-gull', 'veier-mest-danske', 'veier-mest-hai', 'veier-mest-landdyr',
     'veier-mest-norske', 'veier-mest-rovdyr', 'veier-minst-fugl', 'veier-minst-spissmus', 'venus', 'wombat-kubeformet-avforing',
   ],
   sport: [
@@ -69,7 +69,7 @@ const BY_CATEGORY = {
     'wilander-grand-slam-titlar',
   ],
   musikk: [
-    'alan-walker', 'aldri-beatles-watts', 'band-irland-u2', 'best-solgte-album', 'bohemian-rhapsody', 'dode-sist-artister', 'dode-sist-musikere',
+    'eldst-artist-bruno-mars', 'alan-walker', 'aldri-beatles-watts', 'band-irland-u2', 'best-solgte-album', 'bohemian-rhapsody', 'dode-sist-artister', 'dode-sist-musikere',
     'eurovision-1974-stad', 'eurovision-celine-dion', 'forste-singel-madonna', 'forste-singel-queen', 'fox', 'gasolin', 'hardingfele',
     'herreys-eurovision-1984', 'loreen-2012', 'lukas-graham-opvaekst', 'maskarade', 'midsommarvaka', 'nobel-musiker-dylan', 'nyckelharpa',
     'olsen-brothers', 'peer-gynt', 'piano-88-tangenter', 'reginald-dwight', 'roskilde-festival', 'rybak-2009', 'the-boss', 'treblaas-saksofon',
@@ -96,7 +96,7 @@ const BY_CATEGORY = {
     'skrik', 'smeltende-klokker-dali', 'strindberg-aldrig-nobel', 'utzon-operahuset', 'warhol-suppe',
   ],
   mat: [
-    'al-dente-til-tannen', 'baba-ganoush-aubergine', 'bearnaise-estragon', 'carlsberg', 'chianti', 'dashi-tang-bonito', 'egentlig-blomst-brokkoli',
+    'c-vitamin-rod-paprika', 'al-dente-til-tannen', 'baba-ganoush-aubergine', 'bearnaise-estragon', 'carlsberg', 'chianti', 'dashi-tang-bonito', 'egentlig-blomst-brokkoli',
     'ekte-baer-banan', 'froene-utenpa-jordbaer', 'gravlaks', 'hawaii-pizza-canada', 'ikke-hovedingrediens-ratatouille-potet', 'ikke-kumelk-feta',
     'ikke-ost-bresaola', 'janssons-frestelse', 'kaffe', 'kanari', 'miso-soyabonner', 'panna-cotta-kokt-flote', 'pepsi-max-nordmann-snitt', 'pilsner',
     'polser-nordmann-snitt', 'safran', 'seitan-hvetegluten', 'sol-over-gudhjem', 'tequila', 'under-jorda-peanotter', 'vermicelli-sma-ormer',

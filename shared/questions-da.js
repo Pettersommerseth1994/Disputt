@@ -318,12 +318,6 @@ export const QUESTIONS_DA = [
   { id: 'drektighet-ku', text: 'Hvilket af disse dyr er drægtigt længst?', options: ['Elg', 'Ged', 'Rensdyr', 'Ko'], correct: 3 },
   { id: 'drektighet-sau', text: 'Hvilket af disse husdyr er drægtigt længst?', options: ['Hund', 'Kanin', 'Får', 'Gris'], correct: 2 },
   {
-    id: 'veier-mest-neshorn',
-    text: 'Hvilket af disse dyr vejer mest?',
-    options: ['Isbjørn', 'Flodhest', 'Hvidt næsehorn', 'Giraf'],
-    correct: 2,
-  },
-  {
     id: 'veier-mest-landdyr',
     text: 'Hvilket landdyr vejer mest?',
     options: ['Asiatisk elefant', 'Hvidt næsehorn', 'Flodhest', 'Afrikansk elefant'],
@@ -893,4 +887,6 @@ export const QUESTIONS_DA = [
   { id: 'lengst-rode', text: 'Hvilken af disse gamle længdeenheder er længst?', options: ['Favn', 'Rode', 'Alen', 'Fod'], correct: 1 },
   { id: 'ikke-svensk-nokia', text: 'Hvilket af disse mærker er ikke svensk?', options: ['Nokia', 'Hasselblad', 'Husqvarna', 'Saab'], correct: 0 },
   { id: 'dansk-merke-ecco', text: 'Hvilket af disse mærker er dansk?', options: ['Marimekko', 'Fjällräven', 'Ecco', 'Helly Hansen'], correct: 2 },
+  { id: 'c-vitamin-rod-paprika', text: 'Hvilken af disse har mest C-vitamin pr. 100 gram?', options: ['Appelsin', 'Broccoli', 'Rød peberfrugt', 'Rosenkål'], correct: 2 },
+  { id: 'eldst-artist-bruno-mars', text: 'Hvem af disse artister er ældst?', options: ['Taylor Swift', 'Bruno Mars', 'Ed Sheeran', 'Harry Styles'], correct: 1 },
 ];

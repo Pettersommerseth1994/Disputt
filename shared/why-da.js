@@ -442,10 +442,6 @@ export const WHY_DA = {
     "why": "Fåret er drægtigt i omkring fem måneder. Grisen går drægtig i omkring 112–120 dage, hunden i omkring 62 dage og kaninen i kun 28–33 dage.",
     "source": "Store norske leksikon og Wikipedia"
   },
-  "veier-mest-neshorn": {
-    "why": "Hvide næsehornstyre vejer typisk 2.000–2.300 kg. En flodhesthan vejer i gennemsnit omkring 1.480 kg, en girafhan omkring 1.190 kg og en isbjørnehan 300–800 kg.",
-    "source": "Wikipedia"
-  },
   "veier-mest-landdyr": {
     "why": "Den afrikanske elefant er det største levende landdyr. Hannerne vejer normalt 5,2–6,9 tons, mens et hvidt næsehorn, det næsttungeste, vejer omkring 2–2,3 tons.",
     "source": "Wikipedia"
@@ -1236,6 +1232,14 @@ export const WHY_DA = {
   },
   "dansk-merke-ecco": {
     "why": "Ecco blev grundlagt i Bredebro i Danmark i 1963. Marimekko er finsk, Fjällräven svensk og Helly Hansen norsk.",
+    "source": "Wikipedia"
+  },
+  "c-vitamin-rod-paprika": {
+    "why": "Ifølge den norske fødevaretabel Matvaretabellen har rå rød peberfrugt 126 mg C-vitamin pr. 100 gram. Rosenkål har 113 mg og appelsin 54 mg.",
+    "source": "Matvaretabellen"
+  },
+  "eldst-artist-bruno-mars": {
+    "why": "Bruno Mars blev født i 1985 og Taylor Swift i 1989. Ed Sheeran blev født i 1991 og Harry Styles i 1994.",
     "source": "Wikipedia"
   }
 };

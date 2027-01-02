@@ -438,10 +438,6 @@ export const WHY_SV = {
     "why": "Fåret är dräktigt i ungefär fem månader. Grisen går i ungefär 112–120 dagar, hunden i runt 62 dagar och kaninen i bara 28–33 dagar.",
     "source": "Store norske leksikon och Wikipedia"
   },
-  "veier-mest-neshorn": {
-    "why": "Tjurar av vit noshörning väger gärna 2 000–2 300 kg. En flodhästhane väger i snitt runt 1 480 kg, en giraffhane runt 1 190 kg och en isbjörnshane 300–800 kg.",
-    "source": "Wikipedia"
-  },
   "veier-mest-landdyr": {
     "why": "Afrikansk elefant är det största levande landdjuret. Hanarna väger vanligtvis 5,2–6,9 ton, medan en vit noshörning, näst tyngst, väger runt 2–2,3 ton.",
     "source": "Wikipedia"
@@ -1236,6 +1232,14 @@ export const WHY_SV = {
   },
   "dansk-merke-ecco": {
     "why": "Ecco grundades i Bredebro i Danmark 1963. Marimekko är finländskt, Fjällräven svenskt och Helly Hansen norskt.",
+    "source": "Wikipedia"
+  },
+  "c-vitamin-rod-paprika": {
+    "why": "Enligt den norska livsmedelstabellen Matvaretabellen har rå röd paprika 126 mg C-vitamin per 100 gram. Brysselkål har 113 mg och apelsin 54 mg.",
+    "source": "Matvaretabellen"
+  },
+  "eldst-artist-bruno-mars": {
+    "why": "Bruno Mars föddes 1985 och Taylor Swift 1989. Ed Sheeran föddes 1991 och Harry Styles 1994.",
     "source": "Wikipedia"
   }
 };

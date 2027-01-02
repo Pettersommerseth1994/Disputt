@@ -340,12 +340,6 @@ export const QUESTIONS_SV = [
   { id: 'drektighet-ku', text: 'Vilket av dessa djur är dräktigt längst?', options: ['Älg', 'Get', 'Ren', 'Ko'], correct: 3 },
   { id: 'drektighet-sau', text: 'Vilket av dessa husdjur är dräktigt längst?', options: ['Hund', 'Kanin', 'Får', 'Gris'], correct: 2 },
   {
-    id: 'veier-mest-neshorn',
-    text: 'Vilket av dessa djur väger mest?',
-    options: ['Isbjörn', 'Flodhäst', 'Vit noshörning', 'Giraff'],
-    correct: 2,
-  },
-  {
     id: 'veier-mest-landdyr',
     text: 'Vilket landdjur väger mest?',
     options: ['Asiatisk elefant', 'Vit noshörning', 'Flodhäst', 'Afrikansk elefant'],
@@ -915,4 +909,6 @@ export const QUESTIONS_SV = [
   { id: 'lengst-rode', text: 'Vilket av dessa gamla längdmått är längst?', options: ['Famn', 'Stång', 'Aln', 'Fot'], correct: 1 },
   { id: 'ikke-svensk-nokia', text: 'Vilket av dessa märken är inte svenskt?', options: ['Nokia', 'Hasselblad', 'Husqvarna', 'Saab'], correct: 0 },
   { id: 'dansk-merke-ecco', text: 'Vilket av dessa märken är danskt?', options: ['Marimekko', 'Fjällräven', 'Ecco', 'Helly Hansen'], correct: 2 },
+  { id: 'c-vitamin-rod-paprika', text: 'Vilken av dessa har mest C-vitamin per 100 gram?', options: ['Apelsin', 'Broccoli', 'Röd paprika', 'Brysselkål'], correct: 2 },
+  { id: 'eldst-artist-bruno-mars', text: 'Vem av dessa artister är äldst?', options: ['Taylor Swift', 'Bruno Mars', 'Ed Sheeran', 'Harry Styles'], correct: 1 },
 ];
