@@ -84,7 +84,7 @@ export function RoleReveal({ view }) {
     return () => clearTimeout(timer);
   }, []);
   return showing
-    ? html`<${CategoryReveal} category=${view.turn.category} round=${view.round} />`
+    ? html`<${CategoryReveal} category=${view.turn.category} round=${view.round} lasts=${revealEnd - serverNow()} />`
     : html`<${RoleScreen} view=${view} />`;
 }
 

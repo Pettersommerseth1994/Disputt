@@ -15,11 +15,14 @@ const ROLL_MS = 2200;
 const reduced = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 const SPARKS = [0, 45, 90, 135, 180, 225, 270, 315];
 
-/** `round` only decides where the roll starts. */
-export function CategoryReveal({ category, round = 0 }) {
+const LEAVE_MS = 300; // css/motion.css: the screen bows out this long before it is taken away
+
+/** `round` only decides where the roll starts. `lasts`: how long the screen has left, so that it can bow out at the end of it. */
+export function CategoryReveal({ category, round = 0, lasts }) {
   const css = useStylesheet(asset('css/catreveal.css'));
   const ok = usePictures();
   const [landed, setLanded] = useState(false);
+  const [leave] = useState(() => (lasts > LEAVE_MS ? Math.round(lasts - LEAVE_MS) : null)); // (taken once: the animation must not start over on a redraw)
   const roll = ok === true && !reduced();
   useEffect(() => {
     if (ok === null) return undefined;
@@ -33,7 +36,7 @@ export function CategoryReveal({ category, round = 0 }) {
   if (!css) return null;
   const name = categoryName(category, getLang());
   const rows = roll ? strip(category, round) : [category];
-  return html`<main class=${cx('screen reveal', landed && 'is-landed')}>
+  return html`<main class=${cx('screen reveal', landed && 'is-landed', leave !== null && 'is-leaving')} style=${leave !== null ? `--leave:${leave}ms` : ''}>
     <p class="eyebrow reveal__eyebrow">${t('Kategorien er …')}</p>
     <div class="reveal__stage" role="status" aria-label=${`${t('Kategori')}: ${name}`}>
       <div class="reveal__blob">

@@ -60,8 +60,8 @@ const MAX_GHOSTS = 2; // abandoned, nameless lobby placeholders kept around at t
 const PHONES_FOR_A_CROWD = 3;
 
 export const DEFAULT_TIMINGS = Object.freeze({
-  revealMs: 3600, // the first part of the role phase: the category of the round is shown to everybody (nothing secret yet)
-  roleMs: 3600 + 8000, // the whole role phase: the reveal, then 8 s to see the role in
+  revealMs: 6600, // the first part of the role phase: the category of the round is shown to everybody (nothing secret yet)
+  roleMs: 6600 + 8000, // the whole role phase: the reveal, then 8 s to see the role in
   countdownMs: 5000,
   discussionMs: 6 * 60_000,
   hostGraceMs: 3 * 60_000, // host offline this long during a game -> someone else takes over

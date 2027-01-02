@@ -120,7 +120,7 @@ export function Scoreboard({ view, gains = {} }) {
         <${Avatar} id=${p.avatar} size="sm" crown=${p.rank === 1 && p.score > 0} offline=${!p.connected} />
         <div>
           <div class="score__name">${p.name}${p.id === view.you.id ? html`<small>${t('(deg)')}</small>` : ''}</div>
-          <div class=${cx('bar', p.score === 0 && 'bar--zero')} style=${`--p:${pct};--fill:${accent}`}><div class="bar__fill"></div></div>
+          <div class=${cx('bar', p.score === 0 && 'bar--zero')} style=${`--p:${pct};--was:${Math.min(1, Math.max(0, p.score - (gains[p.id] ?? 0)) / Math.max(1, view.target))};--fill:${accent}`}><div class="bar__fill"></div></div>
         </div>
         <span class="score__points">${p.score}${gains[p.id] ? html`<span class="score__gain">+${gains[p.id]}</span>` : ''}</span>
       </li>`;

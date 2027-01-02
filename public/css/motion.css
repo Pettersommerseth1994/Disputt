@@ -1,0 +1,43 @@
+/* Small moves between the screens of a round (docs/DESIGN-SYSTEM.md, «Overganger»): what is new on a screen comes in one piece after the other,
+   the answers slide in one by one, the points fill up, and the category screen bows out before the role screen comes.
+   - The bar on top (round, points) and the role strip stand still: they are the same from screen to screen.
+   - Only `opacity`, `translate` and `scale` are moved, never `transform`: what is tilted or wobbles already keeps doing so.
+   - Every rule is inside :where(), which weighs nothing, so that an element with an animation of its own keeps it.
+   - Somebody who has asked for less motion gets none of it. */
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes step-in { from { opacity: 0; translate: 0 16px; } }
+  @keyframes option-in { from { opacity: 0; translate: -26px 0; scale: 0.96; } }
+  @keyframes row-in { from { opacity: 0; translate: 0 12px; } }
+  @keyframes bar-grow { from { width: calc(var(--was, 0) * 100%); } }
+  @keyframes blob-in { from { opacity: 0; scale: 0.6; } }
+  @keyframes reveal-leave { to { opacity: 0; scale: 0.94; translate: 0 -14px; } }
+
+  /* the parts of a screen, one after the other (the header and the role strip are left alone) */
+  :where(.role, .question, .discussion, .stage, .summary, .rolelist) > :where(*:not(.gamebar, .role-strip, .role__bar)) { animation: step-in 0.4s var(--ease-out) backwards; }
+  :where(.countdown__body, .stage__body) > :where(*) { animation: step-in 0.4s var(--ease-out) backwards; }
+  :where(.role, .question, .discussion, .stage, .summary, .rolelist, .countdown__body, .stage__body) > :where(:nth-child(2)) { animation-delay: 0.05s; }
+  :where(.role, .question, .discussion, .stage, .summary, .rolelist, .countdown__body, .stage__body) > :where(:nth-child(3)) { animation-delay: 0.11s; }
+  :where(.role, .question, .discussion, .stage, .summary, .rolelist, .countdown__body, .stage__body) > :where(:nth-child(4)) { animation-delay: 0.17s; }
+  :where(.role, .question, .discussion, .stage, .summary, .rolelist, .countdown__body, .stage__body) > :where(:nth-child(n + 5)) { animation-delay: 0.23s; }
+
+  /* the four answers, one at a time, after the question */
+  :where(.question .options) > :where(.option) { animation: option-in 0.38s var(--ease-out) backwards; }
+  :where(.question .options) > :where(.option:nth-of-type(1)) { animation-delay: 0.18s; }
+  :where(.question .options) > :where(.option:nth-of-type(2)) { animation-delay: 0.26s; }
+  :where(.question .options) > :where(.option:nth-of-type(3)) { animation-delay: 0.34s; }
+  :where(.question .options) > :where(.option:nth-of-type(4)) { animation-delay: 0.42s; }
+
+  /* the points: the players come in from the top down, and each bar grows from what it was to what it is */
+  :where(.summary .score) { animation: row-in 0.36s var(--ease-out) backwards; }
+  :where(.summary .score:nth-child(1)) { animation-delay: 0.2s; }
+  :where(.summary .score:nth-child(2)) { animation-delay: 0.27s; }
+  :where(.summary .score:nth-child(3)) { animation-delay: 0.34s; }
+  :where(.summary .score:nth-child(4)) { animation-delay: 0.41s; }
+  :where(.summary .score:nth-child(n + 5)) { animation-delay: 0.48s; }
+  :where(.summary .score .bar__fill) { animation: bar-grow 0.8s var(--ease-bounce) 0.75s backwards; }
+
+  /* the category screen: the blob grows in, and the whole screen bows out just before the role screen takes over (--leave: screens/catreveal.js) */
+  :where(.reveal:not(.is-landed) .reveal__blob) { animation: blob-in 0.4s var(--ease-bounce) backwards; }
+  .reveal.is-leaving { animation: reveal-leave 0.3s ease-in var(--leave, 0ms) forwards; }
+}
